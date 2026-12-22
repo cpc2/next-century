@@ -73,6 +73,7 @@ function composeSpread(item,spread) {
     horizon.src='print/'+images[0];
     horizon.className='horizon';
     layer.append(horizon);
+    layScraps(layer,item.id);
     return;
   }
   const cover = index === 0;
@@ -96,13 +97,8 @@ function composeSpread(item,spread) {
     node.style.zIndex = z;
     layer.append(node);
   }
-  // Motifs and large pieces of printed paper continue under the adjoining stories.
-  for(let i=0;i<3;i++){
-    const shape=document.createElement('i');
-    shape.className='motif m'+((index*3+i*2)%5);
-    put(shape,[[12,52],[53,25],[90,57]][i].concat([35+jitter(10),94,jitter(47)]),
-      [i*47,28+jitter(14),54,42,jitter(50)],1);
-  }
+  // Torn pages from the same magazines cover the paper between the pictures.
+  layScraps(layer,item.id);
 
   const coverArt = [
     [69,31,32,118,-9],[89,-7,26,131,7],[6,9,38,127,-14],

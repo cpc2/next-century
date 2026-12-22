@@ -105,9 +105,16 @@ const features = (() => {
         image.src='print/'+files[i];
         target.append(image);
       }
+      layScraps(target,scene.name);
+      const backing=target.parentElement.querySelector('.backing');
+      if(backing)layScraps(backing,scene.name+' backing');
       finishPasteup(target,scene);
       tuckPieces(target,scene.name);
-  },target=>{if(target.childElementCount)target.replaceChildren()});
+  },target=>{
+      if(!target.childElementCount)return;
+      target.replaceChildren();
+      target.parentElement.querySelector('.backing')?.replaceChildren();
+  });
   function illustration(scene,parent){
     const art=document.createElement('div');
     art.className='illustration';
@@ -121,7 +128,11 @@ const features = (() => {
       const group=document.createElement('div');
       group.className='duet '+scene.name+(pasteups.includes(scene)?' feature':'');
       scene.files=scene.stories.flatMap(id=>issue[item.decade][id]);
-      group.append(spread);
+      // On phones the two letters stand above and below the picture, over torn pages.
+      const backing=document.createElement('div');
+      backing.className='backing';
+      backing.setAttribute('aria-hidden','true');
+      group.append(spread,backing);
       illustration(scene,group);
       era.append(group);
     }else{

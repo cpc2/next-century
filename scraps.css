@@ -1,0 +1,14 @@
+/* Page scraps and loose cuttings fill the paper behind and between the main pictures. */
+.collage .scrap,.illustration .scrap {width:var(--w);height:auto;object-fit:fill;max-width:none;max-height:none;filter:sepia(.12) saturate(.9) brightness(.8)}
+.illustration .scrap {z-index:-1}
+.illustration .loose {z-index:0}
+.illustration::after {z-index:-2}
+.collage .loose,.illustration .loose {filter:sepia(.1) drop-shadow(2px 4px 2px #0f0a1890)}
+.backing {display:none;position:absolute;inset:0;z-index:-1;overflow:hidden;pointer-events:none}
+.backing img {position:absolute;width:var(--w);height:auto;transform:translate(-50%,-50%) rotate(var(--turn));filter:sepia(.12) saturate(.9) brightness(.8)}
+.phone-only {display:none!important}
+@media(max-width:720px) {
+  .backing {display:block}
+  .phone-only {display:block!important}
+  .wide-only {display:none!important}
+}

@@ -39,14 +39,14 @@ const tucks = {
     {move:'inserts/1048.avif',on:'clippings/monochrome-meeting-illustration.avif',at:[6,94],fit:1.1,turn:40,z:12}],
   'sandberg-1997-post-ironic-memes':[
     {move:'plates/2438.avif',on:'clippings/magenta-machine-portrait.avif',from:[50,4],at:[50,84],fit:1.25,turn:-2,z:12},
-    {move:'plates/2314.avif',on:'clippings/magenta-machine-portrait.avif',from:[50,96],at:[50,9],fit:1.25,turn:2,z:12}],
+    {move:'plates/2314.avif',on:'clippings/magenta-machine-portrait.avif',from:[50,96],at:[50,9],fit:1.25,turn:2,z:11}],
   'jorn-barger-1994-ai-idealism':[
     {move:'inserts/1272.avif',on:'clippings/violet-cyberculture-portrait.avif',from:[50,4],at:[50,70],fit:1.3,turn:-7,z:12},
     {move:'silhouettes/450.avif',on:'clippings/violet-cyberculture-portrait.avif',at:[30,2],fit:0.35,turn:-70,z:12}],
   'byte-1998-01-26-ed':[
     {move:'inserts/1303.avif',on:'subjects/2169.avif',from:[96,50],at:[13,50],fitH:1.3,turn:-2,z:12}],
   'matthew-gream-1999-multimodal-ai-art':[
-    {move:'inserts/1274.avif',on:'subjects/121.avif',at:[6,8],fit:1.1,turn:-45,z:12},
+    {move:'inserts/1274.avif',on:'subjects/121.avif',at:[6,8],fit:1.1,turn:-45,z:11},
     {move:'decades/153.avif',on:'clippings/neon-collar-portrait.avif',from:[50,4],at:[50,86],fit:1.25,turn:2,z:12}],
   'gburch-1999-music-next-25-years':[
     {move:'inserts/1023.avif',on:'silhouettes/553.avif',from:[50,4],at:[50,80],fit:1.25,turn:-3,z:12},
@@ -57,7 +57,7 @@ const tucks = {
   'fx-farm':[
     {move:'silhouettes/334.avif',on:'window',from:[95,55],at:[3,40],where:'desktop'},
     {move:'decades/430.avif',on:'silhouettes/334.avif',from:[50,4],at:[50,76],fit:1.3,turn:3,z:12},
-    {move:'details/lab.avif',on:'silhouettes/334.avif',from:[50,97],at:[42,9],fit:1.15,turn:-3,z:12},
+    {move:'details/lab.avif',on:'silhouettes/334.avif',from:[50,97],at:[42,9],fit:1.15,turn:-3,z:11},
     {move:'silhouettes/932.avif',on:'decades/430.avif',from:[95,50],at:[5,30],fitH:0.45,turn:4}],
   'max-m-1996-drone-swarm-warfare':[
     {move:'inserts/917.avif',on:'clippings/virtual-silhouette.avif',from:[50,4],at:[50,86],fit:1.2,turn:-2,z:12}],

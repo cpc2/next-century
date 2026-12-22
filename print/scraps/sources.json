@@ -1,0 +1,4461 @@
+{
+ "o_1143": {
+  "source": "research/unused-print/1143.jpg"
+ },
+ "o_1231": {
+  "source": "research/unused-print/1231.jpg"
+ },
+ "o_1244": {
+  "source": "research/unused-print/1244.jpg"
+ },
+ "o_1250": {
+  "source": "research/unused-print/1250.jpg"
+ },
+ "o_7": {
+  "source": "research/unused-print/7.jpg"
+ },
+ "o_70": {
+  "source": "research/unused-print/70.jpg"
+ },
+ "o_71": {
+  "source": "research/unused-print/71.jpg"
+ },
+ "o_769": {
+  "source": "research/unused-print/769.jpg"
+ },
+ "o_777": {
+  "source": "research/unused-print/777.jpg"
+ },
+ "o_778": {
+  "source": "research/unused-print/778.jpg"
+ },
+ "o_816": {
+  "source": "research/unused-print/816.jpg"
+ },
+ "o_96": {
+  "source": "research/unused-print/96.jpg"
+ },
+ "o_98": {
+  "source": "research/unused-print/98.jpg"
+ },
+ "o_t0016": {
+  "source": "Verbum/Verbum 1.3 (1987).pdf",
+  "page": 15,
+  "box": [
+   0.0,
+   0.0,
+   78.0,
+   100.0
+  ]
+ },
+ "o_t0062": {
+  "source": "Mondo 2000/Mondo 2000 08.pdf",
+  "page": 112,
+  "box": [
+   0.0,
+   0.0,
+   100.0,
+   100.0
+  ]
+ },
+ "o_t0070": {
+  "source": "Mondo 2000/Mondo 2000 10.pdf",
+  "page": 18,
+  "box": [
+   0.0,
+   0.0,
+   100.0,
+   100.0
+  ]
+ },
+ "o_t0086": {
+  "source": "Mondo 2000/Mondo 2000 13.pdf",
+  "page": 49,
+  "box": [
+   0.0,
+   18.0,
+   100.0,
+   96.0
+  ]
+ },
+ "o_t0088": {
+  "source": "Mondo 2000/Mondo 2000 13.pdf",
+  "page": 116,
+  "box": [
+   5.0,
+   0.0,
+   100.0,
+   48.0
+  ]
+ },
+ "o_t0129": {
+  "source": "Mondo 2000/Mondo 2000 12.pdf",
+  "page": 78,
+  "box": [
+   20.0,
+   0.0,
+   75.0,
+   100.0
+  ]
+ },
+ "o_t0131": {
+  "source": "Mondo 2000/Mondo 2000 12.pdf",
+  "page": 74,
+  "box": [
+   5.0,
+   2.0,
+   98.0,
+   50.0
+  ]
+ },
+ "o_t0137": {
+  "source": "Mondo 2000/Mondo 2000 14.pdf",
+  "page": 134,
+  "box": [
+   0.0,
+   8.0,
+   100.0,
+   85.0
+  ]
+ },
+ "o_t0173": {
+  "source": "Mondo 2000/Mondo 2000 01.pdf",
+  "page": 2,
+  "box": [
+   0.0,
+   33.0,
+   62.0,
+   100.0
+  ]
+ },
+ "o_t0175": {
+  "source": "Mondo 2000/Mondo 2000 03.pdf",
+  "page": 89,
+  "box": [
+   0.0,
+   0.0,
+   62.0,
+   100.0
+  ]
+ },
+ "o_t0177": {
+  "source": "Mondo 2000/Mondo 2000 03.pdf",
+  "page": 60,
+  "box": [
+   0.0,
+   0.0,
+   100.0,
+   100.0
+  ]
+ },
+ "o_t0215": {
+  "source": "Mondo 2000/Mondo 2000 02.pdf",
+  "page": 114,
+  "box": [
+   0.0,
+   15.0,
+   100.0,
+   95.0
+  ]
+ },
+ "o_t0224": {
+  "source": "Mondo 2000/Mondo 2000 09.pdf",
+  "page": 102,
+  "box": [
+   15.0,
+   0.0,
+   85.0,
+   58.0
+  ]
+ },
+ "o_t0246": {
+  "source": "BYTE/198901 Byte Magazine Vol 14-01 PC Communications and Annual Awards.pdf",
+  "page": 51,
+  "box": [
+   32.0,
+   18.0,
+   70.0,
+   92.0
+  ]
+ },
+ "o_t0247": {
+  "source": "BYTE/198901 Byte Magazine Vol 14-01 PC Communications and Annual Awards.pdf",
+  "page": 257,
+  "box": [
+   5.0,
+   0.0,
+   100.0,
+   52.0
+  ]
+ },
+ "o_t0262": {
+  "source": "BYTE/199702 Byte Magazine Vol 22-02 Your E-Mail is Obsolete.pdf",
+  "page": 83,
+  "box": [
+   18.0,
+   10.0,
+   88.0,
+   52.0
+  ]
+ },
+ "o_t0269": {
+  "source": "BYTE/199107 Byte Magazine Vol 16-07 DOS 5.0.pdf",
+  "page": 300,
+  "box": [
+   12.0,
+   22.0,
+   95.0,
+   95.0
+  ]
+ },
+ "o_t0277": {
+  "source": "BYTE/199204 Byte Magazine Vol 17-04 An Interface For All Senses.pdf",
+  "page": 147,
+  "box": [
+   0.0,
+   22.0,
+   100.0,
+   82.0
+  ]
+ },
+ "o_t0278": {
+  "source": "BYTE/199607 Byte Magazine Vol 21-07 Group War-Choice Awards.pdf",
+  "page": 192,
+  "box": [
+   0.0,
+   20.0,
+   60.0,
+   85.0
+  ]
+ },
+ "o_t0292": {
+  "source": "BYTE/199008 Byte Magazine Vol 15-08 386SX Showdown.pdf",
+  "page": 177,
+  "box": [
+   5.0,
+   3.0,
+   97.0,
+   97.0
+  ]
+ },
+ "o_t0296": {
+  "source": "BYTE/199209 Byte Magazine Vol 17-09 Photonics.pdf",
+  "page": 18,
+  "box": [
+   0.0,
+   0.0,
+   100.0,
+   95.0
+  ]
+ },
+ "o_u0109": {
+  "source": "OMNI/OMNI_1989_12.pdf",
+  "page": 78,
+  "box": [
+   48.0,
+   0.0,
+   100.0,
+   60.0
+  ]
+ },
+ "o_u0198": {
+  "source": "OMNI/OMNI_1992_06.pdf",
+  "page": 26,
+  "box": [
+   5.0,
+   5.0,
+   95.0,
+   55.0
+  ]
+ },
+ "o_u0215": {
+  "source": "OMNI/OMNI_1992_10.pdf",
+  "page": 41,
+  "box": [
+   5.0,
+   8.0,
+   100.0,
+   82.0
+  ]
+ },
+ "o_u0264": {
+  "source": "OMNI/OMNI_1994_06.pdf",
+  "page": 32,
+  "box": [
+   40.0,
+   48.0,
+   100.0,
+   96.0
+  ]
+ },
+ "o_u0377": {
+  "source": "OMNI/OMNI_1994_09.pdf",
+  "page": 20,
+  "box": [
+   5.0,
+   18.0,
+   97.0,
+   82.0
+  ]
+ },
+ "o_u0591": {
+  "source": "OMNI/OMNI_1989_03.pdf",
+  "page": 27,
+  "box": [
+   0.0,
+   33.0,
+   100.0,
+   78.0
+  ]
+ },
+ "o_u0601": {
+  "source": "OMNI/Best_of_OMNI_3_1982.pdf",
+  "page": 10,
+  "box": [
+   0.0,
+   0.0,
+   74.0,
+   100.0
+  ]
+ },
+ "o_u0614": {
+  "source": "OMNI/OMNI_1978_10.pdf",
+  "page": 58,
+  "box": [
+   0.0,
+   0.0,
+   88.0,
+   76.0
+  ]
+ },
+ "o_u0640": {
+  "source": "OMNI/OMNI_1979_06.pdf",
+  "page": 54,
+  "box": [
+   12.0,
+   0.0,
+   100.0,
+   100.0
+  ]
+ },
+ "o_u0707": {
+  "source": "OMNI/OMNI_1981_04.pdf",
+  "page": 35,
+  "box": [
+   45.0,
+   0.0,
+   100.0,
+   100.0
+  ]
+ },
+ "o_u0765": {
+  "source": "OMNI/OMNI_1982_12.pdf",
+  "page": 53,
+  "box": [
+   35.0,
+   20.0,
+   100.0,
+   75.0
+  ]
+ },
+ "o_u0816": {
+  "source": "OMNI/OMNI_1984_06.pdf",
+  "page": 37,
+  "box": [
+   0.0,
+   28.0,
+   68.0,
+   100.0
+  ]
+ },
+ "o_u0821": {
+  "source": "OMNI/OMNI_1984_06.pdf",
+  "page": 38,
+  "box": [
+   28.0,
+   0.0,
+   100.0,
+   88.0
+  ]
+ },
+ "o_u0830": {
+  "source": "OMNI/OMNI_1984_10.pdf",
+  "page": 83,
+  "box": [
+   45.0,
+   15.0,
+   100.0,
+   100.0
+  ]
+ },
+ "o_u0840": {
+  "source": "OMNI/OMNI_1985_02.pdf",
+  "page": 31,
+  "box": [
+   0.0,
+   0.0,
+   48.0,
+   100.0
+  ]
+ },
+ "o_u0841": {
+  "source": "OMNI/OMNI_1985_02.pdf",
+  "page": 38,
+  "box": [
+   0.0,
+   0.0,
+   78.0,
+   82.0
+  ]
+ },
+ "o_u0929": {
+  "source": "OMNI/OMNI_1992_07.pdf",
+  "page": 26,
+  "box": [
+   0.0,
+   0.0,
+   68.0,
+   100.0
+  ]
+ },
+ "o_u0980": {
+  "source": "OMNI/OMNI_1979_05.pdf",
+  "page": 31,
+  "box": [
+   0.0,
+   0.0,
+   80.0,
+   100.0
+  ]
+ },
+ "o_u0991": {
+  "source": "OMNI/OMNI_1988_11.pdf",
+  "page": 20,
+  "box": [
+   0.0,
+   0.0,
+   62.0,
+   100.0
+  ]
+ },
+ "o_u1005": {
+  "source": "OMNI/OMNI_1990_09.pdf",
+  "page": 43,
+  "box": [
+   5.0,
+   10.0,
+   95.0,
+   78.0
+  ]
+ },
+ "o_u1011": {
+  "source": "OMNI/OMNI_1988_05.pdf",
+  "page": 56,
+  "box": [
+   5.0,
+   15.0,
+   95.0,
+   82.0
+  ]
+ },
+ "o_u1025": {
+  "source": "OMNI/OMNI_1987_05.pdf",
+  "page": 20,
+  "box": [
+   0.0,
+   0.0,
+   82.0,
+   92.0
+  ]
+ },
+ "o_u1207": {
+  "source": "OMNI/OMNI_1987_01.pdf",
+  "page": 28,
+  "box": [
+   38.0,
+   0.0,
+   100.0,
+   100.0
+  ]
+ },
+ "o_u1252": {
+  "source": "BYTE/198910 Byte Magazine Vol 14-10 Mac Portable.pdf",
+  "page": 291,
+  "box": [
+   8.0,
+   8.0,
+   92.0,
+   85.0
+  ]
+ },
+ "s000": {
+  "source": "BYTE/199712 Byte Magazine Vol 22-12 Beyond Pentium II.pdf",
+  "page": 114,
+  "box": [
+   15.1,
+   24.3,
+   82.1,
+   92.3
+  ]
+ },
+ "s001": {
+  "source": "Mondo 2000/Mondo 2000 06.pdf",
+  "page": 74,
+  "box": [
+   5.7,
+   1.0,
+   69.1,
+   69.0
+  ]
+ },
+ "s002": {
+  "source": "OMNI/Best_of_OMNI_4_1982.pdf",
+  "page": 57,
+  "box": [
+   18.1,
+   17.7,
+   50.0,
+   85.7
+  ]
+ },
+ "s004": {
+  "source": "BYTE/198907 Byte Magazine Vol 14-07 12 GUIs LAN OSes Distrributed Processing.pdf",
+  "page": 299,
+  "box": [
+   6.1,
+   44.3,
+   36.0,
+   74.3
+  ]
+ },
+ "s005": {
+  "source": "BYTE/199510 Byte Magazine Vol 20-10 The PC is Dead.pdf",
+  "page": 205,
+  "box": [
+   1.4,
+   14.3,
+   42.7,
+   44.3
+  ]
+ },
+ "s006": {
+  "source": "OMNI/OMNI_1989_03.pdf",
+  "page": 26,
+  "box": [
+   60.9,
+   7.7,
+   75.7,
+   37.7
+  ]
+ },
+ "s008": {
+  "source": "BYTE/199510 Byte Magazine Vol 20-10 The PC is Dead.pdf",
+  "page": 205,
+  "box": [
+   51.8,
+   14.3,
+   93.1,
+   44.3
+  ]
+ },
+ "s010": {
+  "source": "OMNI/OMNI_1990_10.pdf",
+  "page": 52,
+  "box": [
+   28.6,
+   27.7,
+   62.6,
+   95.7
+  ]
+ },
+ "s011": {
+  "source": "OMNI/OMNI_1989_03.pdf",
+  "page": 26,
+  "box": [
+   74.8,
+   4.3,
+   89.6,
+   34.3
+  ]
+ },
+ "s014": {
+  "source": "BYTE/199404 Byte Magazine Vol 19-04 First PowerPCs.pdf",
+  "page": 49,
+  "box": [
+   39.0,
+   31.0,
+   79.3,
+   71.0
+  ]
+ },
+ "s016": {
+  "source": "Mondo 2000/Mondo 2000 11.pdf",
+  "page": 132,
+  "box": [
+   10.2,
+   7.7,
+   74.8,
+   75.7
+  ]
+ },
+ "s017": {
+  "source": "BYTE/199510 Byte Magazine Vol 20-10 The PC is Dead.pdf",
+  "page": 35,
+  "box": [
+   65.3,
+   37.7,
+   94.5,
+   67.7
+  ]
+ },
+ "s019": {
+  "source": "Mondo 2000/Mondo 2000 11.pdf",
+  "page": 86,
+  "box": [
+   1.4,
+   1.0,
+   95.0,
+   69.0
+  ]
+ },
+ "s025": {
+  "source": "Mondo 2000/Mondo 2000 06.pdf",
+  "page": 74,
+  "box": [
+   66.5,
+   1.0,
+   94.3,
+   31.0
+  ]
+ },
+ "s027": {
+  "source": "Mondo 2000/Mondo 2000 10.pdf",
+  "page": 18,
+  "box": [
+   10.0,
+   1.0,
+   47.2,
+   41.0
+  ]
+ },
+ "s028": {
+  "source": "OMNI/OMNI_1980_07.pdf",
+  "page": 82,
+  "box": [
+   18.4,
+   41.0,
+   66.2,
+   93.0
+  ]
+ },
+ "s029": {
+  "source": "BYTE/199206 Byte Magazine Vol 17-06 Managing Infoglut.pdf",
+  "page": 267,
+  "box": [
+   6.0,
+   21.0,
+   35.8,
+   51.0
+  ]
+ },
+ "s031": {
+  "source": "OMNI/OMNI_1981_04.pdf",
+  "page": 85,
+  "box": [
+   5.5,
+   14.3,
+   67.4,
+   82.3
+  ]
+ },
+ "s032": {
+  "source": "BYTE/199210 Byte Magazine Vol 17-10 NT-Local Bus-Removable Storage x1ocpp.pdf",
+  "page": 13,
+  "box": [
+   29.6,
+   7.7,
+   59.6,
+   37.7
+  ]
+ },
+ "s033": {
+  "source": "Mondo 2000/Mondo 2000 16.pdf",
+  "page": 133,
+  "box": [
+   5.8,
+   7.7,
+   97.3,
+   75.7
+  ]
+ },
+ "s034": {
+  "source": "BYTE/199006 Byte Magazine Vol 15-06 Windows 3.0.pdf",
+  "page": 255,
+  "box": [
+   15.8,
+   47.7,
+   58.9,
+   77.7
+  ]
+ },
+ "s035": {
+  "source": "Mondo 2000/Mondo 2000 12.pdf",
+  "page": 58,
+  "box": [
+   49.3,
+   17.7,
+   86.9,
+   57.7
+  ]
+ },
+ "s037": {
+  "source": "OMNI/OMNI_1978_11.pdf",
+  "page": 56,
+  "box": [
+   18.0,
+   17.7,
+   49.8,
+   85.7
+  ]
+ },
+ "s039": {
+  "source": "OMNI/Best_of_OMNI_4_1982.pdf",
+  "page": 57,
+  "box": [
+   0.7,
+   31.0,
+   19.4,
+   71.0
+  ]
+ },
+ "s041": {
+  "source": "OMNI/OMNI_1991_02.pdf",
+  "page": 23,
+  "box": [
+   52.8,
+   41.0,
+   73.2,
+   81.0
+  ]
+ },
+ "s043": {
+  "source": "BYTE/199109 Byte Magazine Vol 16-09 64bit Computing - 3rd Gen CDRoms - Group Schedulers.pdf",
+  "page": 287,
+  "box": [
+   58.0,
+   64.3,
+   88.2,
+   94.3
+  ]
+ },
+ "s045": {
+  "source": "Mondo 2000/Mondo 2000 09.pdf",
+  "page": 102,
+  "box": [
+   10.2,
+   1.0,
+   48.4,
+   41.0
+  ]
+ },
+ "s048": {
+  "source": "Mondo 2000/Mondo 2000 10.pdf",
+  "page": 18,
+  "box": [
+   18.6,
+   51.0,
+   55.8,
+   91.0
+  ]
+ },
+ "s049": {
+  "source": "BYTE/199405 Byte Magazine Vol 19-05 ComponentWare.pdf",
+  "page": 69,
+  "box": [
+   65.9,
+   44.3,
+   95.4,
+   74.3
+  ]
+ },
+ "s051": {
+  "source": "BYTE/199404 Byte Magazine Vol 19-04 First PowerPCs.pdf",
+  "page": 49,
+  "box": [
+   15.5,
+   14.3,
+   45.5,
+   44.3
+  ]
+ },
+ "s053": {
+  "source": "Mondo 2000/Mondo 2000 08.pdf",
+  "page": 112,
+  "box": [
+   44.4,
+   14.3,
+   72.0,
+   44.3
+  ]
+ },
+ "s054": {
+  "source": "BYTE/199204 Byte Magazine Vol 17-04 An Interface For All Senses.pdf",
+  "page": 269,
+  "box": [
+   29.7,
+   4.3,
+   70.3,
+   44.3
+  ]
+ },
+ "s055": {
+  "source": "BYTE/199006 Byte Magazine Vol 15-06 Windows 3.0.pdf",
+  "page": 265,
+  "box": [
+   48.1,
+   14.3,
+   78.0,
+   44.3
+  ]
+ },
+ "s058": {
+  "source": "BYTE/199107 Byte Magazine Vol 16-07 DOS 5.0.pdf",
+  "page": 184,
+  "box": [
+   6.2,
+   47.7,
+   36.8,
+   77.7
+  ]
+ },
+ "s059": {
+  "source": "BYTE/199108 Byte Magazine Vol 16-08 Safe Data - 10 Years of Smalltalk - NCRs Pen-Based Portable.pdf",
+  "page": 293,
+  "box": [
+   1.4,
+   21.0,
+   68.3,
+   89.0
+  ]
+ },
+ "s061": {
+  "source": "OMNI/OMNI_1978_10.pdf",
+  "page": 29,
+  "box": [
+   33.4,
+   1.0,
+   65.3,
+   69.0
+  ]
+ },
+ "s062": {
+  "source": "OMNI/OMNI_1979_07.pdf",
+  "page": 51,
+  "box": [
+   58.1,
+   7.7,
+   89.1,
+   75.7
+  ]
+ },
+ "s065": {
+  "source": "OMNI/OMNI_1984_02.pdf",
+  "page": 33,
+  "box": [
+   13.6,
+   1.0,
+   45.1,
+   69.0
+  ]
+ },
+ "s066": {
+  "source": "BYTE/199204 Byte Magazine Vol 17-04 An Interface For All Senses.pdf",
+  "page": 362,
+  "box": [
+   1.4,
+   67.7,
+   31.5,
+   97.7
+  ]
+ },
+ "s069": {
+  "source": "BYTE/199405 Byte Magazine Vol 19-05 ComponentWare.pdf",
+  "page": 137,
+  "box": [
+   6.0,
+   27.7,
+   45.4,
+   67.7
+  ]
+ },
+ "s070": {
+  "source": "Mondo 2000/Mondo 2000 03.pdf",
+  "page": 89,
+  "box": [
+   9.8,
+   31.0,
+   72.2,
+   99.0
+  ]
+ },
+ "s074": {
+  "source": "Mondo 2000/Mondo 2000 07.pdf",
+  "page": 117,
+  "box": [
+   18.6,
+   24.3,
+   81.8,
+   92.3
+  ]
+ },
+ "s075": {
+  "source": "BYTE/199404 Byte Magazine Vol 19-04 First PowerPCs.pdf",
+  "page": 49,
+  "box": [
+   53.1,
+   4.3,
+   83.1,
+   34.3
+  ]
+ },
+ "s076": {
+  "source": "OMNI/OMNI_1983_05.pdf",
+  "page": 91,
+  "box": [
+   58.3,
+   57.7,
+   96.1,
+   97.7
+  ]
+ },
+ "s079": {
+  "source": "BYTE/199208 Byte Magazine Vol 17-08 Real-Time Computing.pdf",
+  "page": 43,
+  "box": [
+   6.1,
+   17.7,
+   36.3,
+   47.7
+  ]
+ },
+ "s084": {
+  "source": "BYTE/199203 Byte Magazine Vol 17-03 Memory and Storage Advances.pdf",
+  "page": 63,
+  "box": [
+   1.4,
+   4.3,
+   41.8,
+   44.3
+  ]
+ },
+ "s085": {
+  "source": "OMNI/OMNI_1995_Fall.pdf",
+  "page": 70,
+  "box": [
+   61.2,
+   1.0,
+   93.9,
+   69.0
+  ]
+ },
+ "s086": {
+  "source": "BYTE/199004 Byte Magazine Vol 15-04 Mac IIfx.pdf",
+  "page": 291,
+  "box": [
+   57.5,
+   57.7,
+   97.7,
+   97.7
+  ]
+ },
+ "s087": {
+  "source": "BYTE/199206 Byte Magazine Vol 17-06 Managing Infoglut.pdf",
+  "page": 267,
+  "box": [
+   34.0,
+   17.7,
+   63.7,
+   47.7
+  ]
+ },
+ "s091": {
+  "source": "OMNI/OMNI_1990_05.pdf",
+  "page": 44,
+  "box": [
+   19.1,
+   21.0,
+   33.9,
+   51.0
+  ]
+ },
+ "s092": {
+  "source": "BYTE/199203 Byte Magazine Vol 17-03 Memory and Storage Advances.pdf",
+  "page": 63,
+  "box": [
+   53.1,
+   4.3,
+   93.4,
+   44.3
+  ]
+ },
+ "s098": {
+  "source": "BYTE/199201 Byte Magazine Vol 17-01 Developing Applications Across Platforms.pdf",
+  "page": 217,
+  "box": [
+   1.4,
+   1.0,
+   54.5,
+   53.0
+  ]
+ },
+ "s099": {
+  "source": "OMNI/OMNI_1990_06.pdf",
+  "page": 63,
+  "box": [
+   33.6,
+   14.3,
+   63.1,
+   44.3
+  ]
+ },
+ "s101": {
+  "source": "OMNI/OMNI_1986_02.pdf",
+  "page": 38,
+  "box": [
+   0.6,
+   11.0,
+   14.5,
+   41.0
+  ]
+ },
+ "s103": {
+  "source": "OMNI/OMNI_1991_02.pdf",
+  "page": 23,
+  "box": [
+   31.5,
+   44.3,
+   46.7,
+   74.3
+  ]
+ },
+ "s104": {
+  "source": "Mondo 2000/Mondo 2000 12.pdf",
+  "page": 58,
+  "box": [
+   1.3,
+   4.3,
+   50.2,
+   56.3
+  ]
+ },
+ "s105": {
+  "source": "OMNI/OMNI_1979_06.pdf",
+  "page": 83,
+  "box": [
+   23.2,
+   7.7,
+   87.3,
+   75.7
+  ]
+ },
+ "s108": {
+  "source": "BYTE/199109 Byte Magazine Vol 16-09 64bit Computing - 3rd Gen CDRoms - Group Schedulers.pdf",
+  "page": 287,
+  "box": [
+   29.7,
+   67.7,
+   59.9,
+   97.7
+  ]
+ },
+ "s111": {
+  "source": "OMNI/OMNI_1992_01.pdf",
+  "page": 13,
+  "box": [
+   1.4,
+   1.0,
+   94.1,
+   69.0
+  ]
+ },
+ "s112": {
+  "source": "OMNI/OMNI_1987_02.pdf",
+  "page": 68,
+  "box": [
+   14.7,
+   7.7,
+   52.9,
+   47.7
+  ]
+ },
+ "s113": {
+  "source": "OMNI/OMNI_1986_02.pdf",
+  "page": 38,
+  "box": [
+   46.1,
+   7.7,
+   60.0,
+   37.7
+  ]
+ },
+ "s114": {
+  "source": "OMNI/OMNI_1983_08.pdf",
+  "page": 46,
+  "box": [
+   11.5,
+   14.3,
+   43.3,
+   82.3
+  ]
+ },
+ "s116": {
+  "source": "BYTE/199502 Byte Magazine Vol 20-02 The New World of Novell.pdf",
+  "page": 186,
+  "box": [
+   24.4,
+   24.3,
+   91.7,
+   92.3
+  ]
+ },
+ "s117": {
+  "source": "OMNI/OMNI_1978_10.pdf",
+  "page": 29,
+  "box": [
+   5.0,
+   1.0,
+   36.9,
+   69.0
+  ]
+ },
+ "s118": {
+  "source": "OMNI/OMNI_1985_03.pdf",
+  "page": 70,
+  "box": [
+   61.4,
+   17.7,
+   88.8,
+   47.7
+  ]
+ },
+ "s120": {
+  "source": "BYTE/199503 Byte Magazine Vol 20-03 7 New Ways to Learn.pdf",
+  "page": 110,
+  "box": [
+   1.4,
+   31.0,
+   68.3,
+   99.0
+  ]
+ },
+ "s121": {
+  "source": "OMNI/OMNI_1985_06.pdf",
+  "page": 80,
+  "box": [
+   14.2,
+   54.3,
+   41.6,
+   84.3
+  ]
+ },
+ "s126": {
+  "source": "BYTE/199510 Byte Magazine Vol 20-10 The PC is Dead.pdf",
+  "page": 35,
+  "box": [
+   51.6,
+   61.0,
+   80.8,
+   91.0
+  ]
+ },
+ "s127": {
+  "source": "Mondo 2000/Mondo 2000 03.pdf",
+  "page": 60,
+  "box": [
+   65.4,
+   31.0,
+   92.7,
+   61.0
+  ]
+ },
+ "s129": {
+  "source": "BYTE/198909 Byte Magazine Vol 14-09 Apricot 80486-Multiuser OSes-Database Trends.pdf",
+  "page": 76,
+  "box": [
+   25.4,
+   4.3,
+   56.0,
+   34.3
+  ]
+ },
+ "s130": {
+  "source": "BYTE/199308 Byte Magazine Vol 18-09 PowerPC.pdf",
+  "page": 115,
+  "box": [
+   33.8,
+   11.0,
+   63.4,
+   41.0
+  ]
+ },
+ "s132": {
+  "source": "BYTE/199208 Byte Magazine Vol 17-08 Real-Time Computing.pdf",
+  "page": 43,
+  "box": [
+   58.0,
+   4.3,
+   98.6,
+   44.3
+  ]
+ },
+ "s133": {
+  "source": "BYTE/199405 Byte Magazine Vol 19-05 ComponentWare.pdf",
+  "page": 69,
+  "box": [
+   1.4,
+   27.7,
+   30.9,
+   57.7
+  ]
+ },
+ "s136": {
+  "source": "OMNI/OMNI_1989_12.pdf",
+  "page": 29,
+  "box": [
+   54.1,
+   17.7,
+   68.9,
+   47.7
+  ]
+ },
+ "s140": {
+  "source": "BYTE/199109 Byte Magazine Vol 16-09 64bit Computing - 3rd Gen CDRoms - Group Schedulers.pdf",
+  "page": 219,
+  "box": [
+   1.4,
+   21.0,
+   41.8,
+   61.0
+  ]
+ },
+ "s141": {
+  "source": "OMNI/OMNI_1980_06.pdf",
+  "page": 41,
+  "box": [
+   66.4,
+   1.0,
+   98.5,
+   69.0
+  ]
+ },
+ "s142": {
+  "source": "BYTE/198901 Byte Magazine Vol 14-01 PC Communications and Annual Awards.pdf",
+  "page": 187,
+  "box": [
+   20.5,
+   7.7,
+   51.0,
+   37.7
+  ]
+ },
+ "s145": {
+  "source": "OMNI/OMNI_1994_07.pdf",
+  "page": 17,
+  "box": [
+   24.1,
+   37.7,
+   75.0,
+   89.7
+  ]
+ },
+ "s147": {
+  "source": "OMNI/OMNI_1995_Fall.pdf",
+  "page": 70,
+  "box": [
+   23.1,
+   61.0,
+   37.4,
+   91.0
+  ]
+ },
+ "s149": {
+  "source": "BYTE/199510 Byte Magazine Vol 20-10 The PC is Dead.pdf",
+  "page": 205,
+  "box": [
+   28.9,
+   37.7,
+   58.3,
+   67.7
+  ]
+ },
+ "s150": {
+  "source": "BYTE/199107 Byte Magazine Vol 16-07 DOS 5.0.pdf",
+  "page": 184,
+  "box": [
+   39.7,
+   24.3,
+   70.3,
+   54.3
+  ]
+ },
+ "s151": {
+  "source": "Mondo 2000/Mondo 2000 08.pdf",
+  "page": 112,
+  "box": [
+   48.7,
+   41.0,
+   97.0,
+   93.0
+  ]
+ },
+ "s152": {
+  "source": "BYTE/199405 Byte Magazine Vol 19-05 ComponentWare.pdf",
+  "page": 63,
+  "box": [
+   33.2,
+   31.0,
+   72.3,
+   71.0
+  ]
+ },
+ "s159": {
+  "source": "BYTE/199805 Byte Magazine Vol 23-05 Soup Up Java.pdf",
+  "page": 65,
+  "box": [
+   65.9,
+   11.0,
+   95.4,
+   41.0
+  ]
+ },
+ "s160": {
+  "source": "OMNI/OMNI_1986_01.pdf",
+  "page": 25,
+  "box": [
+   80.0,
+   64.3,
+   93.8,
+   94.3
+  ]
+ },
+ "s174": {
+  "source": "BYTE/198910 Byte Magazine Vol 14-10 Mac Portable.pdf",
+  "page": 66,
+  "box": [
+   67.1,
+   1.0,
+   97.2,
+   31.0
+  ]
+ },
+ "s177": {
+  "source": "Verbum/Verbum 3.3 (1989).pdf",
+  "page": 20,
+  "box": [
+   27.8,
+   14.3,
+   55.9,
+   44.3
+  ]
+ },
+ "s178": {
+  "source": "BYTE/199702 Byte Magazine Vol 22-02 Your E-Mail is Obsolete.pdf",
+  "page": 13,
+  "box": [
+   47.0,
+   7.7,
+   76.3,
+   37.7
+  ]
+ },
+ "s179": {
+  "source": "BYTE/199202 Byte Magazine Vol 17-02 Tomorrows Chips.pdf",
+  "page": 94,
+  "box": [
+   39.3,
+   1.0,
+   80.1,
+   41.0
+  ]
+ },
+ "s181": {
+  "source": "Verbum/Verbum 2.1 (1988).pdf",
+  "page": 36,
+  "box": [
+   66.8,
+   61.0,
+   94.8,
+   91.0
+  ]
+ },
+ "s183": {
+  "source": "BYTE/199204 Byte Magazine Vol 17-04 An Interface For All Senses.pdf",
+  "page": 147,
+  "box": [
+   53.3,
+   21.0,
+   95.8,
+   51.0
+  ]
+ },
+ "s184": {
+  "source": "Mondo 2000/Mondo 2000 12.pdf",
+  "page": 114,
+  "box": [
+   1.3,
+   51.0,
+   29.3,
+   81.0
+  ]
+ },
+ "s185": {
+  "source": "OMNI/OMNI_1983_08.pdf",
+  "page": 46,
+  "box": [
+   50.7,
+   21.0,
+   82.4,
+   89.0
+  ]
+ },
+ "s187": {
+  "source": "BYTE/199104 Byte Magazine Vol 16-04 Soviet Computing.pdf",
+  "page": 41,
+  "box": [
+   28.9,
+   11.0,
+   68.3,
+   51.0
+  ]
+ },
+ "s188": {
+  "source": "OMNI/OMNI_1992_10.pdf",
+  "page": 5,
+  "box": [
+   55.7,
+   7.7,
+   84.6,
+   37.7
+  ]
+ },
+ "s190": {
+  "source": "BYTE/199004 Byte Magazine Vol 15-04 Mac IIfx.pdf",
+  "page": 244,
+  "box": [
+   53.1,
+   11.0,
+   83.1,
+   41.0
+  ]
+ },
+ "s198": {
+  "source": "BYTE/199302 Byte Magazine Vol 18-02 Create CD-ROMs.pdf",
+  "page": 28,
+  "box": [
+   6.1,
+   21.0,
+   74.3,
+   89.0
+  ]
+ },
+ "s200": {
+  "source": "BYTE/199208 Byte Magazine Vol 17-08 Real-Time Computing.pdf",
+  "page": 43,
+  "box": [
+   67.5,
+   54.3,
+   97.6,
+   84.3
+  ]
+ },
+ "s203": {
+  "source": "BYTE/199510 Byte Magazine Vol 20-10 The PC is Dead.pdf",
+  "page": 7,
+  "box": [
+   1.4,
+   31.0,
+   67.7,
+   99.0
+  ]
+ },
+ "s206": {
+  "source": "Mondo 2000/Mondo 2000 11.pdf",
+  "page": 118,
+  "box": [
+   70.9,
+   64.3,
+   98.7,
+   94.3
+  ]
+ },
+ "s207": {
+  "source": "BYTE/199204 Byte Magazine Vol 17-04 An Interface For All Senses.pdf",
+  "page": 362,
+  "box": [
+   67.1,
+   7.7,
+   97.2,
+   37.7
+  ]
+ },
+ "s209": {
+  "source": "Mondo 2000/Mondo 2000 13.pdf",
+  "page": 38,
+  "box": [
+   23.2,
+   54.3,
+   61.0,
+   94.3
+  ]
+ },
+ "s210": {
+  "source": "BYTE/199201 Byte Magazine Vol 17-01 Developing Applications Across Platforms.pdf",
+  "page": 217,
+  "box": [
+   63.0,
+   24.3,
+   93.4,
+   54.3
+  ]
+ },
+ "s211": {
+  "source": "Mondo 2000/Mondo 2000 08.pdf",
+  "page": 112,
+  "box": [
+   5.6,
+   44.3,
+   53.9,
+   96.3
+  ]
+ },
+ "s213": {
+  "source": "OMNI/OMNI_1979_03.pdf",
+  "page": 58,
+  "box": [
+   4.9,
+   34.3,
+   28.8,
+   86.3
+  ]
+ },
+ "s215": {
+  "source": "Mondo 2000/Mondo 2000 10.pdf",
+  "page": 58,
+  "box": [
+   35.9,
+   37.7,
+   63.6,
+   67.7
+  ]
+ },
+ "s216": {
+  "source": "BYTE/199006 Byte Magazine Vol 15-06 Windows 3.0.pdf",
+  "page": 255,
+  "box": [
+   54.1,
+   47.7,
+   95.2,
+   87.7
+  ]
+ },
+ "s219": {
+  "source": "OMNI/OMNI_1979_12.pdf",
+  "page": 50,
+  "box": [
+   9.5,
+   1.0,
+   23.7,
+   31.0
+  ]
+ },
+ "s222": {
+  "source": "BYTE/199004 Byte Magazine Vol 15-04 Mac IIfx.pdf",
+  "page": 65,
+  "box": [
+   52.8,
+   51.0,
+   82.7,
+   81.0
+  ]
+ },
+ "s225": {
+  "source": "Mondo 2000/Mondo 2000 08.pdf",
+  "page": 57,
+  "box": [
+   44.4,
+   51.0,
+   72.0,
+   81.0
+  ]
+ },
+ "s226": {
+  "source": "BYTE/199706 Byte Magazine Vol 22-06 Secure Your Net.pdf",
+  "page": 104,
+  "box": [
+   6.0,
+   24.3,
+   58.1,
+   76.3
+  ]
+ },
+ "s227": {
+  "source": "BYTE/199607 Byte Magazine Vol 21-07 Group War-Choice Awards.pdf",
+  "page": 198,
+  "box": [
+   10.8,
+   24.3,
+   40.8,
+   54.3
+  ]
+ },
+ "s229": {
+  "source": "OMNI/OMNI_1982_10.pdf",
+  "page": 52,
+  "box": [
+   22.9,
+   31.0,
+   68.2,
+   99.0
+  ]
+ },
+ "s232": {
+  "source": "BYTE/199801 Byte Magazine Vol 23-01 Next Years Top Tech.pdf",
+  "page": 29,
+  "box": [
+   1.4,
+   21.0,
+   30.5,
+   51.0
+  ]
+ },
+ "s233": {
+  "source": "OMNI/OMNI_1984_02.pdf",
+  "page": 18,
+  "box": [
+   17.8,
+   31.0,
+   49.2,
+   99.0
+  ]
+ },
+ "s235": {
+  "source": "Mondo 2000/Mondo 2000 12.pdf",
+  "page": 58,
+  "box": [
+   58.1,
+   54.3,
+   95.6,
+   94.3
+  ]
+ },
+ "s238": {
+  "source": "OMNI/OMNI_1984_06.pdf",
+  "page": 27,
+  "box": [
+   48.2,
+   21.0,
+   79.7,
+   89.0
+  ]
+ },
+ "s239": {
+  "source": "OMNI/OMNI_1979_03.pdf",
+  "page": 46,
+  "box": [
+   56.0,
+   27.7,
+   74.3,
+   67.7
+  ]
+ },
+ "s242": {
+  "source": "BYTE/199611 Byte Magazine Vol 21-11 Java Chips.pdf",
+  "page": 44,
+  "box": [
+   47.0,
+   27.7,
+   98.2,
+   79.7
+  ]
+ },
+ "s243": {
+  "source": "Mondo 2000/Mondo 2000 13.pdf",
+  "page": 38,
+  "box": [
+   58.3,
+   67.7,
+   97.8,
+   97.7
+  ]
+ },
+ "s244": {
+  "source": "Mondo 2000/Mondo 2000 08.pdf",
+  "page": 55,
+  "box": [
+   35.8,
+   27.7,
+   63.4,
+   57.7
+  ]
+ },
+ "s245": {
+  "source": "BYTE/199108 Byte Magazine Vol 16-08 Safe Data - 10 Years of Smalltalk - NCRs Pen-Based Portable.pdf",
+  "page": 196,
+  "box": [
+   10.5,
+   24.3,
+   76.8,
+   92.3
+  ]
+ },
+ "s246": {
+  "source": "BYTE/199710 Byte Magazine Vol 22-10 Your Next Net.pdf",
+  "page": 173,
+  "box": [
+   1.4,
+   21.0,
+   69.6,
+   89.0
+  ]
+ },
+ "s247": {
+  "source": "BYTE/199109 Byte Magazine Vol 16-09 64bit Computing - 3rd Gen CDRoms - Group Schedulers.pdf",
+  "page": 258,
+  "box": [
+   39.0,
+   44.3,
+   79.3,
+   84.3
+  ]
+ },
+ "s249": {
+  "source": "Mondo 2000/Mondo 2000 03.pdf",
+  "page": 62,
+  "box": [
+   56.8,
+   21.0,
+   84.2,
+   51.0
+  ]
+ },
+ "s250": {
+  "source": "Mondo 2000/Mondo 2000 17.pdf",
+  "page": 48,
+  "box": [
+   31.7,
+   4.3,
+   95.2,
+   72.3
+  ]
+ },
+ "s251": {
+  "source": "OMNI/Best_of_OMNI_5_1983.pdf",
+  "page": 53,
+  "box": [
+   36.4,
+   67.7,
+   50.7,
+   97.7
+  ]
+ },
+ "s253": {
+  "source": "Verbum/Verbum 3.3 (1989).pdf",
+  "page": 20,
+  "box": [
+   67.4,
+   24.3,
+   95.6,
+   54.3
+  ]
+ },
+ "s254": {
+  "source": "OMNI/OMNI_1982_08.pdf",
+  "page": 39,
+  "box": [
+   66.3,
+   24.3,
+   80.3,
+   54.3
+  ]
+ },
+ "s255": {
+  "source": "OMNI/OMNI_1981_05.pdf",
+  "page": 84,
+  "box": [
+   9.1,
+   7.7,
+   33.0,
+   59.7
+  ]
+ },
+ "s258": {
+  "source": "OMNI/OMNI_1990_06.pdf",
+  "page": 27,
+  "box": [
+   65.4,
+   31.0,
+   99.1,
+   99.0
+  ]
+ },
+ "s260": {
+  "source": "OMNI/OMNI_1979_01.pdf",
+  "page": 67,
+  "box": [
+   69.4,
+   44.3,
+   94.2,
+   96.3
+  ]
+ },
+ "s261": {
+  "source": "BYTE/198907 Byte Magazine Vol 14-07 12 GUIs LAN OSes Distrributed Processing.pdf",
+  "page": 299,
+  "box": [
+   34.1,
+   47.7,
+   64.0,
+   77.7
+  ]
+ },
+ "s263": {
+  "source": "OMNI/OMNI_1984_12.pdf",
+  "page": 57,
+  "box": [
+   65.4,
+   31.0,
+   79.3,
+   61.0
+  ]
+ },
+ "s264": {
+  "source": "BYTE/199801 Byte Magazine Vol 23-01 Next Years Top Tech.pdf",
+  "page": 153,
+  "box": [
+   42.7,
+   57.7,
+   72.0,
+   87.7
+  ]
+ },
+ "s266": {
+  "source": "OMNI/OMNI_1985_11.pdf",
+  "page": 68,
+  "box": [
+   13.7,
+   17.7,
+   27.5,
+   47.7
+  ]
+ },
+ "s267": {
+  "source": "BYTE/198909 Byte Magazine Vol 14-09 Apricot 80486-Multiuser OSes-Database Trends.pdf",
+  "page": 76,
+  "box": [
+   63.6,
+   1.0,
+   94.3,
+   31.0
+  ]
+ },
+ "s268": {
+  "source": "OMNI/OMNI_1983_04.pdf",
+  "page": 21,
+  "box": [
+   65.6,
+   47.7,
+   79.4,
+   77.7
+  ]
+ },
+ "s272": {
+  "source": "OMNI/OMNI_1985_11.pdf",
+  "page": 68,
+  "box": [
+   39.7,
+   17.7,
+   71.4,
+   85.7
+  ]
+ },
+ "s273": {
+  "source": "BYTE/199210 Byte Magazine Vol 17-10 NT-Local Bus-Removable Storage x1ocpp.pdf",
+  "page": 13,
+  "box": [
+   57.7,
+   1.0,
+   87.8,
+   31.0
+  ]
+ },
+ "s274": {
+  "source": "BYTE/199009 Byte Magazine Vol 15-09 15th Anniversary Summit.pdf",
+  "page": 285,
+  "box": [
+   6.1,
+   41.0,
+   36.2,
+   71.0
+  ]
+ },
+ "s276": {
+  "source": "BYTE/199309 Byte Magazine Vol 18-10 Video Computing.pdf",
+  "page": 39,
+  "box": [
+   15.3,
+   34.3,
+   45.1,
+   64.3
+  ]
+ },
+ "s278": {
+  "source": "BYTE/199706 Byte Magazine Vol 22-06 Secure Your Net.pdf",
+  "page": 12,
+  "box": [
+   10.7,
+   17.7,
+   62.8,
+   69.7
+  ]
+ },
+ "s279": {
+  "source": "OMNI/OMNI_1992_02.pdf",
+  "page": 29,
+  "box": [
+   45.8,
+   14.3,
+   60.3,
+   44.3
+  ]
+ },
+ "s280": {
+  "source": "Mondo 2000/Mondo 2000 13.pdf",
+  "page": 49,
+  "box": [
+   18.9,
+   4.3,
+   46.9,
+   34.3
+  ]
+ },
+ "s282": {
+  "source": "OMNI/OMNI_1980_12.pdf",
+  "page": 33,
+  "box": [
+   26.3,
+   11.0,
+   71.2,
+   63.0
+  ]
+ },
+ "s283": {
+  "source": "Mondo 2000/Mondo 2000 10.pdf",
+  "page": 70,
+  "box": [
+   32.4,
+   27.7,
+   97.3,
+   95.7
+  ]
+ },
+ "s284": {
+  "source": "OMNI/OMNI_1990_04.pdf",
+  "page": 24,
+  "box": [
+   49.5,
+   31.0,
+   83.5,
+   99.0
+  ]
+ },
+ "s286": {
+  "source": "BYTE/198907 Byte Magazine Vol 14-07 12 GUIs LAN OSes Distrributed Processing.pdf",
+  "page": 299,
+  "box": [
+   66.8,
+   41.0,
+   96.7,
+   71.0
+  ]
+ },
+ "s288": {
+  "source": "BYTE/198910 Byte Magazine Vol 14-10 Mac Portable.pdf",
+  "page": 66,
+  "box": [
+   20.2,
+   1.0,
+   50.2,
+   31.0
+  ]
+ },
+ "s289": {
+  "source": "OMNI/OMNI_1987_05.pdf",
+  "page": 20,
+  "box": [
+   18.6,
+   57.7,
+   45.4,
+   97.7
+  ]
+ },
+ "s290": {
+  "source": "BYTE/199611 Byte Magazine Vol 21-11 Java Chips.pdf",
+  "page": 41,
+  "box": [
+   1.4,
+   51.0,
+   30.5,
+   81.0
+  ]
+ },
+ "s291": {
+  "source": "Mondo 2000/Mondo 2000 08.pdf",
+  "page": 90,
+  "box": [
+   5.6,
+   24.3,
+   68.5,
+   92.3
+  ]
+ },
+ "s292": {
+  "source": "BYTE/199605 Byte Magazine Vol 21-05 Unix vs NT.pdf",
+  "page": 138,
+  "box": [
+   1.4,
+   47.7,
+   30.9,
+   77.7
+  ]
+ },
+ "s294": {
+  "source": "BYTE/199102 Byte Magazine Vol 16-02 Laptop Technologies.pdf",
+  "page": 340,
+  "box": [
+   20.7,
+   4.3,
+   51.4,
+   34.3
+  ]
+ },
+ "s295": {
+  "source": "Mondo 2000/Mondo 2000 17.pdf",
+  "page": 118,
+  "box": [
+   27.4,
+   27.7,
+   90.9,
+   95.7
+  ]
+ },
+ "s297": {
+  "source": "BYTE/199210 Byte Magazine Vol 17-10 NT-Local Bus-Removable Storage x1ocpp.pdf",
+  "page": 65,
+  "box": [
+   53.3,
+   24.3,
+   83.5,
+   54.3
+  ]
+ },
+ "s301": {
+  "source": "OMNI/OMNI_1980_10.pdf",
+  "page": 66,
+  "box": [
+   51.4,
+   67.7,
+   65.6,
+   97.7
+  ]
+ },
+ "s302": {
+  "source": "OMNI/OMNI_1987_05.pdf",
+  "page": 20,
+  "box": [
+   43.2,
+   31.0,
+   75.8,
+   99.0
+  ]
+ },
+ "s303": {
+  "source": "OMNI/OMNI_1982_04.pdf",
+  "page": 42,
+  "box": [
+   50.9,
+   7.7,
+   75.3,
+   59.7
+  ]
+ },
+ "s305": {
+  "source": "Mondo 2000/Mondo 2000 09.pdf",
+  "page": 69,
+  "box": [
+   10.1,
+   4.3,
+   38.3,
+   34.3
+  ]
+ },
+ "s306": {
+  "source": "BYTE/199503 Byte Magazine Vol 20-03 7 New Ways to Learn.pdf",
+  "page": 110,
+  "box": [
+   65.6,
+   61.0,
+   95.0,
+   91.0
+  ]
+ },
+ "s307": {
+  "source": "BYTE/199804 Byte Magazine Vol 23-04 Crash Proof.pdf",
+  "page": 143,
+  "box": [
+   6.0,
+   54.3,
+   61.6,
+   94.3
+  ]
+ },
+ "s310": {
+  "source": "OMNI/OMNI_1980_11.pdf",
+  "page": 46,
+  "box": [
+   63.6,
+   24.3,
+   95.2,
+   92.3
+  ]
+ },
+ "s313": {
+  "source": "OMNI/OMNI_1980_08.pdf",
+  "page": 52,
+  "box": [
+   9.2,
+   24.3,
+   68.2,
+   92.3
+  ]
+ },
+ "s314": {
+  "source": "BYTE/199204 Byte Magazine Vol 17-04 An Interface For All Senses.pdf",
+  "page": 147,
+  "box": [
+   6.1,
+   27.7,
+   36.3,
+   57.7
+  ]
+ },
+ "s315": {
+  "source": "BYTE/199505 Byte Magazine Vol 20-05 Your Next Mainframe.pdf",
+  "page": 18,
+  "box": [
+   46.6,
+   7.7,
+   75.6,
+   37.7
+  ]
+ },
+ "s319": {
+  "source": "BYTE/199204 Byte Magazine Vol 17-04 An Interface For All Senses.pdf",
+  "page": 269,
+  "box": [
+   34.4,
+   41.0,
+   64.6,
+   71.0
+  ]
+ },
+ "s320": {
+  "source": "Verbum/Verbum 3.3 (1989).pdf",
+  "page": 17,
+  "box": [
+   14.6,
+   7.7,
+   52.7,
+   47.7
+  ]
+ },
+ "s322": {
+  "source": "OMNI/OMNI_1979_03.pdf",
+  "page": 46,
+  "box": [
+   73.0,
+   7.7,
+   96.8,
+   59.7
+  ]
+ },
+ "s326": {
+  "source": "OMNI/OMNI_1990_12.pdf",
+  "page": 32,
+  "box": [
+   7.7,
+   44.3,
+   22.6,
+   74.3
+  ]
+ },
+ "s329": {
+  "source": "BYTE/199006 Byte Magazine Vol 15-06 Windows 3.0.pdf",
+  "page": 259,
+  "box": [
+   1.4,
+   7.7,
+   68.3,
+   75.7
+  ]
+ },
+ "s330": {
+  "source": "BYTE/199805 Byte Magazine Vol 23-05 Soup Up Java.pdf",
+  "page": 65,
+  "box": [
+   29.0,
+   11.0,
+   58.5,
+   41.0
+  ]
+ },
+ "s331": {
+  "source": "OMNI/Best_of_OMNI_6_1983.pdf",
+  "page": 47,
+  "box": [
+   5.1,
+   7.7,
+   37.6,
+   75.7
+  ]
+ },
+ "s332": {
+  "source": "OMNI/OMNI_1984_10.pdf",
+  "page": 8,
+  "box": [
+   36.4,
+   64.3,
+   64.5,
+   94.3
+  ]
+ },
+ "s333": {
+  "source": "OMNI/OMNI_1981_05.pdf",
+  "page": 34,
+  "box": [
+   58.7,
+   4.3,
+   90.1,
+   72.3
+  ]
+ },
+ "s340": {
+  "source": "BYTE/199206 Byte Magazine Vol 17-06 Managing Infoglut.pdf",
+  "page": 60,
+  "box": [
+   29.7,
+   24.3,
+   98.6,
+   92.3
+  ]
+ },
+ "s341": {
+  "source": "BYTE/199805 Byte Magazine Vol 23-05 Soup Up Java.pdf",
+  "page": 151,
+  "box": [
+   1.4,
+   1.0,
+   31.0,
+   31.0
+  ]
+ },
+ "s344": {
+  "source": "BYTE/199210 Byte Magazine Vol 17-10 NT-Local Bus-Removable Storage x1ocpp.pdf",
+  "page": 13,
+  "box": [
+   43.7,
+   31.0,
+   73.7,
+   61.0
+  ]
+ },
+ "s346": {
+  "source": "BYTE/199110 Byte Magazine Vol 16-10 Does it Pay to Plug and Play.pdf",
+  "page": 13,
+  "box": [
+   15.5,
+   1.0,
+   45.5,
+   31.0
+  ]
+ },
+ "s347": {
+  "source": "Mondo 2000/Mondo 2000 05.pdf",
+  "page": 3,
+  "box": [
+   63.3,
+   34.3,
+   91.6,
+   64.3
+  ]
+ },
+ "s348": {
+  "source": "BYTE/199210 Byte Magazine Vol 17-10 NT-Local Bus-Removable Storage x1ocpp.pdf",
+  "page": 65,
+  "box": [
+   20.3,
+   21.0,
+   50.5,
+   51.0
+  ]
+ },
+ "s350": {
+  "source": "BYTE/199709 Byte Magazine Vol 22-09 ActiveX Demystified.pdf",
+  "page": 12,
+  "box": [
+   65.9,
+   54.3,
+   95.4,
+   84.3
+  ]
+ },
+ "s351": {
+  "source": "BYTE/199004 Byte Magazine Vol 15-04 Mac IIfx.pdf",
+  "page": 173,
+  "box": [
+   66.8,
+   4.3,
+   96.7,
+   34.3
+  ]
+ },
+ "s353": {
+  "source": "OMNI/OMNI_1979_12.pdf",
+  "page": 50,
+  "box": [
+   9.5,
+   27.7,
+   41.9,
+   95.7
+  ]
+ },
+ "s354": {
+  "source": "BYTE/199202 Byte Magazine Vol 17-02 Tomorrows Chips.pdf",
+  "page": 94,
+  "box": [
+   67.8,
+   64.3,
+   98.1,
+   94.3
+  ]
+ },
+ "s356": {
+  "source": "BYTE/199404 Byte Magazine Vol 19-04 First PowerPCs.pdf",
+  "page": 31,
+  "box": [
+   65.9,
+   47.7,
+   95.4,
+   77.7
+  ]
+ },
+ "s357": {
+  "source": "BYTE/199104 Byte Magazine Vol 16-04 Soviet Computing.pdf",
+  "page": 9,
+  "box": [
+   1.4,
+   34.3,
+   32.2,
+   64.3
+  ]
+ },
+ "s358": {
+  "source": "OMNI/OMNI_1989_09.pdf",
+  "page": 37,
+  "box": [
+   7.7,
+   17.7,
+   27.7,
+   57.7
+  ]
+ },
+ "s359": {
+  "source": "BYTE/199008 Byte Magazine Vol 15-08 386SX Showdown.pdf",
+  "page": 165,
+  "box": [
+   1.4,
+   7.7,
+   31.6,
+   37.7
+  ]
+ },
+ "s360": {
+  "source": "BYTE/199709 Byte Magazine Vol 22-09 ActiveX Demystified.pdf",
+  "page": 113,
+  "box": [
+   38.4,
+   1.0,
+   68.1,
+   31.0
+  ]
+ },
+ "s361": {
+  "source": "OMNI/Best_of_OMNI_6_1983.pdf",
+  "page": 47,
+  "box": [
+   49.6,
+   7.7,
+   82.0,
+   75.7
+  ]
+ },
+ "s364": {
+  "source": "OMNI/OMNI_1984_02.pdf",
+  "page": 19,
+  "box": [
+   47.4,
+   24.3,
+   78.5,
+   92.3
+  ]
+ },
+ "s365": {
+  "source": "Mondo 2000/Mondo 2000 09.pdf",
+  "page": 102,
+  "box": [
+   45.8,
+   61.0,
+   74.2,
+   91.0
+  ]
+ },
+ "s366": {
+  "source": "BYTE/199805 Byte Magazine Vol 23-05 Soup Up Java.pdf",
+  "page": 65,
+  "box": [
+   65.9,
+   67.7,
+   95.4,
+   97.7
+  ]
+ },
+ "s373": {
+  "source": "OMNI/OMNI_1991_02.pdf",
+  "page": 33,
+  "box": [
+   20.2,
+   7.7,
+   88.7,
+   75.7
+  ]
+ },
+ "s375": {
+  "source": "OMNI/OMNI_1981_09.pdf",
+  "page": 26,
+  "box": [
+   15.9,
+   17.7,
+   47.6,
+   85.7
+  ]
+ },
+ "s376": {
+  "source": "OMNI/OMNI_1979_11.pdf",
+  "page": 69,
+  "box": [
+   5.7,
+   57.7,
+   43.2,
+   97.7
+  ]
+ },
+ "s378": {
+  "source": "BYTE/198910 Byte Magazine Vol 14-10 Mac Portable.pdf",
+  "page": 66,
+  "box": [
+   67.1,
+   54.3,
+   97.2,
+   84.3
+  ]
+ },
+ "s380": {
+  "source": "OMNI/OMNI_1986_06.pdf",
+  "page": 32,
+  "box": [
+   0.7,
+   44.3,
+   14.9,
+   74.3
+  ]
+ },
+ "s381": {
+  "source": "Mondo 2000/Mondo 2000 03.pdf",
+  "page": 60,
+  "box": [
+   39.7,
+   34.3,
+   67.1,
+   64.3
+  ]
+ },
+ "s382": {
+  "source": "BYTE/199206 Byte Magazine Vol 17-06 Managing Infoglut.pdf",
+  "page": 42,
+  "box": [
+   40.6,
+   57.7,
+   96.1,
+   97.7
+  ]
+ },
+ "s386": {
+  "source": "OMNI/OMNI_1984_03.pdf",
+  "page": 32,
+  "box": [
+   35.2,
+   11.0,
+   66.7,
+   79.0
+  ]
+ },
+ "s390": {
+  "source": "BYTE/199801 Byte Magazine Vol 23-01 Next Years Top Tech.pdf",
+  "page": 126,
+  "box": [
+   19.8,
+   27.7,
+   49.3,
+   57.7
+  ]
+ },
+ "s391": {
+  "source": "BYTE/198909 Byte Magazine Vol 14-09 Apricot 80486-Multiuser OSes-Database Trends.pdf",
+  "page": 289,
+  "box": [
+   43.5,
+   11.0,
+   95.8,
+   63.0
+  ]
+ },
+ "s392": {
+  "source": "OMNI/OMNI_1982_12.pdf",
+  "page": 53,
+  "box": [
+   37.7,
+   27.7,
+   92.7,
+   57.7
+  ]
+ },
+ "s393": {
+  "source": "Verbum/Verbum 3.3 (1989).pdf",
+  "page": 20,
+  "box": [
+   23.3,
+   41.0,
+   51.5,
+   71.0
+  ]
+ },
+ "s394": {
+  "source": "BYTE/199110 Byte Magazine Vol 16-10 Does it Pay to Plug and Play.pdf",
+  "page": 12,
+  "box": [
+   20.1,
+   1.0,
+   50.0,
+   31.0
+  ]
+ },
+ "s396": {
+  "source": "OMNI/OMNI_1981_05.pdf",
+  "page": 34,
+  "box": [
+   15.7,
+   1.0,
+   47.1,
+   69.0
+  ]
+ },
+ "s398": {
+  "source": "BYTE/199008 Byte Magazine Vol 15-08 386SX Showdown.pdf",
+  "page": 177,
+  "box": [
+   39.2,
+   14.3,
+   92.0,
+   66.3
+  ]
+ },
+ "s400": {
+  "source": "BYTE/199107 Byte Magazine Vol 16-07 DOS 5.0.pdf",
+  "page": 300,
+  "box": [
+   6.2,
+   21.0,
+   59.8,
+   73.0
+  ]
+ },
+ "s401": {
+  "source": "BYTE/199805 Byte Magazine Vol 23-05 Soup Up Java.pdf",
+  "page": 19,
+  "box": [
+   43.3,
+   14.3,
+   95.3,
+   66.3
+  ]
+ },
+ "s404": {
+  "source": "OMNI/Best_of_OMNI_4_1982.pdf",
+  "page": 11,
+  "box": [
+   24.1,
+   27.7,
+   48.0,
+   79.7
+  ]
+ },
+ "s407": {
+  "source": "BYTE/199404 Byte Magazine Vol 19-04 First PowerPCs.pdf",
+  "page": 170,
+  "box": [
+   19.9,
+   51.0,
+   49.5,
+   81.0
+  ]
+ },
+ "s409": {
+  "source": "Mondo 2000/Mondo 2000 05.pdf",
+  "page": 130,
+  "box": [
+   23.5,
+   14.3,
+   88.1,
+   82.3
+  ]
+ },
+ "s411": {
+  "source": "OMNI/OMNI_1990_02.pdf",
+  "page": 8,
+  "box": [
+   20.0,
+   64.3,
+   49.8,
+   94.3
+  ]
+ },
+ "s412": {
+  "source": "BYTE/199209 Byte Magazine Vol 17-09 Photonics.pdf",
+  "page": 18,
+  "box": [
+   67.5,
+   21.0,
+   97.6,
+   51.0
+  ]
+ },
+ "s413": {
+  "source": "BYTE/199208 Byte Magazine Vol 17-08 Real-Time Computing.pdf",
+  "page": 153,
+  "box": [
+   67.8,
+   67.7,
+   98.1,
+   97.7
+  ]
+ },
+ "s414": {
+  "source": "OMNI/OMNI_1995_Fall.pdf",
+  "page": 28,
+  "box": [
+   0.7,
+   34.3,
+   36.2,
+   86.3
+  ]
+ },
+ "s416": {
+  "source": "OMNI/OMNI_1984_06.pdf",
+  "page": 27,
+  "box": [
+   5.0,
+   27.7,
+   36.5,
+   95.7
+  ]
+ },
+ "s417": {
+  "source": "OMNI/OMNI_1979_11.pdf",
+  "page": 69,
+  "box": [
+   66.8,
+   51.0,
+   94.8,
+   81.0
+  ]
+ },
+ "s418": {
+  "source": "OMNI/OMNI_1989_03.pdf",
+  "page": 27,
+  "box": [
+   5.3,
+   4.3,
+   20.2,
+   34.3
+  ]
+ },
+ "s419": {
+  "source": "OMNI/OMNI_1986_01.pdf",
+  "page": 68,
+  "box": [
+   5.7,
+   1.0,
+   69.4,
+   69.0
+  ]
+ },
+ "s420": {
+  "source": "Mondo 2000/Mondo 2000 10.pdf",
+  "page": 90,
+  "box": [
+   1.3,
+   37.7,
+   28.6,
+   67.7
+  ]
+ },
+ "s421": {
+  "source": "BYTE/199710 Byte Magazine Vol 22-10 Your Next Net.pdf",
+  "page": 91,
+  "box": [
+   1.4,
+   24.3,
+   31.3,
+   54.3
+  ]
+ },
+ "s423": {
+  "source": "OMNI/OMNI_1983_04.pdf",
+  "page": 8,
+  "box": [
+   35.9,
+   64.3,
+   63.6,
+   94.3
+  ]
+ },
+ "s425": {
+  "source": "BYTE/199706 Byte Magazine Vol 22-06 Secure Your Net.pdf",
+  "page": 104,
+  "box": [
+   57.2,
+   37.7,
+   97.2,
+   77.7
+  ]
+ },
+ "s429": {
+  "source": "OMNI/OMNI_1985_02.pdf",
+  "page": 38,
+  "box": [
+   59.1,
+   4.3,
+   72.9,
+   34.3
+  ]
+ },
+ "s431": {
+  "source": "OMNI/OMNI_1994_09.pdf",
+  "page": 37,
+  "box": [
+   10.1,
+   14.3,
+   74.4,
+   82.3
+  ]
+ },
+ "s433": {
+  "source": "Mondo 2000/Mondo 2000 13.pdf",
+  "page": 49,
+  "box": [
+   45.2,
+   1.0,
+   98.2,
+   31.0
+  ]
+ },
+ "s436": {
+  "source": "Verbum/Verbum 1.3 (1987).pdf",
+  "page": 31,
+  "box": [
+   32.4,
+   24.3,
+   60.9,
+   54.3
+  ]
+ },
+ "s439": {
+  "source": "Mondo 2000/Mondo 2000 05.pdf",
+  "page": 61,
+  "box": [
+   10.2,
+   41.0,
+   59.7,
+   93.0
+  ]
+ },
+ "s443": {
+  "source": "OMNI/OMNI_1992_02.pdf",
+  "page": 5,
+  "box": [
+   18.9,
+   41.0,
+   47.1,
+   71.0
+  ]
+ },
+ "s446": {
+  "source": "BYTE/199510 Byte Magazine Vol 20-10 The PC is Dead.pdf",
+  "page": 4,
+  "box": [
+   25.5,
+   57.7,
+   56.2,
+   87.7
+  ]
+ },
+ "s447": {
+  "source": "Mondo 2000/Mondo 2000 11.pdf",
+  "page": 86,
+  "box": [
+   15.1,
+   67.7,
+   44.5,
+   97.7
+  ]
+ },
+ "s449": {
+  "source": "BYTE/199804 Byte Magazine Vol 23-04 Crash Proof.pdf",
+  "page": 143,
+  "box": [
+   33.8,
+   4.3,
+   63.4,
+   34.3
+  ]
+ },
+ "s452": {
+  "source": "Mondo 2000/Mondo 2000 11.pdf",
+  "page": 86,
+  "box": [
+   65.6,
+   67.7,
+   95.0,
+   97.7
+  ]
+ },
+ "s453": {
+  "source": "OMNI/OMNI_1979_03.pdf",
+  "page": 58,
+  "box": [
+   66.9,
+   27.7,
+   98.1,
+   95.7
+  ]
+ },
+ "s454": {
+  "source": "BYTE/199203 Byte Magazine Vol 17-03 Memory and Storage Advances.pdf",
+  "page": 18,
+  "box": [
+   15.6,
+   17.7,
+   45.8,
+   47.7
+  ]
+ },
+ "s456": {
+  "source": "BYTE/199804 Byte Magazine Vol 23-04 Crash Proof.pdf",
+  "page": 12,
+  "box": [
+   34.0,
+   17.7,
+   63.7,
+   47.7
+  ]
+ },
+ "s458": {
+  "source": "OMNI/OMNI_1980_10.pdf",
+  "page": 85,
+  "box": [
+   10.1,
+   11.0,
+   48.0,
+   51.0
+  ]
+ },
+ "s459": {
+  "source": "OMNI/OMNI_1980_10.pdf",
+  "page": 18,
+  "box": [
+   10.0,
+   1.0,
+   73.8,
+   69.0
+  ]
+ },
+ "s460": {
+  "source": "OMNI/OMNI_1982_02.pdf",
+  "page": 81,
+  "box": [
+   5.7,
+   7.7,
+   33.5,
+   37.7
+  ]
+ },
+ "s461": {
+  "source": "BYTE/199801 Byte Magazine Vol 23-01 Next Years Top Tech.pdf",
+  "page": 13,
+  "box": [
+   1.4,
+   1.0,
+   40.5,
+   41.0
+  ]
+ },
+ "s464": {
+  "source": "BYTE/199605 Byte Magazine Vol 21-05 Unix vs NT.pdf",
+  "page": 138,
+  "box": [
+   56.7,
+   1.0,
+   96.3,
+   41.0
+  ]
+ },
+ "s465": {
+  "source": "OMNI/OMNI_1984_08.pdf",
+  "page": 67,
+  "box": [
+   39.4,
+   24.3,
+   98.5,
+   92.3
+  ]
+ },
+ "s467": {
+  "source": "BYTE/198910 Byte Magazine Vol 14-10 Mac Portable.pdf",
+  "page": 341,
+  "box": [
+   39.2,
+   7.7,
+   69.3,
+   37.7
+  ]
+ },
+ "s468": {
+  "source": "BYTE/199201 Byte Magazine Vol 17-01 Developing Applications Across Platforms.pdf",
+  "page": 217,
+  "box": [
+   53.6,
+   67.7,
+   96.2,
+   97.7
+  ]
+ },
+ "s473": {
+  "source": "OMNI/OMNI_1979_10.pdf",
+  "page": 38,
+  "box": [
+   40.1,
+   4.3,
+   64.7,
+   56.3
+  ]
+ },
+ "s474": {
+  "source": "OMNI/OMNI_1979_05.pdf",
+  "page": 31,
+  "box": [
+   50.5,
+   37.7,
+   74.8,
+   89.7
+  ]
+ },
+ "s475": {
+  "source": "Mondo 2000/Mondo 2000 01.pdf",
+  "page": 2,
+  "box": [
+   1.3,
+   44.3,
+   49.8,
+   96.3
+  ]
+ },
+ "s477": {
+  "source": "BYTE/199109 Byte Magazine Vol 16-09 64bit Computing - 3rd Gen CDRoms - Group Schedulers.pdf",
+  "page": 258,
+  "box": [
+   43.7,
+   4.3,
+   84.0,
+   44.3
+  ]
+ },
+ "s479": {
+  "source": "BYTE/199203 Byte Magazine Vol 17-03 Memory and Storage Advances.pdf",
+  "page": 18,
+  "box": [
+   67.5,
+   21.0,
+   97.6,
+   51.0
+  ]
+ },
+ "s481": {
+  "source": "BYTE/199109 Byte Magazine Vol 16-09 64bit Computing - 3rd Gen CDRoms - Group Schedulers.pdf",
+  "page": 117,
+  "box": [
+   29.3,
+   1.0,
+   97.2,
+   69.0
+  ]
+ },
+ "s484": {
+  "source": "BYTE/199006 Byte Magazine Vol 15-06 Windows 3.0.pdf",
+  "page": 255,
+  "box": [
+   30.1,
+   1.0,
+   71.3,
+   41.0
+  ]
+ },
+ "s485": {
+  "source": "BYTE/199801 Byte Magazine Vol 23-01 Next Years Top Tech.pdf",
+  "page": 153,
+  "box": [
+   15.1,
+   4.3,
+   44.5,
+   34.3
+  ]
+ },
+ "s486": {
+  "source": "BYTE/199706 Byte Magazine Vol 22-06 Secure Your Net.pdf",
+  "page": 12,
+  "box": [
+   61.9,
+   17.7,
+   91.6,
+   47.7
+  ]
+ },
+ "s487": {
+  "source": "OMNI/OMNI_1984_01.pdf",
+  "page": 24,
+  "box": [
+   62.7,
+   64.3,
+   90.8,
+   94.3
+  ]
+ },
+ "s488": {
+  "source": "OMNI/OMNI_1984_03.pdf",
+  "page": 32,
+  "box": [
+   7.1,
+   7.7,
+   38.7,
+   75.7
+  ]
+ },
+ "s489": {
+  "source": "OMNI/OMNI_1983_04.pdf",
+  "page": 8,
+  "box": [
+   10.0,
+   64.3,
+   37.7,
+   94.3
+  ]
+ },
+ "s490": {
+  "source": "OMNI/OMNI_1985_12.pdf",
+  "page": 40,
+  "box": [
+   22.2,
+   4.3,
+   35.9,
+   34.3
+  ]
+ },
+ "s494": {
+  "source": "Verbum/Verbum 2.1 (1988).pdf",
+  "page": 36,
+  "box": [
+   40.6,
+   64.3,
+   68.6,
+   94.3
+  ]
+ },
+ "s496": {
+  "source": "BYTE/199203 Byte Magazine Vol 17-03 Memory and Storage Advances.pdf",
+  "page": 63,
+  "box": [
+   1.4,
+   57.7,
+   77.5,
+   97.7
+  ]
+ },
+ "s499": {
+  "source": "BYTE/199503 Byte Magazine Vol 20-03 7 New Ways to Learn.pdf",
+  "page": 183,
+  "box": [
+   56.4,
+   17.7,
+   85.8,
+   47.7
+  ]
+ },
+ "s500": {
+  "source": "OMNI/OMNI_1980_08.pdf",
+  "page": 52,
+  "box": [
+   75.8,
+   24.3,
+   89.5,
+   54.3
+  ]
+ },
+ "s503": {
+  "source": "OMNI/OMNI_1983_05.pdf",
+  "page": 91,
+  "box": [
+   5.7,
+   4.3,
+   69.7,
+   72.3
+  ]
+ },
+ "s504": {
+  "source": "Mondo 2000/Mondo 2000 08.pdf",
+  "page": 90,
+  "box": [
+   65.9,
+   47.7,
+   93.5,
+   77.7
+  ]
+ },
+ "s506": {
+  "source": "BYTE/199407 Byte Magazine Vol 19-07 PC Telephony.pdf",
+  "page": 10,
+  "box": [
+   1.4,
+   44.3,
+   30.5,
+   74.3
+  ]
+ },
+ "s507": {
+  "source": "OMNI/OMNI_1979_06.pdf",
+  "page": 93,
+  "box": [
+   13.6,
+   21.0,
+   45.2,
+   89.0
+  ]
+ },
+ "s508": {
+  "source": "Mondo 2000/Mondo 2000 11.pdf",
+  "page": 118,
+  "box": [
+   70.9,
+   1.0,
+   98.7,
+   31.0
+  ]
+ },
+ "s509": {
+  "source": "OMNI/OMNI_1989_03.pdf",
+  "page": 27,
+  "box": [
+   19.3,
+   7.7,
+   53.3,
+   75.7
+  ]
+ },
+ "s513": {
+  "source": "OMNI/OMNI_1980_06.pdf",
+  "page": 41,
+  "box": [
+   79.6,
+   67.7,
+   99.3,
+   97.7
+  ]
+ },
+ "s517": {
+  "source": "OMNI/OMNI_1984_10.pdf",
+  "page": 8,
+  "box": [
+   10.1,
+   67.7,
+   38.2,
+   97.7
+  ]
+ },
+ "s519": {
+  "source": "OMNI/OMNI_1982_06.pdf",
+  "page": 39,
+  "box": [
+   42.4,
+   17.7,
+   74.5,
+   85.7
+  ]
+ },
+ "s521": {
+  "source": "BYTE/199706 Byte Magazine Vol 22-06 Secure Your Net.pdf",
+  "page": 6,
+  "box": [
+   52.6,
+   31.0,
+   82.3,
+   61.0
+  ]
+ },
+ "s522": {
+  "source": "OMNI/Best_of_OMNI_3_1982.pdf",
+  "page": 77,
+  "box": [
+   22.9,
+   1.0,
+   55.3,
+   69.0
+  ]
+ },
+ "s523": {
+  "source": "BYTE/199004 Byte Magazine Vol 15-04 Mac IIfx.pdf",
+  "page": 287,
+  "box": [
+   6.1,
+   24.3,
+   58.7,
+   76.3
+  ]
+ },
+ "s525": {
+  "source": "Mondo 2000/Mondo 2000 09.pdf",
+  "page": 94,
+  "box": [
+   1.3,
+   1.0,
+   65.1,
+   69.0
+  ]
+ },
+ "s527": {
+  "source": "OMNI/OMNI_1987_07.pdf",
+  "page": 30,
+  "box": [
+   72.1,
+   41.0,
+   91.3,
+   81.0
+  ]
+ },
+ "s530": {
+  "source": "BYTE/199004 Byte Magazine Vol 15-04 Mac IIfx.pdf",
+  "page": 244,
+  "box": [
+   34.3,
+   37.7,
+   76.5,
+   67.7
+  ]
+ },
+ "s531": {
+  "source": "BYTE/199302 Byte Magazine Vol 18-02 Create CD-ROMs.pdf",
+  "page": 2,
+  "box": [
+   50.7,
+   1.0,
+   95.1,
+   31.0
+  ]
+ },
+ "s532": {
+  "source": "OMNI/OMNI_1990_06.pdf",
+  "page": 27,
+  "box": [
+   46.9,
+   47.7,
+   66.7,
+   87.7
+  ]
+ },
+ "s533": {
+  "source": "OMNI/OMNI_1980_12.pdf",
+  "page": 33,
+  "box": [
+   9.2,
+   24.3,
+   27.6,
+   64.3
+  ]
+ },
+ "s534": {
+  "source": "BYTE/199307 Byte Magazine Vol 18-08 Pentium PCs.pdf",
+  "page": 289,
+  "box": [
+   6.0,
+   54.3,
+   45.8,
+   94.3
+  ]
+ },
+ "s535": {
+  "source": "BYTE/199706 Byte Magazine Vol 22-06 Secure Your Net.pdf",
+  "page": 125,
+  "box": [
+   34.0,
+   17.7,
+   63.7,
+   47.7
+  ]
+ },
+ "s537": {
+  "source": "BYTE/199801 Byte Magazine Vol 23-01 Next Years Top Tech.pdf",
+  "page": 130,
+  "box": [
+   65.9,
+   27.7,
+   95.4,
+   57.7
+  ]
+ },
+ "s538": {
+  "source": "OMNI/Best_of_OMNI_1_1980.pdf",
+  "page": 23,
+  "box": [
+   51.1,
+   1.0,
+   65.1,
+   31.0
+  ]
+ },
+ "s539": {
+  "source": "BYTE/198909 Byte Magazine Vol 14-09 Apricot 80486-Multiuser OSes-Database Trends.pdf",
+  "page": 289,
+  "box": [
+   1.4,
+   37.7,
+   41.6,
+   77.7
+  ]
+ },
+ "s541": {
+  "source": "Mondo 2000/Mondo 2000 06.pdf",
+  "page": 84,
+  "box": [
+   66.5,
+   44.3,
+   94.3,
+   74.3
+  ]
+ },
+ "s544": {
+  "source": "BYTE/198910 Byte Magazine Vol 14-10 Mac Portable.pdf",
+  "page": 291,
+  "box": [
+   52.6,
+   54.3,
+   92.6,
+   94.3
+  ]
+ },
+ "s545": {
+  "source": "Mondo 2000/Mondo 2000 06.pdf",
+  "page": 84,
+  "box": [
+   57.8,
+   1.0,
+   85.7,
+   31.0
+  ]
+ },
+ "s546": {
+  "source": "Mondo 2000/Mondo 2000 12.pdf",
+  "page": 114,
+  "box": [
+   1.3,
+   14.3,
+   38.9,
+   54.3
+  ]
+ },
+ "s547": {
+  "source": "BYTE/199009 Byte Magazine Vol 15-09 15th Anniversary Summit.pdf",
+  "page": 285,
+  "box": [
+   67.1,
+   57.7,
+   97.2,
+   87.7
+  ]
+ },
+ "s549": {
+  "source": "BYTE/199804 Byte Magazine Vol 23-04 Crash Proof.pdf",
+  "page": 25,
+  "box": [
+   43.3,
+   11.0,
+   83.3,
+   51.0
+  ]
+ },
+ "s550": {
+  "source": "OMNI/OMNI_1979_10.pdf",
+  "page": 38,
+  "box": [
+   0.7,
+   1.0,
+   19.5,
+   41.0
+  ]
+ },
+ "s551": {
+  "source": "BYTE/199209 Byte Magazine Vol 17-09 Photonics.pdf",
+  "page": 257,
+  "box": [
+   6.2,
+   21.0,
+   36.8,
+   51.0
+  ]
+ },
+ "s554": {
+  "source": "OMNI/OMNI_1984_08.pdf",
+  "page": 67,
+  "box": [
+   13.5,
+   1.0,
+   44.9,
+   69.0
+  ]
+ },
+ "s560": {
+  "source": "Mondo 2000/Mondo 2000 13.pdf",
+  "page": 38,
+  "box": [
+   58.3,
+   41.0,
+   97.8,
+   71.0
+  ]
+ },
+ "s561": {
+  "source": "BYTE/199502 Byte Magazine Vol 20-02 The New World of Novell.pdf",
+  "page": 105,
+  "box": [
+   6.2,
+   7.7,
+   36.7,
+   37.7
+  ]
+ },
+ "s563": {
+  "source": "OMNI/OMNI_1986_06.pdf",
+  "page": 32,
+  "box": [
+   83.1,
+   4.3,
+   97.3,
+   34.3
+  ]
+ },
+ "s564": {
+  "source": "OMNI/OMNI_1979_05.pdf",
+  "page": 34,
+  "box": [
+   48.4,
+   24.3,
+   72.7,
+   76.3
+  ]
+ },
+ "s565": {
+  "source": "OMNI/OMNI_1979_03.pdf",
+  "page": 70,
+  "box": [
+   34.8,
+   1.0,
+   65.9,
+   69.0
+  ]
+ },
+ "s566": {
+  "source": "BYTE/199502 Byte Magazine Vol 20-02 The New World of Novell.pdf",
+  "page": 105,
+  "box": [
+   63.3,
+   4.3,
+   93.8,
+   34.3
+  ]
+ },
+ "s567": {
+  "source": "BYTE/199709 Byte Magazine Vol 22-09 ActiveX Demystified.pdf",
+  "page": 113,
+  "box": [
+   1.4,
+   61.0,
+   31.0,
+   91.0
+  ]
+ },
+ "s569": {
+  "source": "OMNI/OMNI_1981_11.pdf",
+  "page": 40,
+  "box": [
+   1.3,
+   1.0,
+   29.4,
+   31.0
+  ]
+ },
+ "s578": {
+  "source": "BYTE/198909 Byte Magazine Vol 14-09 Apricot 80486-Multiuser OSes-Database Trends.pdf",
+  "page": 49,
+  "box": [
+   66.2,
+   67.7,
+   95.8,
+   97.7
+  ]
+ },
+ "s580": {
+  "source": "BYTE/199706 Byte Magazine Vol 22-06 Secure Your Net.pdf",
+  "page": 6,
+  "box": [
+   24.7,
+   24.3,
+   54.4,
+   54.3
+  ]
+ },
+ "s587": {
+  "source": "OMNI/OMNI_1992_10.pdf",
+  "page": 7,
+  "box": [
+   55.7,
+   44.3,
+   84.6,
+   74.3
+  ]
+ },
+ "s588": {
+  "source": "BYTE/199503 Byte Magazine Vol 20-03 7 New Ways to Learn.pdf",
+  "page": 183,
+  "box": [
+   1.4,
+   24.3,
+   30.7,
+   54.3
+  ]
+ },
+ "s590": {
+  "source": "BYTE/199206 Byte Magazine Vol 17-06 Managing Infoglut.pdf",
+  "page": 42,
+  "box": [
+   1.9,
+   57.7,
+   43.2,
+   87.7
+  ]
+ },
+ "s594": {
+  "source": "OMNI/OMNI_1988_11.pdf",
+  "page": 20,
+  "box": [
+   0.7,
+   31.0,
+   35.4,
+   99.0
+  ]
+ },
+ "s597": {
+  "source": "OMNI/OMNI_1991_03.pdf",
+  "page": 17,
+  "box": [
+   53.6,
+   64.3,
+   83.9,
+   94.3
+  ]
+ },
+ "s601": {
+  "source": "Mondo 2000/Mondo 2000 07.pdf",
+  "page": 86,
+  "box": [
+   31.6,
+   31.0,
+   68.8,
+   71.0
+  ]
+ },
+ "s602": {
+  "source": "BYTE/199307 Byte Magazine Vol 18-08 Pentium PCs.pdf",
+  "page": 268,
+  "box": [
+   19.9,
+   34.3,
+   59.7,
+   74.3
+  ]
+ },
+ "s603": {
+  "source": "OMNI/Best_of_OMNI_3_1982.pdf",
+  "page": 10,
+  "box": [
+   78.6,
+   7.7,
+   92.4,
+   37.7
+  ]
+ },
+ "s605": {
+  "source": "OMNI/OMNI_1989_01.pdf",
+  "page": 48,
+  "box": [
+   67.8,
+   31.0,
+   82.6,
+   61.0
+  ]
+ },
+ "s606": {
+  "source": "OMNI/OMNI_1990_01.pdf",
+  "page": 22,
+  "box": [
+   34.3,
+   21.0,
+   64.3,
+   51.0
+  ]
+ },
+ "s607": {
+  "source": "BYTE/199801 Byte Magazine Vol 23-01 Next Years Top Tech.pdf",
+  "page": 153,
+  "box": [
+   65.6,
+   41.0,
+   95.0,
+   71.0
+  ]
+ },
+ "s608": {
+  "source": "OMNI/OMNI_1984_05.pdf",
+  "page": 29,
+  "box": [
+   19.8,
+   31.0,
+   51.0,
+   99.0
+  ]
+ },
+ "s610": {
+  "source": "OMNI/OMNI_1988_06.pdf",
+  "page": 70,
+  "box": [
+   10.2,
+   1.0,
+   38.5,
+   31.0
+  ]
+ },
+ "s611": {
+  "source": "OMNI/OMNI_1982_05.pdf",
+  "page": 42,
+  "box": [
+   1.3,
+   34.3,
+   29.5,
+   64.3
+  ]
+ },
+ "s612": {
+  "source": "Mondo 2000/Mondo 2000 12.pdf",
+  "page": 74,
+  "box": [
+   10.0,
+   1.0,
+   98.7,
+   69.0
+  ]
+ },
+ "s613": {
+  "source": "OMNI/OMNI_1987_02.pdf",
+  "page": 26,
+  "box": [
+   7.2,
+   44.3,
+   21.3,
+   74.3
+  ]
+ },
+ "s618": {
+  "source": "OMNI/OMNI_1984_05.pdf",
+  "page": 29,
+  "box": [
+   64.6,
+   34.3,
+   83.8,
+   64.3
+  ]
+ },
+ "s619": {
+  "source": "OMNI/OMNI_1983_11.pdf",
+  "page": 48,
+  "box": [
+   51.3,
+   1.0,
+   76.0,
+   53.0
+  ]
+ },
+ "s620": {
+  "source": "OMNI/OMNI_1990_01.pdf",
+  "page": 32,
+  "box": [
+   61.6,
+   4.3,
+   91.2,
+   34.3
+  ]
+ },
+ "s624": {
+  "source": "OMNI/OMNI_1981_09.pdf",
+  "page": 31,
+  "box": [
+   41.2,
+   1.0,
+   69.5,
+   31.0
+  ]
+ },
+ "s626": {
+  "source": "Mondo 2000/Mondo 2000 08.pdf",
+  "page": 55,
+  "box": [
+   65.9,
+   24.3,
+   93.5,
+   54.3
+  ]
+ },
+ "s628": {
+  "source": "Mondo 2000/Mondo 2000 07.pdf",
+  "page": 99,
+  "box": [
+   48.9,
+   27.7,
+   76.6,
+   57.7
+  ]
+ },
+ "s633": {
+  "source": "Mondo 2000/Mondo 2000 15.pdf",
+  "page": 4,
+  "box": [
+   23.5,
+   27.7,
+   88.1,
+   95.7
+  ]
+ },
+ "s634": {
+  "source": "BYTE/199311 Byte Magazine Vol 18-12 Advanced Graphics.pdf",
+  "page": 6,
+  "box": [
+   1.4,
+   1.0,
+   31.5,
+   31.0
+  ]
+ },
+ "s635": {
+  "source": "BYTE/199709 Byte Magazine Vol 22-09 ActiveX Demystified.pdf",
+  "page": 113,
+  "box": [
+   10.6,
+   4.3,
+   40.3,
+   34.3
+  ]
+ },
+ "s638": {
+  "source": "BYTE/199607 Byte Magazine Vol 21-07 Group War-Choice Awards.pdf",
+  "page": 198,
+  "box": [
+   67.1,
+   34.3,
+   97.2,
+   64.3
+  ]
+ },
+ "s640": {
+  "source": "OMNI/OMNI_1991_02.pdf",
+  "page": 59,
+  "box": [
+   39.0,
+   21.0,
+   69.0,
+   51.0
+  ]
+ },
+ "s641": {
+  "source": "OMNI/OMNI_1986_07.pdf",
+  "page": 23,
+  "box": [
+   42.4,
+   4.3,
+   74.5,
+   72.3
+  ]
+ },
+ "s643": {
+  "source": "BYTE/199004 Byte Magazine Vol 15-04 Mac IIfx.pdf",
+  "page": 65,
+  "box": [
+   24.8,
+   51.0,
+   54.7,
+   81.0
+  ]
+ },
+ "s646": {
+  "source": "Mondo 2000/Mondo 2000 13.pdf",
+  "page": 116,
+  "box": [
+   14.5,
+   4.3,
+   78.9,
+   72.3
+  ]
+ },
+ "s647": {
+  "source": "OMNI/OMNI_1984_06.pdf",
+  "page": 37,
+  "box": [
+   13.8,
+   31.0,
+   45.6,
+   99.0
+  ]
+ },
+ "s649": {
+  "source": "OMNI/OMNI_1980_06.pdf",
+  "page": 32,
+  "box": [
+   5.0,
+   57.7,
+   23.9,
+   97.7
+  ]
+ },
+ "s656": {
+  "source": "Mondo 2000/Mondo 2000 12.pdf",
+  "page": 108,
+  "box": [
+   1.3,
+   31.0,
+   65.1,
+   99.0
+  ]
+ },
+ "s657": {
+  "source": "Mondo 2000/Mondo 2000 03.pdf",
+  "page": 60,
+  "box": [
+   69.7,
+   4.3,
+   97.0,
+   34.3
+  ]
+ },
+ "s665": {
+  "source": "BYTE/199202 Byte Magazine Vol 17-02 Tomorrows Chips.pdf",
+  "page": 137,
+  "box": [
+   29.7,
+   57.7,
+   59.9,
+   87.7
+  ]
+ },
+ "s666": {
+  "source": "OMNI/OMNI_1989_09.pdf",
+  "page": 37,
+  "box": [
+   26.3,
+   37.7,
+   41.3,
+   67.7
+  ]
+ },
+ "s667": {
+  "source": "OMNI/Best_of_OMNI_1_1980.pdf",
+  "page": 23,
+  "box": [
+   68.6,
+   4.3,
+   82.7,
+   34.3
+  ]
+ },
+ "s671": {
+  "source": "Mondo 2000/Mondo 2000 08.pdf",
+  "page": 57,
+  "box": [
+   1.3,
+   41.0,
+   38.4,
+   81.0
+  ]
+ },
+ "s674": {
+  "source": "BYTE/199204 Byte Magazine Vol 17-04 An Interface For All Senses.pdf",
+  "page": 147,
+  "box": [
+   20.3,
+   51.0,
+   50.5,
+   81.0
+  ]
+ },
+ "s675": {
+  "source": "BYTE/199201 Byte Magazine Vol 17-01 Developing Applications Across Platforms.pdf",
+  "page": 157,
+  "box": [
+   29.9,
+   27.7,
+   60.2,
+   57.7
+  ]
+ },
+ "s676": {
+  "source": "BYTE/199510 Byte Magazine Vol 20-10 The PC is Dead.pdf",
+  "page": 170,
+  "box": [
+   28.8,
+   31.0,
+   83.6,
+   71.0
+  ]
+ },
+ "s677": {
+  "source": "BYTE/199505 Byte Magazine Vol 20-05 Your Next Mainframe.pdf",
+  "page": 185,
+  "box": [
+   46.4,
+   44.3,
+   86.9,
+   74.3
+  ]
+ },
+ "s678": {
+  "source": "OMNI/OMNI_1991_10.pdf",
+  "page": 12,
+  "box": [
+   24.2,
+   27.7,
+   53.4,
+   57.7
+  ]
+ },
+ "s679": {
+  "source": "OMNI/OMNI_1992_06.pdf",
+  "page": 26,
+  "box": [
+   6.0,
+   11.0,
+   35.3,
+   41.0
+  ]
+ },
+ "s680": {
+  "source": "OMNI/OMNI_1980_12.pdf",
+  "page": 44,
+  "box": [
+   34.8,
+   7.7,
+   66.0,
+   75.7
+  ]
+ },
+ "s684": {
+  "source": "OMNI/OMNI_1991_05.pdf",
+  "page": 24,
+  "box": [
+   39.3,
+   4.3,
+   69.7,
+   34.3
+  ]
+ },
+ "s685": {
+  "source": "Mondo 2000/Mondo 2000 12.pdf",
+  "page": 73,
+  "box": [
+   31.7,
+   4.3,
+   95.2,
+   72.3
+  ]
+ },
+ "s686": {
+  "source": "BYTE/199108 Byte Magazine Vol 16-08 Safe Data - 10 Years of Smalltalk - NCRs Pen-Based Portable.pdf",
+  "page": 101,
+  "box": [
+   1.4,
+   34.3,
+   31.0,
+   64.3
+  ]
+ },
+ "s690": {
+  "source": "OMNI/OMNI_1982_01.pdf",
+  "page": 46,
+  "box": [
+   40.8,
+   67.7,
+   68.9,
+   97.7
+  ]
+ },
+ "s691": {
+  "source": "BYTE/199109 Byte Magazine Vol 16-09 64bit Computing - 3rd Gen CDRoms - Group Schedulers.pdf",
+  "page": 175,
+  "box": [
+   1.4,
+   31.0,
+   41.6,
+   71.0
+  ]
+ },
+ "s692": {
+  "source": "BYTE/199307 Byte Magazine Vol 18-08 Pentium PCs.pdf",
+  "page": 289,
+  "box": [
+   43.1,
+   51.0,
+   82.9,
+   91.0
+  ]
+ },
+ "s698": {
+  "source": "Verbum/Verbum 3.3 (1989).pdf",
+  "page": 17,
+  "box": [
+   23.5,
+   61.0,
+   51.8,
+   91.0
+  ]
+ },
+ "s699": {
+  "source": "BYTE/199307 Byte Magazine Vol 18-08 Pentium PCs.pdf",
+  "page": 268,
+  "box": [
+   1.4,
+   4.3,
+   31.0,
+   34.3
+  ]
+ },
+ "s702": {
+  "source": "OMNI/OMNI_1992_06.pdf",
+  "page": 45,
+  "box": [
+   37.4,
+   34.3,
+   66.2,
+   64.3
+  ]
+ },
+ "s703": {
+  "source": "OMNI/OMNI_1986_03.pdf",
+  "page": 35,
+  "box": [
+   66.3,
+   7.7,
+   80.3,
+   37.7
+  ]
+ },
+ "s706": {
+  "source": "OMNI/OMNI_1994_11.pdf",
+  "page": 40,
+  "box": [
+   46.0,
+   67.7,
+   74.6,
+   97.7
+  ]
+ },
+ "s710": {
+  "source": "OMNI/OMNI_1984_12.pdf",
+  "page": 36,
+  "box": [
+   80.9,
+   1.0,
+   94.8,
+   31.0
+  ]
+ },
+ "s712": {
+  "source": "BYTE/199709 Byte Magazine Vol 22-09 ActiveX Demystified.pdf",
+  "page": 44,
+  "box": [
+   65.6,
+   37.7,
+   95.0,
+   67.7
+  ]
+ },
+ "s713": {
+  "source": "Mondo 2000/Mondo 2000 15.pdf",
+  "page": 29,
+  "box": [
+   41.2,
+   1.0,
+   69.5,
+   31.0
+  ]
+ },
+ "s714": {
+  "source": "OMNI/OMNI_1985_05.pdf",
+  "page": 10,
+  "box": [
+   31.7,
+   64.3,
+   59.6,
+   94.3
+  ]
+ },
+ "s715": {
+  "source": "BYTE/198901 Byte Magazine Vol 14-01 PC Communications and Annual Awards.pdf",
+  "page": 187,
+  "box": [
+   68.1,
+   31.0,
+   98.6,
+   61.0
+  ]
+ },
+ "s716": {
+  "source": "OMNI/OMNI_1980_12.pdf",
+  "page": 79,
+  "box": [
+   45.0,
+   17.7,
+   75.9,
+   85.7
+  ]
+ },
+ "s717": {
+  "source": "BYTE/199012 Byte Magazine Vol 15-13 State of the Art Advanced Graphics.pdf",
+  "page": 299,
+  "box": [
+   62.7,
+   47.7,
+   92.9,
+   77.7
+  ]
+ },
+ "s722": {
+  "source": "OMNI/OMNI_1980_12.pdf",
+  "page": 44,
+  "box": [
+   22.0,
+   14.3,
+   35.7,
+   44.3
+  ]
+ },
+ "s723": {
+  "source": "BYTE/199503 Byte Magazine Vol 20-03 7 New Ways to Learn.pdf",
+  "page": 16,
+  "box": [
+   19.6,
+   34.3,
+   60.7,
+   64.3
+  ]
+ },
+ "s726": {
+  "source": "BYTE/199210 Byte Magazine Vol 17-10 NT-Local Bus-Removable Storage x1ocpp.pdf",
+  "page": 367,
+  "box": [
+   1.4,
+   1.0,
+   31.5,
+   31.0
+  ]
+ },
+ "s729": {
+  "source": "OMNI/Best_of_OMNI_3_1982.pdf",
+  "page": 77,
+  "box": [
+   0.7,
+   17.7,
+   25.6,
+   69.7
+  ]
+ },
+ "s730": {
+  "source": "OMNI/OMNI_1985_12.pdf",
+  "page": 40,
+  "box": [
+   9.2,
+   31.0,
+   40.6,
+   99.0
+  ]
+ },
+ "s734": {
+  "source": "OMNI/OMNI_1992_01.pdf",
+  "page": 38,
+  "box": [
+   32.7,
+   64.3,
+   61.4,
+   94.3
+  ]
+ },
+ "s736": {
+  "source": "OMNI/OMNI_1987_02.pdf",
+  "page": 63,
+  "box": [
+   5.7,
+   4.3,
+   33.9,
+   34.3
+  ]
+ },
+ "s738": {
+  "source": "Mondo 2000/Mondo 2000 15.pdf",
+  "page": 29,
+  "box": [
+   45.6,
+   37.7,
+   83.6,
+   77.7
+  ]
+ },
+ "s739": {
+  "source": "OMNI/OMNI_1984_04.pdf",
+  "page": 42,
+  "box": [
+   13.8,
+   24.3,
+   27.9,
+   54.3
+  ]
+ },
+ "s742": {
+  "source": "Mondo 2000/Mondo 2000 17.pdf",
+  "page": 118,
+  "box": [
+   1.3,
+   7.7,
+   40.4,
+   37.7
+  ]
+ },
+ "s743": {
+  "source": "OMNI/OMNI_1980_12.pdf",
+  "page": 79,
+  "box": [
+   17.5,
+   24.3,
+   48.4,
+   92.3
+  ]
+ },
+ "s744": {
+  "source": "Mondo 2000/Mondo 2000 06.pdf",
+  "page": 46,
+  "box": [
+   5.7,
+   31.0,
+   69.1,
+   99.0
+  ]
+ },
+ "s745": {
+  "source": "OMNI/OMNI_1990_02.pdf",
+  "page": 21,
+  "box": [
+   6.1,
+   1.0,
+   74.6,
+   69.0
+  ]
+ },
+ "s747": {
+  "source": "BYTE/199605 Byte Magazine Vol 21-05 Unix vs NT.pdf",
+  "page": 191,
+  "box": [
+   66.2,
+   1.0,
+   95.8,
+   31.0
+  ]
+ },
+ "s748": {
+  "source": "OMNI/OMNI_1994_12.pdf",
+  "page": 12,
+  "box": [
+   5.7,
+   1.0,
+   95.2,
+   69.0
+  ]
+ },
+ "s750": {
+  "source": "OMNI/OMNI_1979_07.pdf",
+  "page": 51,
+  "box": [
+   19.8,
+   27.7,
+   63.2,
+   95.7
+  ]
+ },
+ "s751": {
+  "source": "OMNI/OMNI_1992_10.pdf",
+  "page": 41,
+  "box": [
+   32.7,
+   11.0,
+   98.2,
+   79.0
+  ]
+ },
+ "s754": {
+  "source": "BYTE/199004 Byte Magazine Vol 15-04 Mac IIfx.pdf",
+  "page": 287,
+  "box": [
+   53.1,
+   54.3,
+   93.4,
+   94.3
+  ]
+ },
+ "s756": {
+  "source": "OMNI/OMNI_1984_06.pdf",
+  "page": 38,
+  "box": [
+   35.4,
+   1.0,
+   95.2,
+   69.0
+  ]
+ },
+ "s757": {
+  "source": "OMNI/OMNI_1985_02.pdf",
+  "page": 38,
+  "box": [
+   15.8,
+   4.3,
+   50.9,
+   44.3
+  ]
+ },
+ "s759": {
+  "source": "BYTE/199309 Byte Magazine Vol 18-10 Video Computing.pdf",
+  "page": 296,
+  "box": [
+   15.5,
+   1.0,
+   45.5,
+   31.0
+  ]
+ },
+ "s760": {
+  "source": "OMNI/Best_of_OMNI_5_1983.pdf",
+  "page": 53,
+  "box": [
+   16.3,
+   1.0,
+   41.3,
+   53.0
+  ]
+ },
+ "s761": {
+  "source": "OMNI/OMNI_1978_10.pdf",
+  "page": 58,
+  "box": [
+   36.3,
+   24.3,
+   55.5,
+   64.3
+  ]
+ },
+ "s763": {
+  "source": "OMNI/OMNI_1984_08.pdf",
+  "page": 33,
+  "box": [
+   67.9,
+   41.0,
+   92.2,
+   93.0
+  ]
+ },
+ "s764": {
+  "source": "Mondo 2000/Mondo 2000 05.pdf",
+  "page": 61,
+  "box": [
+   36.7,
+   4.3,
+   65.0,
+   34.3
+  ]
+ },
+ "s765": {
+  "source": "OMNI/OMNI_1992_04.pdf",
+  "page": 36,
+  "box": [
+   37.2,
+   24.3,
+   65.9,
+   54.3
+  ]
+ },
+ "s767": {
+  "source": "Mondo 2000/Mondo 2000 05.pdf",
+  "page": 3,
+  "box": [
+   63.3,
+   4.3,
+   91.6,
+   34.3
+  ]
+ }
+}
