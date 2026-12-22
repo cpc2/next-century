@@ -115,6 +115,9 @@ function tuckPieces(layer,key){
   // Viewport position of the box point (u,v), after transform and translate.
   function frame(el){
     const cs = getComputedStyle(el), m = new DOMMatrix(cs.transform==='none'?undefined:cs.transform);
+    // Leave out the margin that holds a printed shadow: measure the picture itself.
+    const [px=1,py=px] = (el.style.getPropertyValue('--pad')||'1').split(',').map(Number);
+    m.a/=px; m.b/=px; m.c/=py; m.d/=py;
     const [tx=0,ty=0] = cs.translate==='none' ? [] : cs.translate.split(' ').map(parseFloat);
     const parent = el.offsetParent.getBoundingClientRect();
     const w = el.offsetWidth, h = el.offsetHeight;

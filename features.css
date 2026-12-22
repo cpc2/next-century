@@ -20,7 +20,7 @@
 .duet .spread:last-child article {margin:0 7% 0 auto}
 .illustration {position:absolute;inset:0;pointer-events:none;z-index:-1}
 .illustration img,.illustration::before,.illustration::after {
-  position:absolute;display:block;object-fit:cover;transform:translate(-50%,-50%) rotate(var(--turn,0deg));
+  position:absolute;display:block;object-fit:cover;transform:translate(-50%,-50%) rotate(var(--turn,0deg)) scale(var(--pad,1));
 }
 .illustration img {filter:sepia(.14) contrast(1.05) saturate(.95)}
 .illustration .bleed {z-index:-3}

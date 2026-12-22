@@ -5,7 +5,7 @@
 .illustration::after {z-index:-2}
 .collage .loose,.illustration .loose {filter:sepia(.1) drop-shadow(2px 4px 2px #0f0a1890)}
 .backing {display:none;position:absolute;inset:0;z-index:-1;overflow:hidden;pointer-events:none}
-.backing img {position:absolute;width:var(--w);height:auto;transform:translate(-50%,-50%) rotate(var(--turn));filter:sepia(.12) saturate(.9) brightness(.8)}
+.backing img {position:absolute;width:var(--w);height:auto;transform:translate(-50%,-50%) rotate(var(--turn)) scale(var(--pad,1));filter:sepia(.12) saturate(.9) brightness(.8)}
 .phone-only {display:none!important}
 @media(max-width:720px) {
   .backing {display:block}
@@ -17,6 +17,9 @@
 .collage .ripped,.duet .illustration .ripped,.back-cover .illustration .ripped,.crossings .ripped {clip-path:none!important}
 .collage .pasted {filter:saturate(.95) sepia(.12) contrast(1.05) brightness(.95) drop-shadow(1px 3px 2px #0f0a18a0)}
 .illustration .pasted {filter:sepia(.12) contrast(1.05) saturate(.95) drop-shadow(1px 3px 2px #0f0a18a0)}
+/* Their tint and shadow are already in the file (inked.js). The file is larger than the picture by the
+   room its shadow needs, and --pad scales it back up. */
+img.inked {filter:none!important}
 /* The strips of quoted words lie on top of the scraps. */
 .feature .illustration .pull {z-index:14}
 /* The last word of the issue is set larger than the other letters. */

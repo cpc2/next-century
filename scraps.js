@@ -174,6 +174,7 @@ function layScraps(layer,id) {
         img.style.top=at.y;
         img.style.setProperty('--turn',at.a);
       } else img.style.zIndex=loose?5:1;
+      ink(img,'scraps/'+file+'.avif');
       img.src='print/scraps/'+file+'.avif';
       layer.append(img);
     }

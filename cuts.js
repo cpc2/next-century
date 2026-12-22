@@ -763,5 +763,6 @@ function dress(img,path) {
     img.srcset=`print/paste/${path} ${cut[0]}w`;
     if(cut[2]) img.classList.add(cut[2]===2 ? 'ripped' : 'pasted');
   }
+  ink(img,path);
   img.src='print/'+path;
 }

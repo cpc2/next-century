@@ -45,6 +45,18 @@ const plates = (() => {
   const group=(attr,content)=>`<g ${attr}>${content}</g>`;
   const repeat=(n,fn)=>Array.from({length:n},(_,i)=>fn(i)).join('');
   const rings=(x,y,r,space,count,color=cream)=>repeat(count,i=>disc(x,y,r+i*space,'none',color,1.3));
+  // The printed tone of the photographs, for the flat colours between them:
+  // contrast 1.09, sepia .17, saturation .95, brightness .92.
+  const clip=n=>Math.max(0,Math.min(1,n));
+  const mix=(rows,c)=>rows.map(row=>row[0]*c[0]+row[1]*c[1]+row[2]*c[2]);
+  const toned=markup=>markup.replace(/#[0-9a-f]{3,8}(?=["\s])/gi,hex=>{
+    let x=hex.slice(1);
+    if(x.length<5)x=[...x].map(n=>n+n).join('');
+    let c=[0,2,4].map(i=>(parseInt(x.slice(i,i+2),16)/255-.5)*1.09+.5);
+    c=mix([[0.8968,0.1307,0.0321],[0.0593,0.9466,0.0286],[0.0462,0.0908,0.8523]],c);
+    c=mix([[0.9607,0.0358,0.0036],[0.0107,0.9857,0.0036],[0.0107,0.0358,0.9536]],c);
+    return '#'+c.map(n=>Math.round(clip(n*.92)*255).toString(16).padStart(2,'0')).join('')+x.slice(6);
+  });
   function draw(year) {
     let count=0;
     const prefix='plate'+year;
@@ -55,8 +67,10 @@ const plates = (() => {
       const points=clip==='disc' ? disc(50,50,49,black) :
         clip ? path(clip) : mask?'':path('M0 1L41 2 43 0 100 1 98 84 100 95 96 100 32 98 30 100 0 99Z');
       const crop=points ? `<clipPath id="${id}" transform="scale(${w/100} ${h/100})">${points}</clipPath>`:'';
+      // The file is larger than the picture by the room its printed shadow needs.
+      const [,,padX=1,padY=1]=inked[`small/${name}.avif`],iw=w*padX,ih=h*padY;
       return group(`transform="translate(${x} ${y}) rotate(${angle} ${w/2} ${h/2})" ${attrs}`,crop+
-        `<image href="print/small/${name}.avif" width="${w}" height="${h}" preserveAspectRatio="${mask?'none':'xMidYMid slice'}" ${points?'clip-path="url(#'+id+')"':''}/>`);
+        `<image href="print/inked/small/${name}.avif" x="${(w-iw)/2}" y="${(h-ih)/2}" width="${iw}" height="${ih}" preserveAspectRatio="${mask?'none':'xMidYMid slice'}" ${points?'clip-path="url(#'+id+')"':''}/>`);
     }
     const grid=paint('grid'),dots=paint('dots'),rib=paint('rib');
     const defs=`<defs>
@@ -149,7 +163,7 @@ const plates = (() => {
       break;
     }
     const layer=content=>`<svg viewBox="0 0 1500 400" aria-hidden="true" focusable="false">${content}</svg>`;
-    return [layer(defs+art),foreground ? layer(foreground) : ''];
+    return [layer(toned(defs+art)),foreground ? layer(foreground) : ''];
   }
 
   // Clippings crossing the top and bottom of the printed sheet. For each

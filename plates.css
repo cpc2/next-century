@@ -13,10 +13,10 @@
   background:#ebdcb9 url(print/paper.avif) center/cover;
   clip-path:var(--pulp);
 }
-.canvas {filter:contrast(1.09) sepia(.17) saturate(.95) brightness(.92)}
+.canvas {isolation:isolate}
 .canvas svg {overflow:visible}
 .era:has(.gatefold) {scroll-margin-top:calc(2 * var(--depth))}
-.gatefold .foreground {pointer-events:none;filter:sepia(.14) drop-shadow(4px 5px 2px #100f1080)}
+.gatefold .foreground {pointer-events:none}
 .gatefold .foreground::after {content:none}
 .print-layer::before,.print-layer::after,.canvas::after {
   content:"";position:absolute;inset:calc(-1 * var(--depth)) 0;pointer-events:none;
@@ -35,7 +35,7 @@
 .display .roman {font-family:var(--body);letter-spacing:-.032em}
 .display .script {font-style:italic;font-family: 'Times New Roman',serif;letter-spacing:-.055em}
 /* A type spread in two inks on uncoated stock. */
-#d2000 {--ink-field:linear-gradient(102deg,#f9f1d8ec 5%,#fdf7e7f2 68%,#d1c9a8)}
+#d2000 {--ink-field:linear-gradient(102deg,#f4eed2ec 5%,#f8f4dff2 68%,#d0c5a3)}
 #d2000 .canvas::after {
   clip-path:polygon(0 0,52% 0,51.8% 18%,52.3% 39%,51.6% 60%,51.8% 63%,51% 100%,0 100%);
 }
@@ -47,27 +47,27 @@
 @media (max-width:720px) {
   #d2000 .canvas::after {clip-path:polygon(0 0,60% 0,59.7% 72%,60% 100%,0 100%)}
 }
-#d2010 {--ink-field:linear-gradient(99deg,transparent 40%,#200923a6 56%,#110f1be0 85%,#29102677)}
+#d2010 {--ink-field:linear-gradient(99deg,transparent 40%,#130115a6 56%,#07050ee0 85%,#1c081977)}
 #d2010 .display :where(text) {fill:#fff3db;filter:drop-shadow(3px 4px #1e0a1e)}
 #d2010 .script {fill:#ff94b3;stroke:#ff94b3;stroke-width:2px}
 #d2010 .date {fill:#ff94b3}
-#d2020 {--ink-field:radial-gradient(ellipse 52% 98% at 24% 40%,#140d3ced 1%,#241140bb 56%,transparent 77%)}
+#d2020 {--ink-field:radial-gradient(ellipse 52% 98% at 24% 40%,#0a0529ed 1%,#190a2ebb 56%,transparent 77%)}
 #d2020 .display {left:4%;filter:drop-shadow(1px 3px 2px #1e062c)}
 #d2020 .light {font-family:Arial,sans-serif;letter-spacing:.04em;text-transform:uppercase}
 #d2020 .high {font-family:var(--body);fill:#efc0fc;text-transform:uppercase;letter-spacing:-.018em}
 #d2020 .script {fill:#fff4d8}
-#d2030 {--ink-field:linear-gradient(103deg,transparent 42%,#9ee3a4ee 53%,#c9ef9cf5 81%,#93da9ea8)}
+#d2030 {--ink-field:linear-gradient(103deg,transparent 42%,#a8daa0ee 53%,#cfe89df5 81%,#9dd199a8)}
 #d2030 .canvas::after {clip-path:polygon(47% 0,100% 0,100% 100%,42% 100%)}
 #d2030 .display {right:5%;width:45%}
 #d2030 .display :where(text) {fill:#0a211d}
 #d2030 .block {text-transform:uppercase;letter-spacing:-.065em}
 #d2030 .last {fill:#a30044}
-#d2040 {--ink-field:linear-gradient(80deg,#050615aa,#110c2bc9 32%,transparent 55%)}
+#d2040 {--ink-field:linear-gradient(80deg,#000008aa,#07031bc9 32%,transparent 55%)}
 #d2040 .display {transform:translateY(-50%) rotate(-5deg);left:3%}
 #d2040 .display :where(text) {fill:#fff2c6;filter:drop-shadow(3px 3px #20141d)}
 #d2040 .air {font-family:var(--headline);text-transform:uppercase;font-style:italic;letter-spacing:-.04em}
 #d2040 .mars {fill:#f4d94c;stroke:#20141d;stroke-width:6px}
-#d2050 {--ink-field:radial-gradient(ellipse 53% 103% at 75% 55%,#140d38e6 0%,#1b103eaa 50%,transparent 80%)}
+#d2050 {--ink-field:radial-gradient(ellipse 53% 103% at 75% 55%,#0a0426e6 0%,#11082caa 50%,transparent 80%)}
 #d2050 .display :where(text) {fill:#fff3d4;filter:drop-shadow(2px 3px 2px #07021b)}
 #d2050 .roman {letter-spacing:.06em;text-transform:uppercase}
 #d2050 .script {fill:#99fff1}
@@ -114,11 +114,11 @@
 }
 #fx-xlif .collage [src$="cartoon-space-traveler.avif"] {
   z-index:12!important;left:83%;top:100%;width:clamp(145px,19vw,310px);height:auto;
-  max-width:none;max-height:none;transform:translate(-50%,-46%) rotate(-18deg);
+  max-width:none;max-height:none;transform:translate(-50%,-46%) rotate(-18deg) scale(var(--pad,1));
 }
 @media(max-width:720px) {
   #fx-xlif .collage [src$="cartoon-space-traveler.avif"] {
-    left:86%;width:min(28vw,142px);transform:translate(-50%,-21%) rotate(-24deg);
+    left:86%;width:min(28vw,142px);transform:translate(-50%,-21%) rotate(-24deg) scale(var(--pad,1));
   }
 }
 #d2050 {padding-bottom:54px}
@@ -156,7 +156,7 @@ footer {background:#04040a}
 .crossings {position:absolute;inset:0;pointer-events:none;z-index:1}
 .overhang {
   position:absolute;display:block;left:var(--x);top:var(--y);width:var(--w);height:auto;
-  transform:translate(-50%,-50%) rotate(var(--tilt));filter:sepia(.14) saturate(.94) drop-shadow(4px 5px 1px #0e0a1e99);
+  transform:translate(-50%,-50%) rotate(var(--tilt)) scale(var(--pad,1));filter:sepia(.14) saturate(.94) drop-shadow(4px 5px 1px #0e0a1e99);
 }
 .overhang.ribbon {clip-path:polygon(25% 0,95% 0,100% 100%,0 100%,0 28%)}
 .overhang.visor {clip-path:polygon(14% 0,100% 0,100% 75%,67% 84%,31% 73%,0 64%,0 24%,14% 22%)}
@@ -170,7 +170,7 @@ footer {background:#04040a}
   /* The bottom edge of the preceding story is the top of the next spread. */
   .era > .spread:last-child .collage :is([src$="floating-cyan-portrait.avif"],[src$="miniature-cyber-suit.avif"],[src$="spiked-mechanical-fish.avif"],[src$="vector-figure.avif"]){
     z-index:13!important;bottom:-6vw;top:auto;width:19vw;max-width:none;max-height:21vw;
-    transform:translateX(-50%) rotate(var(--a));
+    transform:translateX(-50%) rotate(var(--a)) scale(var(--pad,1));
   }
   .collage [src$="floating-cyan-portrait.avif"] {left:12%}
   .collage [src$="miniature-cyber-suit.avif"] {left:46%}
