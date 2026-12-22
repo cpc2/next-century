@@ -404,6 +404,16 @@ window.CLIPPINGS = {
     "Mondo 2000 17",
     55
   ],
+  "bowie-sound-and-vision": [
+    "David Bowie, Sound + Vision box set",
+    "Mondo 2000 13",
+    59
+  ],
+  "max-headroom": [
+    "Max Headroom",
+    "Mondo 2000 01",
+    73
+  ],
   "blue-green-fashion-portrait": [
     "Blue-green fashion portrait",
     "Mondo 2000 17",

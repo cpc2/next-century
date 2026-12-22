@@ -84,6 +84,7 @@ const tucks = {
   ballot:[
     {move:'decades/214.avif',on:'subjects/226.avif',from:[4,50],at:[92,55],fitH:0.9,turn:-3,z:12}],
   stage:[
+    {move:'clippings/max-headroom.avif',on:'clippings/bowie-sound-and-vision.avif',at:[88,80],fit:0.6,turn:9,z:12,where:'phone'},
     {move:'inserts/1229.avif',on:'clippings/psychedelic-standing-figure.avif',from:[50,4],at:[50,84],fit:1.2,turn:3,z:12}],
   thinkers:[
     {move:'subjects/163.avif',on:'window',from:[50,24],at:[55,97],turn:12},

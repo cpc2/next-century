@@ -1077,9 +1077,10 @@ const issue = {
       "clippings/psychedelic-standing-figure.avif"
     ],
     "jbugden-1996-deepfakes-law": [
-      "clippings/blue-green-fashion-portrait.avif",
+      "clippings/bowie-sound-and-vision.avif",
       "silhouettes/506.avif",
-      "inserts/1229.avif"
+      "inserts/1229.avif",
+      "clippings/max-headroom.avif"
     ],
     "sandberg-1997-post-ironic-memes": [
       "clippings/magenta-machine-portrait.avif",
@@ -1462,7 +1463,7 @@ const heroArt = new Set([
   "silhouettes/905.avif",
   "clippings/grand-piano.avif",
   "subjects/1242.avif",
-  "clippings/blue-green-fashion-portrait.avif",
+  "clippings/bowie-sound-and-vision.avif",
   "clippings/magenta-machine-portrait.avif",
   "clippings/vr-demo-computer.avif",
   "subjects/585.avif",
