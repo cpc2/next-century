@@ -19,3 +19,10 @@
 .illustration .pasted {filter:sepia(.12) contrast(1.05) saturate(.95) drop-shadow(1px 3px 2px #0f0a18a0)}
 /* The strips of quoted words lie on top of the scraps. */
 .feature .illustration .pull {z-index:14}
+/* The last word of the issue is set larger than the other letters. */
+#d2100 article {width:472px;max-width:none;zoom:1.38}
+@media(max-width:1200px) {#d2100 article {zoom:1.2}}
+#d2100 blockquote {text-wrap:balance}
+@media(max-width:720px) {
+  #d2100 article {zoom:1.22;width:calc(94vw/1.22)}
+}
