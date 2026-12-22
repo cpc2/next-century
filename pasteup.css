@@ -95,7 +95,7 @@
 .eternity .illustration::after {background:#251835;border:1.3vw double #f5ce70}
 .eternity .illustration [data-piece="9"] {object-position:50% 2%}
 .law .illustration::after {background:#250f26}
-.law .pull {font-size:2.45vw;color:#fffdd3;background:#32154d}
+.eternity .pull {font-size:2.45vw;color:#fffdd3;background:#32154d}
 @media(min-width:956px){
  .feature {min-height:clamp(464px,41vw,760px)}
  .feature article {margin-left:5%;max-width:65%}

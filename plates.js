@@ -56,7 +56,7 @@ const plates = (() => {
         clip ? path(clip) : mask?'':path('M0 1L41 2 43 0 100 1 98 84 100 95 96 100 32 98 30 100 0 99Z');
       const crop=points ? `<clipPath id="${id}" transform="scale(${w/100} ${h/100})">${points}</clipPath>`:'';
       return group(`transform="translate(${x} ${y}) rotate(${angle} ${w/2} ${h/2})" ${attrs}`,crop+
-        `<image href="print/special/${name}.avif" width="${w}" height="${h}" preserveAspectRatio="${mask?'none':'xMidYMid slice'}" ${points?'clip-path="url(#'+id+')"':''}/>`);
+        `<image href="print/small/${name}.avif" width="${w}" height="${h}" preserveAspectRatio="${mask?'none':'xMidYMid slice'}" ${points?'clip-path="url(#'+id+')"':''}/>`);
     }
     const grid=paint('grid'),dots=paint('dots'),rib=paint('rib');
     const defs=`<defs>
@@ -181,7 +181,7 @@ const plates = (() => {
   function bridges(year){
     return crossings[year].map(([file,wide,phone,angle,cut])=>{
       const img=new Image();
-      img.src='print/'+file+'.avif';
+      dress(img,file+'.avif');
       img.alt='';
       img.className='overhang '+(cut||'');
       img.style.setProperty('--tilt',angle+'deg');

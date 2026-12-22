@@ -28,7 +28,7 @@ const cover=(()=>{
         const stops=[0,163,266,428,608,776,944,1039,1200];
         const strip=tiles.map((tile,i)=>{
           const w=stops[i+1]-stops[i];
-          return `<image href="print/special/${tile}.avif" x="${stops[i]}" y="${i===7?-62:-10}" width="${w+1}" height="${i===7?277:213}" preserveAspectRatio="${i===7?'xMinYMid':'xMidYMid'} slice"/>`;
+          return `<image href="print/small/${tile}.avif" x="${stops[i]}" y="${i===7?-62:-10}" width="${w+1}" height="${i===7?277:213}" preserveAspectRatio="${i===7?'xMinYMid':'xMidYMid'} slice"/>`;
         }).join('');
         const filters=`<filter id="print-ink" x="-2%" y="-4%" width="104%" height="108%" color-interpolation-filters="sRGB">`+
           `<feTurbulence type="fractalNoise" baseFrequency="0.52" numOctaves="3" seed="19" result="fineRaw"/>`+

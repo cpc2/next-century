@@ -28,7 +28,8 @@ const tucks = {
     {move:'inserts/1158.avif',on:'clippings/planetary-face.avif',from:[4,50],at:[95,50],fitH:1.15,turn:-2,z:12},
     {move:'decades/156.avif',on:'clippings/planetary-face.avif',at:[-20,36],fitH:0.95,z:12}],
   'yudkowsky-1998-supersaturated-2050':[
-    {move:'decades/162.avif',on:'clippings/orbital-winged-figure.avif',from:[50,96],at:[50,30],fit:1.25,turn:-2,z:12}],
+    {move:'decades/162.avif',on:'clippings/orbital-winged-figure.avif',from:[54,96],at:[42,30],fit:1.16,turn:-2,z:12,where:'desktop'},
+    {move:'decades/162.avif',on:'clippings/orbital-winged-figure.avif',from:[54,96],at:[26,30],fit:1.02,turn:-2,z:12,where:'phone'}],
   'adam-back-1998-china-bypass-democracy':[
     {move:'inserts/1218.avif',on:'silhouettes/16.avif',from:[50,4],at:[50,58],fit:1.3,turn:4,z:12}],
   'john-grigg-1999-president-yudkowsky-2035':[
@@ -134,11 +135,14 @@ function tuckPieces(layer,key){
     for(let {move:file,on:hostName,at:[x,y]=[50,50],from:[fx,fy]=[50,50],turn=0,z,where='all',scale,fit,fitH} of rules){
       const moved = host(file), base = hostName && host(hostName);
       if(!moved || (hostName && !base)) continue;
+      const here = r => !r.where || r.where==='all' || (r.where==='desktop')===desktop;
+      // A picture may have one rule for desktop and one for phones: the other one leaves it alone.
+      if(!here({where}) && rules.some(r=>r.move===file && here(r))) continue;
       // Start from the composition's own placement each time.
       const props = ['left','top','--a','--turn','z-index','scale'];
       moved.tuckOwn ??= props.map(p=>[p,moved.style.getPropertyValue(p),moved.style.getPropertyPriority(p)]);
       for(const [p,v,pri] of moved.tuckOwn) v ? moved.style.setProperty(p,v,pri) : moved.style.removeProperty(p);
-      if(where!=='all' && (where==='desktop')!==desktop) continue;
+      if(!here({where})) continue;
       if(!hostName){ moved.style.setProperty('z-index',z,'important'); continue; }
       if(!moved.offsetWidth || !base.offsetWidth) continue;
       const hf = frame(base), angle = hf.angle+turn;

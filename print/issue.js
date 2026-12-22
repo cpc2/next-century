@@ -1374,7 +1374,7 @@ const issue = {
       "decades/543.avif",
       "inserts/1005.avif"
     ],
-    "yudkowsky-1996-anti-three-laws": [
+    "bostrom-1999-atoms-warning": [
       "clippings/psychedelic-cover-duo.avif",
       "nasa/N43.avif",
       "nasa/N132.avif",
@@ -1386,7 +1386,7 @@ const issue = {
       "details/nebula.avif",
       "nasa/N107.avif"
     ],
-    "bostrom-1999-atoms-warning": [
+    "yudkowsky-1996-anti-three-laws": [
       "subjects/N109.avif",
       "nasa/N124.avif",
       "clippings/pyramid-and-sphere.avif",

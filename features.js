@@ -102,7 +102,7 @@ const features = (() => {
         image.decoding='auto';
         image.className=shape;
         image.style.cssText=`left:${x}%;top:${y}%;width:${w}%;height:${h}%;--turn:${angle}deg`;
-        image.src='print/'+files[i];
+        dress(image,files[i]);
         target.append(image);
       }
       layScraps(target,scene.name);

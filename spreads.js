@@ -263,7 +263,7 @@ const pasteups = [
     ]
   },
   {
-    name:'eternity', stories:["fx-immo","bostrom-1999-atoms-warning"],
+    name:'eternity', stories:["fx-immo","yudkowsky-1996-anti-three-laws"],
     pieces:[
       [2,50,50,115,132,0,"bleed"],
       [3,16,80,49,72,-8,"rip"],
@@ -278,7 +278,7 @@ const pasteups = [
     ]
   },
   {
-    name:'law', stories:["yudkowsky-1996-sole-responsibility","yudkowsky-1996-anti-three-laws"],
+    name:'law', stories:["yudkowsky-1996-sole-responsibility","bostrom-1999-atoms-warning"],
     pieces:[
       [1,50,50,115,132,0,"bleed"],
       [3,17,73,37,65,7,"rip"],
@@ -313,7 +313,7 @@ const pulls = {
   blackout:[1,'like trying to live without electricity.'],
   outpost:[0,'float around and look busy'],
   impostor:[0,'Machines claim to be human.'],
-  law:[1,'backfire HORRIBLY!']
+  eternity:[1,'backfire HORRIBLY!']
 };
 
 function finishPasteup(layer,scene) {

@@ -70,7 +70,7 @@ function composeSpread(item,spread) {
   if(item.decade==='2100'){
     const horizon=new Image();
     horizon.alt='';
-    horizon.src='print/'+images[0];
+    dress(horizon,images[0]);
     horizon.className='horizon';
     layer.append(horizon);
     layScraps(layer,item.id);
@@ -123,7 +123,7 @@ function composeSpread(item,spread) {
     head.className='mind';
     for(const src of images.slice(0,2)) {
       const part=new Image();
-      part.src='print/'+src;
+      dress(part,src);
       part.alt='';
       head.append(part);
     }
@@ -213,7 +213,7 @@ function composeSpread(item,spread) {
       if(number===1137) {box=[inward(91),48,25,82,8];mobile=[77,18,47,45]}
     }
     put(img,box,[...mobile,jitter(featured?4:14)],z);
-    img.src='print/'+path;
+    dress(img,path);
   });
   tuckPieces(layer,item.id);
 }

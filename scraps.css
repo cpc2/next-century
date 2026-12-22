@@ -12,3 +12,10 @@
   .phone-only {display:block!important}
   .wide-only {display:none!important}
 }
+/* Ripped and scissored prints carry their own edges. */
+.collage .pasted,.duet .illustration .pasted,.back-cover .illustration .pasted {clip-path:none!important;border-radius:0!important;object-fit:contain!important;object-position:center!important;box-shadow:none!important}
+.collage .ripped,.duet .illustration .ripped,.back-cover .illustration .ripped,.crossings .ripped {clip-path:none!important}
+.collage .pasted {filter:saturate(.95) sepia(.12) contrast(1.05) brightness(.95) drop-shadow(1px 3px 2px #0f0a18a0)}
+.illustration .pasted {filter:sepia(.12) contrast(1.05) saturate(.95) drop-shadow(1px 3px 2px #0f0a18a0)}
+/* The strips of quoted words lie on top of the scraps. */
+.feature .illustration .pull {z-index:14}
