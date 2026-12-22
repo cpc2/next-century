@@ -1,0 +1,2502 @@
+{
+  "1": {
+    "source": "BYTE/199002 Byte Magazine Vol 15-02 EISA.pdf",
+    "page": 1,
+    "box": [
+      5,
+      46,
+      99,
+      97
+    ]
+  },
+  "6": {
+    "source": "BYTE/199007 Byte Magazine Vol 15-07 Low-Cost Laser Printers.pdf",
+    "page": 1,
+    "box": [
+      6,
+      46,
+      99,
+      99
+    ]
+  },
+  "7": {
+    "source": "BYTE/199008 Byte Magazine Vol 15-08 386SX Showdown.pdf",
+    "page": 1,
+    "box": [
+      43,
+      29,
+      99,
+      99
+    ]
+  },
+  "9": {
+    "source": "BYTE/199010 Byte Magazine Vol 15-10 Head to Head DTP.pdf",
+    "page": 1,
+    "box": [
+      18,
+      42,
+      100,
+      100
+    ]
+  },
+  "10": {
+    "source": "BYTE/199011 Byte Magazine Vol 15-11 Special Edition Guideposts for the 90s.pdf",
+    "page": 1,
+    "box": [
+      3,
+      42,
+      97,
+      99
+    ]
+  },
+  "11": {
+    "source": "BYTE/199011 Byte Magazine Vol 15-12 Compaq Dazzling New Laptop.pdf",
+    "page": 1,
+    "box": [
+      1,
+      43,
+      98,
+      99
+    ]
+  },
+  "12": {
+    "source": "BYTE/199012 Byte Magazine Vol 15-13 State of the Art Advanced Graphics.pdf",
+    "page": 1,
+    "box": [
+      30,
+      55,
+      96,
+      98
+    ]
+  },
+  "14": {
+    "source": "BYTE/199102 Byte Magazine Vol 16-02 Laptop Technologies.pdf",
+    "page": 1,
+    "box": [
+      25,
+      46,
+      99,
+      100
+    ]
+  },
+  "15": {
+    "source": "BYTE/199103 Byte Magazine Vol 16-03 Network Management.pdf",
+    "page": 1,
+    "box": [
+      31,
+      43,
+      100,
+      100
+    ]
+  },
+  "16": {
+    "source": "BYTE/199104 Byte Magazine Vol 16-04 Soviet Computing.pdf",
+    "page": 1,
+    "box": [
+      39,
+      48,
+      100,
+      100
+    ]
+  },
+  "17": {
+    "source": "BYTE/199105 Byte Magazine Vol 16-05 Best Palmtop Ever HP 95LX.pdf",
+    "page": 1,
+    "box": [
+      29,
+      37,
+      100,
+      99
+    ]
+  },
+  "19": {
+    "source": "BYTE/199107 Byte Magazine Vol 16-07 DOS 5.0.pdf",
+    "page": 1,
+    "box": [
+      33,
+      37,
+      100,
+      99
+    ]
+  },
+  "20": {
+    "source": "BYTE/199108 Byte Magazine Vol 16-08 Safe Data - 10 Years of Smalltalk - NCRs Pen-Based Portable.pdf",
+    "page": 1,
+    "box": [
+      27,
+      38,
+      99,
+      100
+    ]
+  },
+  "21": {
+    "source": "BYTE/199109 Byte Magazine Vol 16-09 64bit Computing - 3rd Gen CDRoms - Group Schedulers.pdf",
+    "page": 1,
+    "box": [
+      24,
+      48,
+      99,
+      99
+    ]
+  },
+  "22": {
+    "source": "BYTE/199110 Byte Magazine Vol 16-10 Does it Pay to Plug and Play.pdf",
+    "page": 1,
+    "box": [
+      26,
+      49,
+      98,
+      99
+    ]
+  },
+  "23": {
+    "source": "BYTE/199111 Byte Magazine Vol 16-11 Momenta.pdf",
+    "page": 1,
+    "box": [
+      28,
+      40,
+      100,
+      97
+    ]
+  },
+  "28": {
+    "source": "BYTE/199203 Byte Magazine Vol 17-03 Memory and Storage Advances.pdf",
+    "page": 1,
+    "box": [
+      31,
+      45,
+      100,
+      98
+    ]
+  },
+  "29": {
+    "source": "BYTE/199204 Byte Magazine Vol 17-04 An Interface For All Senses.pdf",
+    "page": 1,
+    "box": [
+      36,
+      42,
+      100,
+      96
+    ]
+  },
+  "30": {
+    "source": "BYTE/199205 Byte Magazine Vol 17-05 3D The Next Generation of Graphics.pdf",
+    "page": 1,
+    "box": [
+      13,
+      39,
+      99,
+      98
+    ]
+  },
+  "31": {
+    "source": "BYTE/199206 Byte Magazine Vol 17-06 Managing Infoglut.pdf",
+    "page": 1,
+    "box": [
+      2,
+      52,
+      98,
+      99
+    ]
+  },
+  "33": {
+    "source": "BYTE/199208 Byte Magazine Vol 17-08 Real-Time Computing.pdf",
+    "page": 1,
+    "box": [
+      2,
+      49,
+      100,
+      99
+    ]
+  },
+  "35": {
+    "source": "BYTE/199210 Byte Magazine Vol 17-10 NT-Local Bus-Removable Storage x1ocpp.pdf",
+    "page": 1,
+    "box": [
+      3,
+      43,
+      100,
+      99
+    ]
+  },
+  "36": {
+    "source": "BYTE/199211 Byte Magazine Vol 17-11 Penny Pinching PCs.pdf",
+    "page": 1,
+    "box": [
+      5,
+      59,
+      100,
+      99
+    ]
+  },
+  "39": {
+    "source": "BYTE/199212 Byte Magazine Vol 17-14 Choose the Right CPU.pdf",
+    "page": 1,
+    "box": [
+      34,
+      31,
+      100,
+      98
+    ]
+  },
+  "40": {
+    "source": "BYTE/199301 Byte Magazine Vol 18-01 1992 BYTE Awards.pdf",
+    "page": 1,
+    "box": [
+      3,
+      45,
+      98,
+      99
+    ]
+  },
+  "42": {
+    "source": "BYTE/199303 Byte Magazine Vol 18-03 Smarter E-Mail.pdf",
+    "page": 1,
+    "box": [
+      5,
+      28,
+      99,
+      99
+    ]
+  },
+  "45": {
+    "source": "BYTE/199305 Byte Magazine Vol 18-06 Pentium.pdf",
+    "page": 1,
+    "box": [
+      34,
+      43,
+      97,
+      99
+    ]
+  },
+  "46": {
+    "source": "BYTE/199306 Byte Magazine Vol 18-07 Which Windows.pdf",
+    "page": 1,
+    "box": [
+      23,
+      48,
+      100,
+      82
+    ]
+  },
+  "48": {
+    "source": "BYTE/199308 Byte Magazine Vol 18-09 PowerPC.pdf",
+    "page": 1,
+    "box": [
+      28,
+      41,
+      100,
+      85
+    ]
+  },
+  "49": {
+    "source": "BYTE/199309 Byte Magazine Vol 18-10 Video Computing.pdf",
+    "page": 1,
+    "box": [
+      4,
+      47,
+      99,
+      80
+    ]
+  },
+  "52": {
+    "source": "BYTE/199312 Byte Magazine Vol 18-13 Linking LANs.pdf",
+    "page": 1,
+    "box": [
+      1,
+      45,
+      98,
+      75
+    ]
+  },
+  "53": {
+    "source": "BYTE/199401 Byte Magazine Vol 19-01 Advanced Operating Systems.pdf",
+    "page": 1,
+    "box": [
+      1,
+      45,
+      98,
+      73
+    ]
+  },
+  "55": {
+    "source": "BYTE/199403 Byte Magazine Vol 19-03 The Data Highway.pdf",
+    "page": 1,
+    "box": [
+      2,
+      39,
+      98,
+      84
+    ]
+  },
+  "57": {
+    "source": "BYTE/199405 Byte Magazine Vol 19-05 ComponentWare.pdf",
+    "page": 1,
+    "box": [
+      4,
+      43,
+      100,
+      80
+    ]
+  },
+  "59": {
+    "source": "BYTE/199407 Byte Magazine Vol 19-07 PC Telephony.pdf",
+    "page": 1,
+    "box": [
+      16,
+      36,
+      94,
+      79
+    ]
+  },
+  "60": {
+    "source": "BYTE/199408 Byte Magazine Vol 19-08 The New Document.pdf",
+    "page": 1,
+    "box": [
+      28,
+      32,
+      96,
+      77
+    ]
+  },
+  "62": {
+    "source": "BYTE/199410 Byte Magazine Vol 19-10 Smart Networks.pdf",
+    "page": 1,
+    "box": [
+      4,
+      44,
+      99,
+      80
+    ]
+  },
+  "65": {
+    "source": "BYTE/199501 Byte Magazine Vol 20-01 Small Office Big Business.pdf",
+    "page": 1,
+    "box": [
+      4,
+      36,
+      99,
+      78
+    ]
+  },
+  "67": {
+    "source": "BYTE/199503 Byte Magazine Vol 20-03 7 New Ways to Learn.pdf",
+    "page": 1,
+    "box": [
+      36,
+      38,
+      99,
+      88
+    ]
+  },
+  "68": {
+    "source": "BYTE/199504 Byte Magazine Vol 20-04 Intels P6.pdf",
+    "page": 1,
+    "box": [
+      26,
+      34,
+      99,
+      96
+    ]
+  },
+  "69": {
+    "source": "BYTE/199505 Byte Magazine Vol 20-05 Your Next Mainframe.pdf",
+    "page": 1,
+    "box": [
+      64,
+      42,
+      99,
+      86
+    ]
+  },
+  "70": {
+    "source": "BYTE/199506 Byte Magazine Vol 20-06 Portable Power.pdf",
+    "page": 1,
+    "box": [
+      29,
+      24,
+      100,
+      97
+    ]
+  },
+  "71": {
+    "source": "BYTE/199507 Byte Magazine Vol 20-07 The World @ Your Command.pdf",
+    "page": 1,
+    "box": [
+      14,
+      46,
+      99,
+      99
+    ]
+  },
+  "72": {
+    "source": "BYTE/199508 Byte Magazine Vol 20-08 Inside the Mind of Microsoft.pdf",
+    "page": 1,
+    "box": [
+      2,
+      38,
+      99,
+      99
+    ]
+  },
+  "74": {
+    "source": "BYTE/199510 Byte Magazine Vol 20-10 The PC is Dead.pdf",
+    "page": 1,
+    "box": [
+      16,
+      42,
+      100,
+      99
+    ]
+  },
+  "75": {
+    "source": "BYTE/199511 Byte Magazine Vol 20-11 Super Chips.pdf",
+    "page": 1,
+    "box": [
+      26,
+      33,
+      100,
+      98
+    ]
+  },
+  "78": {
+    "source": "BYTE/199602 Byte Magazine Vol 21-02 Internet Broadcasting-Pentium Pro-Choice Awards.pdf",
+    "page": 1,
+    "box": [
+      8,
+      45,
+      99,
+      99
+    ]
+  },
+  "79": {
+    "source": "BYTE/199603 Byte Magazine Vol 21-03 Web PC.pdf",
+    "page": 1,
+    "box": [
+      27,
+      41,
+      100,
+      99
+    ]
+  },
+  "80": {
+    "source": "BYTE/199604 Byte Magazine Vol 21-04 Future Computers-Windows 95.pdf",
+    "page": 1,
+    "box": [
+      1,
+      60,
+      99,
+      99
+    ]
+  },
+  "82": {
+    "source": "BYTE/199606 Byte Magazine Vol 21-06 Electric Money-Recordable CDs.pdf",
+    "page": 1,
+    "box": [
+      15,
+      38,
+      97,
+      99
+    ]
+  },
+  "83": {
+    "source": "BYTE/199607 Byte Magazine Vol 21-07 Group War-Choice Awards.pdf",
+    "page": 1,
+    "box": [
+      5,
+      37,
+      98,
+      99
+    ]
+  },
+  "84": {
+    "source": "BYTE/199608 Byte Magazine Vol 21-08 Business on the Web.pdf",
+    "page": 1,
+    "box": [
+      4,
+      40,
+      98,
+      98
+    ]
+  },
+  "85": {
+    "source": "BYTE/199609 Byte Magazine Vol 21-09 No Wait Web.pdf",
+    "page": 1,
+    "box": [
+      24,
+      29,
+      98,
+      99
+    ]
+  },
+  "86": {
+    "source": "BYTE/199610 Byte Magazine Vol 21-10 3D For Everyone.pdf",
+    "page": 1,
+    "box": [
+      3,
+      28,
+      97,
+      98
+    ]
+  },
+  "87": {
+    "source": "BYTE/199611 Byte Magazine Vol 21-11 Java Chips.pdf",
+    "page": 1,
+    "box": [
+      1,
+      23,
+      100,
+      99
+    ]
+  },
+  "89": {
+    "source": "BYTE/199701 Byte Magazine Vol 22-01 Can Java Replace Windows.pdf",
+    "page": 1,
+    "box": [
+      10,
+      54,
+      100,
+      99
+    ]
+  },
+  "90": {
+    "source": "BYTE/199702 Byte Magazine Vol 22-02 Your E-Mail is Obsolete.pdf",
+    "page": 1,
+    "box": [
+      2,
+      50,
+      98,
+      99
+    ]
+  },
+  "91": {
+    "source": "BYTE/199703 Byte Magazine Vol 22-03 Netscapes New Internet.pdf",
+    "page": 1,
+    "box": [
+      25,
+      25,
+      99,
+      99
+    ]
+  },
+  "92": {
+    "source": "BYTE/199704 Byte Magazine Vol 22-04 1997-04.pdf",
+    "page": 1,
+    "box": [
+      1,
+      38,
+      99,
+      87
+    ]
+  },
+  "94": {
+    "source": "BYTE/199706 Byte Magazine Vol 22-06 Secure Your Net.pdf",
+    "page": 1,
+    "box": [
+      39,
+      22,
+      98,
+      96
+    ]
+  },
+  "96": {
+    "source": "BYTE/199708 Byte Magazine Vol 22-08 2 Ways to Energize Your Intranet.pdf",
+    "page": 1,
+    "box": [
+      47,
+      20,
+      99,
+      95
+    ]
+  },
+  "98": {
+    "source": "BYTE/199710 Byte Magazine Vol 22-10 Your Next Net.pdf",
+    "page": 1,
+    "box": [
+      43,
+      22,
+      100,
+      78
+    ]
+  },
+  "99": {
+    "source": "BYTE/199711 Byte Magazine Vol 22-11 The Orbiting Internet.pdf",
+    "page": 1,
+    "box": [
+      57,
+      29,
+      99,
+      99
+    ]
+  },
+  "100": {
+    "source": "BYTE/199712 Byte Magazine Vol 22-12 Beyond Pentium II.pdf",
+    "page": 1,
+    "box": [
+      37,
+      61,
+      98,
+      85
+    ]
+  },
+  "102": {
+    "source": "BYTE/199802 Byte Magazine Vol 23-02 Disposable PCs.pdf",
+    "page": 1,
+    "box": [
+      34,
+      35,
+      99,
+      82
+    ]
+  },
+  "103": {
+    "source": "BYTE/199803 Byte Magazine Vol 23-03 Reinventing the Web.pdf",
+    "page": 1,
+    "box": [
+      3,
+      35,
+      96,
+      82
+    ]
+  },
+  "104": {
+    "source": "BYTE/199804 Byte Magazine Vol 23-04 Crash Proof.pdf",
+    "page": 1,
+    "box": [
+      25,
+      25,
+      97,
+      83
+    ]
+  },
+  "107": {
+    "source": "BYTE/199807 Byte Magazine Vol 23-07 Year 2000 Survival Guide.pdf",
+    "page": 1,
+    "box": [
+      3,
+      25,
+      98,
+      87
+    ]
+  },
+  "108": {
+    "source": "OMNI/OMNI_1990_01.pdf",
+    "page": 1,
+    "box": [
+      2,
+      29,
+      98,
+      97
+    ]
+  },
+  "109": {
+    "source": "OMNI/OMNI_1990_02.pdf",
+    "page": 1,
+    "box": [
+      2,
+      34,
+      98,
+      98
+    ]
+  },
+  "110": {
+    "source": "OMNI/OMNI_1990_03.pdf",
+    "page": 1,
+    "box": [
+      15,
+      37,
+      84,
+      96
+    ]
+  },
+  "111": {
+    "source": "OMNI/OMNI_1990_04.pdf",
+    "page": 1,
+    "box": [
+      15,
+      27,
+      98,
+      99
+    ]
+  },
+  "114": {
+    "source": "OMNI/OMNI_1990_07.pdf",
+    "page": 1,
+    "box": [
+      21,
+      24,
+      81,
+      58
+    ]
+  },
+  "116": {
+    "source": "OMNI/OMNI_1990_09.pdf",
+    "page": 1,
+    "box": [
+      6,
+      31,
+      99,
+      97
+    ]
+  },
+  "117": {
+    "source": "OMNI/OMNI_1990_10.pdf",
+    "page": 1,
+    "box": [
+      5,
+      28,
+      96,
+      98
+    ]
+  },
+  "119": {
+    "source": "OMNI/OMNI_1990_12.pdf",
+    "page": 1,
+    "box": [
+      2,
+      25,
+      100,
+      100
+    ]
+  },
+  "120": {
+    "source": "OMNI/OMNI_1991_01.pdf",
+    "page": 1,
+    "box": [
+      0,
+      29,
+      87,
+      100
+    ]
+  },
+  "121": {
+    "source": "OMNI/OMNI_1991_02.pdf",
+    "page": 1,
+    "box": [
+      1,
+      29,
+      100,
+      98
+    ]
+  },
+  "122": {
+    "source": "OMNI/OMNI_1991_03.pdf",
+    "page": 1,
+    "box": [
+      9,
+      36,
+      93,
+      98
+    ]
+  },
+  "123": {
+    "source": "OMNI/OMNI_1991_04.pdf",
+    "page": 1,
+    "box": [
+      9,
+      41,
+      93,
+      99
+    ]
+  },
+  "124": {
+    "source": "OMNI/OMNI_1991_05.pdf",
+    "page": 1,
+    "box": [
+      2,
+      37,
+      99,
+      99
+    ]
+  },
+  "125": {
+    "source": "OMNI/OMNI_1991_06.pdf",
+    "page": 1,
+    "box": [
+      20,
+      33,
+      97,
+      99
+    ]
+  },
+  "126": {
+    "source": "OMNI/OMNI_1991_07.pdf",
+    "page": 1,
+    "box": [
+      2,
+      32,
+      99,
+      99
+    ]
+  },
+  "128": {
+    "source": "OMNI/OMNI_1991_09.pdf",
+    "page": 1,
+    "box": [
+      9,
+      22,
+      87,
+      88
+    ]
+  },
+  "130": {
+    "source": "OMNI/OMNI_1991_11.pdf",
+    "page": 1,
+    "box": [
+      3,
+      32,
+      96,
+      99
+    ]
+  },
+  "133": {
+    "source": "OMNI/OMNI_1992_02.pdf",
+    "page": 1,
+    "box": [
+      9,
+      24,
+      95,
+      92
+    ]
+  },
+  "135": {
+    "source": "OMNI/OMNI_1992_04.pdf",
+    "page": 1,
+    "box": [
+      1,
+      24,
+      99,
+      99
+    ]
+  },
+  "136": {
+    "source": "OMNI/OMNI_1992_05.pdf",
+    "page": 1,
+    "box": [
+      5,
+      31,
+      96,
+      98
+    ]
+  },
+  "137": {
+    "source": "OMNI/OMNI_1992_06.pdf",
+    "page": 1,
+    "box": [
+      29,
+      20,
+      100,
+      78
+    ]
+  },
+  "139": {
+    "source": "OMNI/OMNI_1992_08.pdf",
+    "page": 1,
+    "box": [
+      3,
+      33,
+      100,
+      99
+    ]
+  },
+  "140": {
+    "source": "OMNI/OMNI_1992_09.pdf",
+    "page": 1,
+    "box": [
+      2,
+      38,
+      99,
+      99
+    ]
+  },
+  "141": {
+    "source": "OMNI/OMNI_1992_10.pdf",
+    "page": 1,
+    "box": [
+      6,
+      42,
+      100,
+      99
+    ]
+  },
+  "142": {
+    "source": "OMNI/OMNI_1992_11.pdf",
+    "page": 1,
+    "box": [
+      18,
+      29,
+      96,
+      92
+    ]
+  },
+  "143": {
+    "source": "OMNI/OMNI_1992_12.pdf",
+    "page": 1,
+    "box": [
+      21,
+      30,
+      100,
+      100
+    ]
+  },
+  "144": {
+    "source": "OMNI/OMNI_1993_01.pdf",
+    "page": 1,
+    "box": [
+      14,
+      36,
+      99,
+      99
+    ]
+  },
+  "145": {
+    "source": "OMNI/OMNI_1993_02-03.pdf",
+    "page": 1,
+    "box": [
+      8,
+      35,
+      92,
+      87
+    ]
+  },
+  "147": {
+    "source": "OMNI/OMNI_1993_05.pdf",
+    "page": 1,
+    "box": [
+      12,
+      33,
+      100,
+      86
+    ]
+  },
+  "148": {
+    "source": "OMNI/OMNI_1993_06.pdf",
+    "page": 1,
+    "box": [
+      17,
+      45,
+      100,
+      99
+    ]
+  },
+  "149": {
+    "source": "OMNI/OMNI_1993_07.pdf",
+    "page": 1,
+    "box": [
+      21,
+      29,
+      100,
+      98
+    ]
+  },
+  "150": {
+    "source": "OMNI/OMNI_1993_08.pdf",
+    "page": 1,
+    "box": [
+      27,
+      35,
+      99,
+      99
+    ]
+  },
+  "151": {
+    "source": "OMNI/OMNI_1993_09.pdf",
+    "page": 1,
+    "box": [
+      3,
+      37,
+      99,
+      99
+    ]
+  },
+  "152": {
+    "source": "OMNI/OMNI_1993_10.pdf",
+    "page": 1,
+    "box": [
+      2,
+      38,
+      99,
+      99
+    ]
+  },
+  "153": {
+    "source": "OMNI/OMNI_1993_11.pdf",
+    "page": 1,
+    "box": [
+      21,
+      32,
+      99,
+      99
+    ]
+  },
+  "154": {
+    "source": "OMNI/OMNI_1993_12.pdf",
+    "page": 1,
+    "box": [
+      7,
+      28,
+      99,
+      99
+    ]
+  },
+  "155": {
+    "source": "OMNI/OMNI_1994_01.pdf",
+    "page": 1,
+    "box": [
+      21,
+      23,
+      99,
+      99
+    ]
+  },
+  "156": {
+    "source": "OMNI/OMNI_1994_02.pdf",
+    "page": 1,
+    "box": [
+      24,
+      29,
+      99,
+      99
+    ]
+  },
+  "157": {
+    "source": "OMNI/OMNI_1994_03.pdf",
+    "page": 1,
+    "box": [
+      3,
+      45,
+      100,
+      100
+    ]
+  },
+  "158": {
+    "source": "OMNI/OMNI_1994_05.pdf",
+    "page": 1,
+    "box": [
+      8,
+      32,
+      99,
+      99
+    ]
+  },
+  "159": {
+    "source": "OMNI/OMNI_1994_06.pdf",
+    "page": 1,
+    "box": [
+      8,
+      44,
+      99,
+      99
+    ]
+  },
+  "160": {
+    "source": "OMNI/OMNI_1994_07.pdf",
+    "page": 1,
+    "box": [
+      18,
+      26,
+      85,
+      77
+    ]
+  },
+  "161": {
+    "source": "OMNI/OMNI_1994_08.pdf",
+    "page": 1,
+    "box": [
+      1,
+      23,
+      98,
+      99
+    ]
+  },
+  "162": {
+    "source": "OMNI/OMNI_1994_09.pdf",
+    "page": 1,
+    "box": [
+      7,
+      25,
+      99,
+      99
+    ]
+  },
+  "163": {
+    "source": "OMNI/OMNI_1994_10.pdf",
+    "page": 1,
+    "box": [
+      12,
+      43,
+      96,
+      99
+    ]
+  },
+  "164": {
+    "source": "OMNI/OMNI_1994_11.pdf",
+    "page": 1,
+    "box": [
+      8,
+      30,
+      96,
+      99
+    ]
+  },
+  "165": {
+    "source": "OMNI/OMNI_1994_12.pdf",
+    "page": 1,
+    "box": [
+      15,
+      23,
+      100,
+      98
+    ]
+  },
+  "167": {
+    "source": "OMNI/OMNI_1995_02.pdf",
+    "page": 1,
+    "box": [
+      5,
+      33,
+      99,
+      93
+    ]
+  },
+  "168": {
+    "source": "OMNI/OMNI_1995_03.pdf",
+    "page": 1,
+    "box": [
+      9,
+      24,
+      99,
+      99
+    ]
+  },
+  "169": {
+    "source": "OMNI/OMNI_1995_04.pdf",
+    "page": 1,
+    "box": [
+      2,
+      33,
+      98,
+      98
+    ]
+  },
+  "170": {
+    "source": "OMNI/OMNI_1995_Fall.pdf",
+    "page": 1,
+    "box": [
+      3,
+      32,
+      97,
+      99
+    ]
+  },
+  "171": {
+    "source": "OMNI/OMNI_1995_Winter.pdf",
+    "page": 1,
+    "box": [
+      11,
+      30,
+      97,
+      98
+    ]
+  },
+  "172": {
+    "source": "BYTE/199511 Byte Magazine Vol 20-11 Super Chips.pdf",
+    "page": 2,
+    "box": [
+      9,
+      5,
+      95,
+      35
+    ]
+  },
+  "173": {
+    "source": "BYTE/199511 Byte Magazine Vol 20-11 Super Chips.pdf",
+    "page": 3,
+    "box": [
+      10,
+      5,
+      95,
+      35
+    ]
+  },
+  "174": {
+    "source": "BYTE/199511 Byte Magazine Vol 20-11 Super Chips.pdf",
+    "page": 4,
+    "box": [
+      1,
+      19,
+      98,
+      95
+    ]
+  },
+  "175": {
+    "source": "BYTE/199511 Byte Magazine Vol 20-11 Super Chips.pdf",
+    "page": 5,
+    "box": [
+      2,
+      3,
+      96,
+      46
+    ]
+  },
+  "176": {
+    "source": "BYTE/199511 Byte Magazine Vol 20-11 Super Chips.pdf",
+    "page": 6,
+    "box": [
+      0,
+      37,
+      99,
+      100
+    ]
+  },
+  "179": {
+    "source": "BYTE/199511 Byte Magazine Vol 20-11 Super Chips.pdf",
+    "page": 9,
+    "box": [
+      20,
+      27,
+      98,
+      91
+    ]
+  },
+  "187": {
+    "source": "BYTE/199511 Byte Magazine Vol 20-11 Super Chips.pdf",
+    "page": 17,
+    "box": [
+      14,
+      25,
+      78,
+      76
+    ]
+  },
+  "188": {
+    "source": "BYTE/199511 Byte Magazine Vol 20-11 Super Chips.pdf",
+    "page": 18,
+    "box": [
+      12,
+      14,
+      92,
+      87
+    ]
+  },
+  "191": {
+    "source": "BYTE/199511 Byte Magazine Vol 20-11 Super Chips.pdf",
+    "page": 21,
+    "box": [
+      25,
+      6,
+      96,
+      60
+    ]
+  },
+  "193": {
+    "source": "BYTE/199511 Byte Magazine Vol 20-11 Super Chips.pdf",
+    "page": 23,
+    "box": [
+      1,
+      8,
+      98,
+      96
+    ]
+  },
+  "195": {
+    "source": "BYTE/199511 Byte Magazine Vol 20-11 Super Chips.pdf",
+    "page": 25,
+    "box": [
+      8,
+      10,
+      91,
+      62
+    ]
+  },
+  "200": {
+    "source": "BYTE/199511 Byte Magazine Vol 20-11 Super Chips.pdf",
+    "page": 30,
+    "box": [
+      0,
+      3,
+      99,
+      74
+    ]
+  },
+  "201": {
+    "source": "BYTE/199511 Byte Magazine Vol 20-11 Super Chips.pdf",
+    "page": 31,
+    "box": [
+      0,
+      2,
+      100,
+      75
+    ]
+  },
+  "203": {
+    "source": "BYTE/199511 Byte Magazine Vol 20-11 Super Chips.pdf",
+    "page": 33,
+    "box": [
+      35,
+      2,
+      98,
+      43
+    ]
+  },
+  "205": {
+    "source": "BYTE/199511 Byte Magazine Vol 20-11 Super Chips.pdf",
+    "page": 35,
+    "box": [
+      2,
+      3,
+      99,
+      60
+    ]
+  },
+  "207": {
+    "source": "BYTE/199511 Byte Magazine Vol 20-11 Super Chips.pdf",
+    "page": 37,
+    "box": [
+      1,
+      49,
+      89,
+      92
+    ]
+  },
+  "209": {
+    "source": "BYTE/199511 Byte Magazine Vol 20-11 Super Chips.pdf",
+    "page": 39,
+    "box": [
+      2,
+      6,
+      98,
+      96
+    ]
+  },
+  "214": {
+    "source": "BYTE/199807 Byte Magazine Vol 23-07 Year 2000 Survival Guide.pdf",
+    "page": 4,
+    "box": [
+      4,
+      13,
+      99,
+      61
+    ]
+  },
+  "221": {
+    "source": "BYTE/199807 Byte Magazine Vol 23-07 Year 2000 Survival Guide.pdf",
+    "page": 11,
+    "box": [
+      8,
+      8,
+      69,
+      67
+    ]
+  },
+  "222": {
+    "source": "BYTE/199807 Byte Magazine Vol 23-07 Year 2000 Survival Guide.pdf",
+    "page": 12,
+    "box": [
+      1,
+      33,
+      98,
+      99
+    ]
+  },
+  "225": {
+    "source": "BYTE/199807 Byte Magazine Vol 23-07 Year 2000 Survival Guide.pdf",
+    "page": 15,
+    "box": [
+      1,
+      2,
+      97,
+      83
+    ]
+  },
+  "226": {
+    "source": "BYTE/199807 Byte Magazine Vol 23-07 Year 2000 Survival Guide.pdf",
+    "page": 16,
+    "box": [
+      5,
+      11,
+      52,
+      59
+    ]
+  },
+  "229": {
+    "source": "BYTE/199807 Byte Magazine Vol 23-07 Year 2000 Survival Guide.pdf",
+    "page": 19,
+    "box": [
+      5,
+      12,
+      90,
+      60
+    ]
+  },
+  "231": {
+    "source": "BYTE/199807 Byte Magazine Vol 23-07 Year 2000 Survival Guide.pdf",
+    "page": 21,
+    "box": [
+      3,
+      2,
+      96,
+      74
+    ]
+  },
+  "237": {
+    "source": "BYTE/199807 Byte Magazine Vol 23-07 Year 2000 Survival Guide.pdf",
+    "page": 27,
+    "box": [
+      6,
+      15,
+      98,
+      40
+    ]
+  },
+  "239": {
+    "source": "BYTE/199807 Byte Magazine Vol 23-07 Year 2000 Survival Guide.pdf",
+    "page": 29,
+    "box": [
+      29,
+      1,
+      98,
+      36
+    ]
+  },
+  "241": {
+    "source": "BYTE/199807 Byte Magazine Vol 23-07 Year 2000 Survival Guide.pdf",
+    "page": 31,
+    "box": [
+      4,
+      3,
+      69,
+      65
+    ]
+  },
+  "243": {
+    "source": "BYTE/199807 Byte Magazine Vol 23-07 Year 2000 Survival Guide.pdf",
+    "page": 33,
+    "box": [
+      5,
+      6,
+      99,
+      97
+    ]
+  },
+  "248": {
+    "source": "BYTE/199807 Byte Magazine Vol 23-07 Year 2000 Survival Guide.pdf",
+    "page": 38,
+    "box": [
+      2,
+      8,
+      75,
+      54
+    ]
+  },
+  "252": {
+    "source": "BYTE/199401 Byte Magazine Vol 19-01 Advanced Operating Systems.pdf",
+    "page": 2,
+    "box": [
+      2,
+      1,
+      49,
+      44
+    ]
+  },
+  "253": {
+    "source": "BYTE/199401 Byte Magazine Vol 19-01 Advanced Operating Systems.pdf",
+    "page": 3,
+    "box": [
+      3,
+      1,
+      97,
+      45
+    ]
+  },
+  "254": {
+    "source": "BYTE/199401 Byte Magazine Vol 19-01 Advanced Operating Systems.pdf",
+    "page": 4,
+    "box": [
+      5,
+      5,
+      95,
+      98
+    ]
+  },
+  "258": {
+    "source": "BYTE/199401 Byte Magazine Vol 19-01 Advanced Operating Systems.pdf",
+    "page": 8,
+    "box": [
+      2,
+      7,
+      100,
+      71
+    ]
+  },
+  "259": {
+    "source": "BYTE/199401 Byte Magazine Vol 19-01 Advanced Operating Systems.pdf",
+    "page": 9,
+    "box": [
+      1,
+      7,
+      99,
+      71
+    ]
+  },
+  "263": {
+    "source": "BYTE/199401 Byte Magazine Vol 19-01 Advanced Operating Systems.pdf",
+    "page": 13,
+    "box": [
+      2,
+      5,
+      99,
+      56
+    ]
+  },
+  "264": {
+    "source": "BYTE/199401 Byte Magazine Vol 19-01 Advanced Operating Systems.pdf",
+    "page": 14,
+    "box": [
+      10,
+      31,
+      98,
+      64
+    ]
+  },
+  "267": {
+    "source": "BYTE/199401 Byte Magazine Vol 19-01 Advanced Operating Systems.pdf",
+    "page": 17,
+    "box": [
+      3,
+      5,
+      96,
+      29
+    ]
+  },
+  "272": {
+    "source": "BYTE/199401 Byte Magazine Vol 19-01 Advanced Operating Systems.pdf",
+    "page": 22,
+    "box": [
+      3,
+      1,
+      98,
+      84
+    ]
+  },
+  "276": {
+    "source": "BYTE/199401 Byte Magazine Vol 19-01 Advanced Operating Systems.pdf",
+    "page": 26,
+    "box": [
+      17,
+      34,
+      100,
+      97
+    ]
+  },
+  "282": {
+    "source": "BYTE/199401 Byte Magazine Vol 19-01 Advanced Operating Systems.pdf",
+    "page": 32,
+    "box": [
+      5,
+      5,
+      99,
+      38
+    ]
+  },
+  "285": {
+    "source": "BYTE/199401 Byte Magazine Vol 19-01 Advanced Operating Systems.pdf",
+    "page": 35,
+    "box": [
+      22,
+      11,
+      96,
+      41
+    ]
+  },
+  "286": {
+    "source": "BYTE/199401 Byte Magazine Vol 19-01 Advanced Operating Systems.pdf",
+    "page": 36,
+    "box": [
+      15,
+      23,
+      88,
+      71
+    ]
+  },
+  "289": {
+    "source": "BYTE/199401 Byte Magazine Vol 19-01 Advanced Operating Systems.pdf",
+    "page": 39,
+    "box": [
+      2,
+      2,
+      99,
+      49
+    ]
+  },
+  "290": {
+    "source": "BYTE/199401 Byte Magazine Vol 19-01 Advanced Operating Systems.pdf",
+    "page": 40,
+    "box": [
+      3,
+      4,
+      96,
+      87
+    ]
+  },
+  "301": {
+    "source": "OMNI/OMNI_1994_03.pdf",
+    "page": 11,
+    "box": [
+      2,
+      7,
+      98,
+      48
+    ]
+  },
+  "308": {
+    "source": "OMNI/OMNI_1994_03.pdf",
+    "page": 18,
+    "box": [
+      5,
+      25,
+      48,
+      65
+    ]
+  },
+  "310": {
+    "source": "OMNI/OMNI_1994_03.pdf",
+    "page": 20,
+    "box": [
+      6,
+      26,
+      49,
+      62
+    ]
+  },
+  "311": {
+    "source": "OMNI/OMNI_1994_03.pdf",
+    "page": 21,
+    "box": [
+      8,
+      53,
+      98,
+      97
+    ]
+  },
+  "313": {
+    "source": "OMNI/OMNI_1994_03.pdf",
+    "page": 23,
+    "box": [
+      3,
+      27,
+      61,
+      94
+    ]
+  },
+  "320": {
+    "source": "OMNI/OMNI_1994_03.pdf",
+    "page": 30,
+    "box": [
+      2,
+      4,
+      98,
+      95
+    ]
+  },
+  "326": {
+    "source": "OMNI/OMNI_1994_03.pdf",
+    "page": 36,
+    "box": [
+      51,
+      4,
+      99,
+      95
+    ]
+  },
+  "330": {
+    "source": "OMNI/OMNI_1994_03.pdf",
+    "page": 40,
+    "box": [
+      7,
+      22,
+      95,
+      65
+    ]
+  },
+  "334": {
+    "source": "OMNI/OMNI_1994_03.pdf",
+    "page": 44,
+    "box": [
+      30,
+      26,
+      69,
+      68
+    ]
+  },
+  "350": {
+    "source": "OMNI/OMNI_1994_03.pdf",
+    "page": 60,
+    "box": [
+      8,
+      25,
+      91,
+      64
+    ]
+  },
+  "368": {
+    "source": "OMNI/OMNI_1992_05.pdf",
+    "page": 14,
+    "box": [
+      4,
+      37,
+      31,
+      99
+    ]
+  },
+  "373": {
+    "source": "OMNI/OMNI_1992_05.pdf",
+    "page": 19,
+    "box": [
+      0,
+      14,
+      48,
+      94
+    ]
+  },
+  "384": {
+    "source": "OMNI/OMNI_1992_05.pdf",
+    "page": 30,
+    "box": [
+      7,
+      19,
+      97,
+      63
+    ]
+  },
+  "392": {
+    "source": "OMNI/OMNI_1992_05.pdf",
+    "page": 38,
+    "box": [
+      33,
+      29,
+      84,
+      58
+    ]
+  },
+  "426": {
+    "source": "OMNI/OMNI_1990_08.pdf",
+    "page": 8,
+    "box": [
+      10,
+      47,
+      71,
+      75
+    ]
+  },
+  "427": {
+    "source": "OMNI/OMNI_1990_08.pdf",
+    "page": 9,
+    "box": [
+      22,
+      65,
+      71,
+      93
+    ]
+  },
+  "428": {
+    "source": "OMNI/OMNI_1990_08.pdf",
+    "page": 10,
+    "box": [
+      1,
+      46,
+      68,
+      70
+    ]
+  },
+  "430": {
+    "source": "OMNI/OMNI_1990_08.pdf",
+    "page": 12,
+    "box": [
+      11,
+      30,
+      52,
+      71
+    ]
+  },
+  "434": {
+    "source": "OMNI/OMNI_1990_08.pdf",
+    "page": 16,
+    "box": [
+      31,
+      26,
+      73,
+      63
+    ]
+  },
+  "435": {
+    "source": "OMNI/OMNI_1990_08.pdf",
+    "page": 17,
+    "box": [
+      51,
+      27,
+      93,
+      57
+    ]
+  },
+  "436": {
+    "source": "OMNI/OMNI_1990_08.pdf",
+    "page": 18,
+    "box": [
+      30,
+      28,
+      76,
+      57
+    ]
+  },
+  "441": {
+    "source": "OMNI/OMNI_1990_08.pdf",
+    "page": 23,
+    "box": [
+      0,
+      0,
+      100,
+      100
+    ]
+  },
+  "443": {
+    "source": "OMNI/OMNI_1990_08.pdf",
+    "page": 25,
+    "box": [
+      0,
+      14,
+      94,
+      87
+    ]
+  },
+  "444": {
+    "source": "OMNI/OMNI_1990_08.pdf",
+    "page": 26,
+    "box": [
+      21,
+      2,
+      86,
+      43
+    ]
+  },
+  "448": {
+    "source": "OMNI/OMNI_1990_08.pdf",
+    "page": 30,
+    "box": [
+      1,
+      19,
+      98,
+      97
+    ]
+  },
+  "450": {
+    "source": "OMNI/OMNI_1990_08.pdf",
+    "page": 32,
+    "box": [
+      1,
+      2,
+      72,
+      92
+    ]
+  },
+  "454": {
+    "source": "OMNI/OMNI_1990_08.pdf",
+    "page": 36,
+    "box": [
+      25,
+      39,
+      70,
+      63
+    ]
+  },
+  "456": {
+    "source": "OMNI/OMNI_1990_08.pdf",
+    "page": 38,
+    "box": [
+      53,
+      24,
+      93,
+      64
+    ]
+  },
+  "460": {
+    "source": "OMNI/OMNI_1990_08.pdf",
+    "page": 42,
+    "box": [
+      24,
+      21,
+      93,
+      61
+    ]
+  },
+  "465": {
+    "source": "OMNI/OMNI_1990_08.pdf",
+    "page": 47,
+    "box": [
+      39,
+      60,
+      92,
+      93
+    ]
+  },
+  "478": {
+    "source": "OMNI/OMNI_1990_08.pdf",
+    "page": 60,
+    "box": [
+      48,
+      56,
+      99,
+      99
+    ]
+  },
+  "479": {
+    "source": "OMNI/OMNI_1990_08.pdf",
+    "page": 61,
+    "box": [
+      39,
+      15,
+      98,
+      48
+    ]
+  },
+  "480": {
+    "source": "OMNI/OMNI_1990_08.pdf",
+    "page": 62,
+    "box": [
+      21,
+      51,
+      84,
+      99
+    ]
+  },
+  "490": {
+    "source": "Mondo 2000/Mondo 2000 09.pdf",
+    "page": 8,
+    "box": [
+      24,
+      2,
+      97,
+      94
+    ]
+  },
+  "491": {
+    "source": "Mondo 2000/Mondo 2000 09.pdf",
+    "page": 9,
+    "box": [
+      12,
+      3,
+      98,
+      88
+    ]
+  },
+  "496": {
+    "source": "Mondo 2000/Mondo 2000 09.pdf",
+    "page": 14,
+    "box": [
+      0,
+      1,
+      98,
+      99
+    ]
+  },
+  "500": {
+    "source": "Mondo 2000/Mondo 2000 09.pdf",
+    "page": 18,
+    "box": [
+      8,
+      19,
+      75,
+      94
+    ]
+  },
+  "502": {
+    "source": "Mondo 2000/Mondo 2000 09.pdf",
+    "page": 20,
+    "box": [
+      57,
+      42,
+      98,
+      68
+    ]
+  },
+  "506": {
+    "source": "Mondo 2000/Mondo 2000 09.pdf",
+    "page": 24,
+    "box": [
+      11,
+      2,
+      95,
+      99
+    ]
+  },
+  "510": {
+    "source": "Mondo 2000/Mondo 2000 09.pdf",
+    "page": 28,
+    "box": [
+      3,
+      3,
+      98,
+      98
+    ]
+  },
+  "513": {
+    "source": "Mondo 2000/Mondo 2000 09.pdf",
+    "page": 31,
+    "box": [
+      1,
+      2,
+      99,
+      98
+    ]
+  },
+  "514": {
+    "source": "Mondo 2000/Mondo 2000 09.pdf",
+    "page": 32,
+    "box": [
+      1,
+      2,
+      56,
+      98
+    ]
+  },
+  "518": {
+    "source": "Mondo 2000/Mondo 2000 09.pdf",
+    "page": 36,
+    "box": [
+      11,
+      28,
+      99,
+      99
+    ]
+  },
+  "520": {
+    "source": "Mondo 2000/Mondo 2000 09.pdf",
+    "page": 38,
+    "box": [
+      10,
+      25,
+      75,
+      56
+    ]
+  },
+  "530": {
+    "source": "Mondo 2000/Mondo 2000 09.pdf",
+    "page": 48,
+    "box": [
+      7,
+      28,
+      98,
+      82
+    ]
+  },
+  "532": {
+    "source": "Mondo 2000/Mondo 2000 09.pdf",
+    "page": 50,
+    "box": [
+      29,
+      28,
+      74,
+      75
+    ]
+  },
+  "533": {
+    "source": "Mondo 2000/Mondo 2000 09.pdf",
+    "page": 51,
+    "box": [
+      30,
+      28,
+      73,
+      75
+    ]
+  },
+  "536": {
+    "source": "Mondo 2000/Mondo 2000 09.pdf",
+    "page": 54,
+    "box": [
+      25,
+      32,
+      68,
+      80
+    ]
+  },
+  "538": {
+    "source": "Mondo 2000/Mondo 2000 09.pdf",
+    "page": 56,
+    "box": [
+      1,
+      3,
+      97,
+      96
+    ]
+  },
+  "539": {
+    "source": "Mondo 2000/Mondo 2000 09.pdf",
+    "page": 57,
+    "box": [
+      1,
+      3,
+      95,
+      90
+    ]
+  },
+  "540": {
+    "source": "Mondo 2000/Mondo 2000 09.pdf",
+    "page": 58,
+    "box": [
+      1,
+      1,
+      99,
+      87
+    ]
+  },
+  "541": {
+    "source": "Mondo 2000/Mondo 2000 09.pdf",
+    "page": 59,
+    "box": [
+      2,
+      3,
+      99,
+      96
+    ]
+  },
+  "542": {
+    "source": "Mondo 2000/Mondo 2000 14.pdf",
+    "page": 2,
+    "box": [
+      1,
+      1,
+      99,
+      98
+    ]
+  },
+  "543": {
+    "source": "Mondo 2000/Mondo 2000 14.pdf",
+    "page": 3,
+    "box": [
+      2,
+      2,
+      99,
+      77
+    ]
+  },
+  "545": {
+    "source": "Mondo 2000/Mondo 2000 14.pdf",
+    "page": 5,
+    "box": [
+      1,
+      3,
+      62,
+      96
+    ]
+  },
+  "547": {
+    "source": "Mondo 2000/Mondo 2000 14.pdf",
+    "page": 7,
+    "box": [
+      4,
+      25,
+      98,
+      91
+    ]
+  },
+  "548": {
+    "source": "Mondo 2000/Mondo 2000 14.pdf",
+    "page": 8,
+    "box": [
+      4,
+      11,
+      99,
+      59
+    ]
+  },
+  "549": {
+    "source": "Mondo 2000/Mondo 2000 14.pdf",
+    "page": 9,
+    "box": [
+      1,
+      4,
+      99,
+      97
+    ]
+  },
+  "553": {
+    "source": "Mondo 2000/Mondo 2000 14.pdf",
+    "page": 13,
+    "box": [
+      21,
+      14,
+      84,
+      63
+    ]
+  },
+  "555": {
+    "source": "Mondo 2000/Mondo 2000 14.pdf",
+    "page": 15,
+    "box": [
+      1,
+      2,
+      99,
+      99
+    ]
+  },
+  "556": {
+    "source": "Mondo 2000/Mondo 2000 14.pdf",
+    "page": 16,
+    "box": [
+      21,
+      3,
+      94,
+      99
+    ]
+  },
+  "557": {
+    "source": "Mondo 2000/Mondo 2000 14.pdf",
+    "page": 17,
+    "box": [
+      13,
+      3,
+      91,
+      98
+    ]
+  },
+  "558": {
+    "source": "Mondo 2000/Mondo 2000 14.pdf",
+    "page": 18,
+    "box": [
+      1,
+      3,
+      94,
+      98
+    ]
+  },
+  "559": {
+    "source": "Mondo 2000/Mondo 2000 14.pdf",
+    "page": 19,
+    "box": [
+      10,
+      5,
+      88,
+      25
+    ]
+  },
+  "561": {
+    "source": "Mondo 2000/Mondo 2000 14.pdf",
+    "page": 21,
+    "box": [
+      1,
+      4,
+      98,
+      97
+    ]
+  },
+  "562": {
+    "source": "Mondo 2000/Mondo 2000 14.pdf",
+    "page": 22,
+    "box": [
+      5,
+      7,
+      45,
+      93
+    ]
+  },
+  "564": {
+    "source": "Mondo 2000/Mondo 2000 14.pdf",
+    "page": 24,
+    "box": [
+      3,
+      3,
+      63,
+      96
+    ]
+  },
+  "566": {
+    "source": "Mondo 2000/Mondo 2000 14.pdf",
+    "page": 26,
+    "box": [
+      2,
+      4,
+      97,
+      96
+    ]
+  },
+  "568": {
+    "source": "Mondo 2000/Mondo 2000 14.pdf",
+    "page": 28,
+    "box": [
+      4,
+      3,
+      95,
+      43
+    ]
+  },
+  "572": {
+    "source": "Mondo 2000/Mondo 2000 14.pdf",
+    "page": 32,
+    "box": [
+      1,
+      38,
+      96,
+      99
+    ]
+  },
+  "573": {
+    "source": "Mondo 2000/Mondo 2000 14.pdf",
+    "page": 33,
+    "box": [
+      46,
+      9,
+      97,
+      47
+    ]
+  },
+  "576": {
+    "source": "Mondo 2000/Mondo 2000 14.pdf",
+    "page": 36,
+    "box": [
+      1,
+      5,
+      93,
+      98
+    ]
+  },
+  "583": {
+    "source": "Mondo 2000/Mondo 2000 14.pdf",
+    "page": 43,
+    "box": [
+      25,
+      4,
+      94,
+      98
+    ]
+  },
+  "584": {
+    "source": "Mondo 2000/Mondo 2000 14.pdf",
+    "page": 44,
+    "box": [
+      26,
+      37,
+      96,
+      98
+    ]
+  },
+  "585": {
+    "source": "Mondo 2000/Mondo 2000 14.pdf",
+    "page": 45,
+    "box": [
+      11,
+      34,
+      99,
+      97
+    ]
+  },
+  "587": {
+    "source": "Mondo 2000/Mondo 2000 14.pdf",
+    "page": 47,
+    "box": [
+      51,
+      3,
+      99,
+      98
+    ]
+  },
+  "591": {
+    "source": "Mondo 2000/Mondo 2000 14.pdf",
+    "page": 51,
+    "box": [
+      0,
+      0,
+      100,
+      100
+    ]
+  },
+  "595": {
+    "source": "Mondo 2000/Mondo 2000 14.pdf",
+    "page": 55,
+    "box": [
+      2,
+      4,
+      99,
+      96
+    ]
+  },
+  "609": {
+    "source": "Verbum/Verbum 4.1 (1990).pdf",
+    "page": 11,
+    "box": [
+      5,
+      6,
+      91,
+      56
+    ]
+  },
+  "610": {
+    "source": "Verbum/Verbum 4.1 (1990).pdf",
+    "page": 12,
+    "box": [
+      10,
+      36,
+      76,
+      94
+    ]
+  },
+  "611": {
+    "source": "Verbum/Verbum 4.1 (1990).pdf",
+    "page": 13,
+    "box": [
+      3,
+      9,
+      68,
+      43
+    ]
+  },
+  "612": {
+    "source": "Verbum/Verbum 4.1 (1990).pdf",
+    "page": 14,
+    "box": [
+      20,
+      54,
+      94,
+      94
+    ]
+  },
+  "620": {
+    "source": "Verbum/Verbum 4.1 (1990).pdf",
+    "page": 22,
+    "box": [
+      31,
+      46,
+      95,
+      92
+    ]
+  },
+  "624": {
+    "source": "Verbum/Verbum 4.1 (1990).pdf",
+    "page": 26,
+    "box": [
+      18,
+      67,
+      72,
+      94
+    ]
+  },
+  "629": {
+    "source": "Verbum/Verbum 4.1 (1990).pdf",
+    "page": 31,
+    "box": [
+      1,
+      6,
+      61,
+      95
+    ]
+  },
+  "630": {
+    "source": "Verbum/Verbum 4.1 (1990).pdf",
+    "page": 32,
+    "box": [
+      29,
+      58,
+      76,
+      92
+    ]
+  }
+}

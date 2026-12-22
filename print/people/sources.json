@@ -1,0 +1,51 @@
+{
+  "byte.svg": "Redrawn from BYTE, December 1996 cover",
+  "omni.svg": "Redrawn from OMNI, January 1987 cover, in cyan",
+  "eliezer.png": "Eliezer Yudkowsky. Photograph supplied by the site owner, date unknown.",
+  "eliezer-cutout.png": "Eliezer Yudkowsky. Transparent cutout supplied by the site owner, date unknown.",
+  "eliezer.svg": "Original illustrated mail icon. No archival photo used.",
+  "finney.webp": {
+    "credit": "Daily News-Post staff photograph, May 12, 1972, p. 2",
+    "source": "https://commons.wikimedia.org/wiki/File:Hal_Finney_doing_math.jpg"
+  },
+  "grove.webp, faggin.webp": "BYTE, December 1996, p. 87, PDF scan 91",
+  "andreessen.webp, chaum.webp": "BYTE, December 1996, p. 86, PDF scan 90",
+  "byrne.webp, gates.webp, leary.webp, verna.webp": "OMNI, January 1987, The Seers’ Catalog, PDF scan 20",
+  "bbc.svg, wired.svg, ieee.svg, nejm.svg, acm.svg, cogpsych.svg, darpa.svg": "Redrawn publication and proceedings marks for the December 1999 issue",
+  "bowie.avif": {
+    "credit": "Marek Smejkal, Prague, February 1996 (cropped)",
+    "source": "https://commons.wikimedia.org/wiki/File:David_Bowie_by_Marek_Smejkal_1996_(cropped).jpg"
+  },
+  "carmack.avif": {
+    "credit": "John Carmack at E3 2006",
+    "source": "https://commons.wikimedia.org/wiki/File:John_Carmack_E3_2006.jpg"
+  },
+  "collins.avif": {
+    "credit": "National Human Genome Research Institute (NHGRI), Public Domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Francis_S._Collins_(from_the_NHGRI).jpg"
+  },
+  "guido.avif": {
+    "credit": "Guido van Rossum at OSCON 2006",
+    "source": "https://commons.wikimedia.org/wiki/File:Guido_van_Rossum_OSCON_2006.jpg"
+  },
+  "lecun.avif": {
+    "credit": "Yann LeCun academic portrait",
+    "source": "http://yann.lecun.com/"
+  },
+  "marcus.avif": {
+    "credit": "Gary Marcus at NYU",
+    "source": "https://commons.wikimedia.org/wiki/File:Gary_Marcus.JPG"
+  },
+  "myhrvold.avif": {
+    "credit": "Nathan Myhrvold, March 2007",
+    "source": "https://commons.wikimedia.org/wiki/File:Nathan_Myhrvold.jpg"
+  },
+  "negroponte.avif": {
+    "credit": "U.S. Naval Academy photograph, Public Domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Nicholas_Negroponte_USNA_20090415_cropped.jpg"
+  },
+  "kelly.avif": {
+    "credit": "Kevin Kelly portrait (CC BY 2.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:Kevin_Kelly,_2016_(cropped).jpg"
+  }
+}

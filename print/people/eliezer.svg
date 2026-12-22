@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" shape-rendering="crispEdges">
+  <title>Eliezer Yudkowsky · original mail portrait</title>
+  <defs>
+    <pattern id="dots" width="2" height="2" patternUnits="userSpaceOnUse"><path d="M0 0h1v1H0zM1 1h1v1H1z" fill="#121224"/></pattern>
+    <pattern id="tint" width="3" height="3" patternUnits="userSpaceOnUse"><path fill="#202032" d="M0 0h1v1H0z"/></pattern>
+  </defs>
+  <path fill="#fffef0" d="M0 0h48v48H0z"/>
+  <path fill="url(#tint)" d="M0 0h48v48H0z"/>
+  <path fill="#131323" d="M0 48v-4l5-3 10-4-4-7-2-2-1-8 1-3-1-3 2-3-1-2 4-2 2-3h4l3-2h10l4 2h3v2l4 3-1 3 2 3-2 4v7l-4 9-4 3 9 3 5 4v3z"/>
+  <path fill="#fffef0" d="M14 19l1-6 3-3 4 2 8-2 4 2 4 6 1 5 1-2 1 1-1 5-2 2-3 5-5 5h-8l-6-6-2-6-2-2-1-5z"/>
+  <path fill="url(#dots)" d="M16 14l4-3 7 2-5 1-5 4-2 5 1 6 4 3 7 1 6-2 4-4-1 9-8 5-8-2-6-8-2-10z"/>
+  <path fill="#131323" d="M16 17l3-2 5 2h-4l-4 1zM28 17l5-2 3 2-4-1-4 2zM13 18h10l2 1h2l2-1h10v3h-1l-1 4-2 1h-6l-2-2-1-3h-1l-1 4-2 1h-6l-2-2z"/>
+  <path fill="#fffef0" d="M15 20h8v4l-2 1h-4l-2-2zM28 20h9l-1 4-2 1h-4l-2-2z"/>
+  <path fill="#131323" d="M17 22l2-1h3v2h-3v-1zM30 22l2-1h3v1h-2v1h-3zM25 23l-2 5 3 1 2-1h-4zM20 31l4-1 3 1h4l2-1-3 3h-7zM16 29l5 6 3 1h5l4-2 4-5-3 9-6 3-6-1-5-5z"/>
+  <path fill="#fffef0" d="M16 37l7 6 2 5-9-8zM34 38l-5 6-2 4 9-8zM14 9l5-4-2 3zM25 5h5l3 2z"/>
+</svg>

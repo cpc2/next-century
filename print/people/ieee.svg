@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 50">
+  <title>Proceedings of the IEEE</title>
+  <g fill="#0c3b6e">
+    <polygon points="22,3 41,25 22,47 3,25" fill="none" stroke="#0c3b6e" stroke-width="3.5"/>
+    <line x1="22" y1="10" x2="22" y2="40" stroke="#0c3b6e" stroke-width="2.8"/>
+    <path d="M12 20 Q22 14 32 20 M12 30 Q22 36 32 30" fill="none" stroke="#0c3b6e" stroke-width="2.4"/>
+    <text x="52" y="33" font-family="Arial Black,Helvetica,sans-serif" font-weight="900" font-size="27" letter-spacing="1.5">IEEE</text>
+    <text x="132" y="21" font-family="Georgia,serif" font-style="italic" font-size="11.5">Proc. of</text>
+    <text x="132" y="35" font-family="Georgia,serif" font-style="italic" font-size="11.5">the IEEE</text>
+  </g>
+</svg>

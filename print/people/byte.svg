@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 174 68">
+  <title>BYTE</title>
+  <path fill="#c91321" d="M0 0h174v68H0z"/>
+  <g fill="#fffdf2" fill-rule="evenodd">
+    <path d="M9 7h30q8 0 8 8v11q0 6-5 7 6 1 6 7v13q0 8-8 8H9zM27 12v18h10q3 0 3-3V15q0-3-3-3zm0 23v21h10q3 0 3-3V38q0-3-3-3z"/>
+    <path d="M51 7h17v24q0 6 7 6t7-6V7h6v24q0 10-10 12v18H60V43q-9-3-9-12zM90 7h39v6h-10v48h-18V13H90zM132 7h34v6h-16v17h14v5h-14v20h16v6h-34z"/>
+  </g>
+</svg>

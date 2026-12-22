@@ -1,0 +1,179 @@
+/* The illustration extends into the neighbouring clippings. Keep the
+   headline and its link target independent of the torn paper edge. */
+#feed {--depth:clamp(24px,3.8vw,64px);background:#050711}
+.era:has(+ .era .gatefold) {padding-bottom:calc(2 * var(--depth) - 4px)}
+.gatefold {
+  position:relative;isolation:isolate;z-index:12;color:#f8efd9;
+  width:100%;aspect-ratio:3.75;margin:calc(-1 * var(--depth)) auto 0;container-type:inline-size;
+}
+.gatefold .print-layer,.gatefold .canvas,.canvas svg,.gatefold::before {position:absolute;inset:0;width:100%;height:100%}
+.gatefold .print-layer {clip-path:var(--edge)}
+.gatefold::before {
+  content:"";inset:calc(-1 * var(--depth)) 0;height:auto;
+  background:#ebdcb9 url(print/paper.avif) center/cover;
+  clip-path:var(--pulp);
+}
+.canvas {filter:contrast(1.09) sepia(.17) saturate(.95) brightness(.92)}
+.canvas svg {overflow:visible}
+.era:has(.gatefold) {scroll-margin-top:calc(2 * var(--depth))}
+.gatefold .foreground {pointer-events:none;filter:sepia(.14) drop-shadow(4px 5px 2px #100f1080)}
+.gatefold .foreground::after {content:none}
+.print-layer::before,.print-layer::after,.canvas::after {
+  content:"";position:absolute;inset:calc(-1 * var(--depth)) 0;pointer-events:none;
+}
+.print-layer::before {z-index:1;background:url(print/paper.avif) center / cover;mix-blend-mode:multiply;opacity:.46}
+.print-layer::after {z-index:2;background:url(print/grain.avif);opacity:.17;mix-blend-mode:overlay}
+.canvas::after {background:var(--ink-field)}
+.display {
+  position:absolute;z-index:2;left:4%;top:50%;width:46%;transform:translateY(-50%);
+  font-family:var(--headline);font-weight:normal;
+}
+.display svg {display:block;width:100%;overflow:visible}
+.reverse .display {left:auto;right:4%}
+.display :where(text) {fill:var(--paper);paint-order:stroke fill}
+.display .date {font:700 32px var(--mono);letter-spacing:5px}
+.display .roman {font-family:var(--body);letter-spacing:-.032em}
+.display .script {font-style:italic;font-family: 'Times New Roman',serif;letter-spacing:-.055em}
+/* A type spread in two inks on uncoated stock. */
+#d2000 {--ink-field:linear-gradient(102deg,#f9f1d8ec 5%,#fdf7e7f2 68%,#d1c9a8)}
+#d2000 .canvas::after {
+  clip-path:polygon(0 0,52% 0,51.8% 18%,52.3% 39%,51.6% 60%,51.8% 63%,51% 100%,0 100%);
+}
+#d2000 .display {left:4%;font-family:var(--body);width:45%}
+#d2000 .display text {fill:#16171c}
+#d2000 .display .date {font:bold 30px Arial;letter-spacing:3px;fill:#9d123a}
+#d2000 .display .life {font-style:italic;letter-spacing:-.03em}
+#d2000 .display .intel {fill:#192e6d;letter-spacing:-.045em}
+@media (max-width:720px) {
+  #d2000 .canvas::after {clip-path:polygon(0 0,60% 0,59.7% 72%,60% 100%,0 100%)}
+}
+#d2010 {--ink-field:linear-gradient(99deg,transparent 40%,#200923a6 56%,#110f1be0 85%,#29102677)}
+#d2010 .display :where(text) {fill:#fff3db;filter:drop-shadow(3px 4px #1e0a1e)}
+#d2010 .script {fill:#ff94b3;stroke:#ff94b3;stroke-width:2px}
+#d2010 .date {fill:#ff94b3}
+#d2020 {--ink-field:radial-gradient(ellipse 52% 98% at 24% 40%,#140d3ced 1%,#241140bb 56%,transparent 77%)}
+#d2020 .display {left:4%;filter:drop-shadow(1px 3px 2px #1e062c)}
+#d2020 .light {font-family:Arial,sans-serif;letter-spacing:.04em;text-transform:uppercase}
+#d2020 .high {font-family:var(--body);fill:#efc0fc;text-transform:uppercase;letter-spacing:-.018em}
+#d2020 .script {fill:#fff4d8}
+#d2030 {--ink-field:linear-gradient(103deg,transparent 42%,#9ee3a4ee 53%,#c9ef9cf5 81%,#93da9ea8)}
+#d2030 .canvas::after {clip-path:polygon(47% 0,100% 0,100% 100%,42% 100%)}
+#d2030 .display {right:5%;width:45%}
+#d2030 .display :where(text) {fill:#0a211d}
+#d2030 .block {text-transform:uppercase;letter-spacing:-.065em}
+#d2030 .last {fill:#a30044}
+#d2040 {--ink-field:linear-gradient(80deg,#050615aa,#110c2bc9 32%,transparent 55%)}
+#d2040 .display {transform:translateY(-50%) rotate(-5deg);left:3%}
+#d2040 .display :where(text) {fill:#fff2c6;filter:drop-shadow(3px 3px #20141d)}
+#d2040 .air {font-family:var(--headline);text-transform:uppercase;font-style:italic;letter-spacing:-.04em}
+#d2040 .mars {fill:#f4d94c;stroke:#20141d;stroke-width:6px}
+#d2050 {--ink-field:radial-gradient(ellipse 53% 103% at 75% 55%,#140d38e6 0%,#1b103eaa 50%,transparent 80%)}
+#d2050 .display :where(text) {fill:#fff3d4;filter:drop-shadow(2px 3px 2px #07021b)}
+#d2050 .roman {letter-spacing:.06em;text-transform:uppercase}
+#d2050 .script {fill:#99fff1}
+.chapter {text-align:center;color:var(--cream)}
+@media(max-width:955px) {
+  .gatefold {aspect-ratio:2.8}
+  .gatefold .canvas {width:134%;left:-17%}
+  .display {width:49%;left:3%}
+  #d2030 .canvas::after {background:linear-gradient(99deg,transparent 40%,#abeaa4 48%,#c9ef9c 78%,#93da9ed9)}
+  .reverse .display,#d2030 .display {right:3%;left:auto;width:48%}
+}
+@media(max-width:720px) {
+  .gatefold {aspect-ratio:1.82;margin-bottom:0}
+  .gatefold .canvas {width:207%;left:-66%}
+  .gatefold.reverse .canvas {left:-39%}
+  #d2020 .gatefold .canvas {left:-73%}
+  #d2050 .gatefold .canvas {left:-32%}
+  .gatefold .display,#d2000 .display,#d2020 .display,#d2040 .display {left:3%;width:55%}
+  .gatefold.reverse .display,#d2030 .display {right:2%;left:auto;width:55%}
+  #d2030 .gatefold .canvas {left:-44%}
+  #d2030 .canvas::after {
+    clip-path:polygon(41% 0,100% 0,100% 100%,39% 100%);
+    background:linear-gradient(100deg,transparent 35%,#b1e997 41%,#c9ef9c 65%,#93da9ed9);
+  }
+  .display .date {font-size:38px}
+  #d2040 .display {filter:drop-shadow(0 1px 3px #151127)}
+  #d2050 .display {filter:drop-shadow(0 1px 3px #060324)}
+}
+#d2100 {background:#05060e url(bgs/bg_deep_space.webp);background-blend-mode:normal;isolation:isolate;padding:0 0 88px;
+  margin-top:-48px;mask-image:linear-gradient(transparent,#000 86px,#000 calc(100% - 72px),transparent);
+}
+#d2100::before {content:"";position:absolute;inset:0;background:linear-gradient(#09071755,#03030bec 85%)}
+#d2100 .chapter {display:block;text-align:center;border:0;background:none;margin:clamp(82px,12vh,180px) auto 32px}
+#d2100 .chapter b {display:block;font:normal clamp(14px,1.5vw,25px)/1 var(--mono);letter-spacing:.3em;margin-bottom:12px}
+#d2100 .chapter span {font:italic clamp(44px,7vw,107px)/1 var(--body);letter-spacing:-.05em}
+#d2100 .spread {margin:0;padding:40px 0 90px}
+#d2100 .collage .horizon {position:absolute;top:auto;bottom:-224px;left:50%;width:100%;height:380px;
+  object-fit:cover;object-position:center 14%;transform:translateX(-50%);mask-image:linear-gradient(transparent,#000 38%,#000 85%,transparent);opacity:.75}
+#d2100 .sheet {box-shadow:0 2px 6px #000b}
+/* Let the last OMNI astronaut drift out of the fading photographs. */
+#fx-xlif .collage::after {
+  content:"";position:absolute;inset:44% 0 -54px;z-index:11;
+  background:linear-gradient(transparent,#050711 68%,#050711 78%,transparent);
+}
+#fx-xlif .collage [src$="cartoon-space-traveler.avif"] {
+  z-index:12!important;left:83%;top:100%;width:clamp(145px,19vw,310px);height:auto;
+  max-width:none;max-height:none;transform:translate(-50%,-46%) rotate(-18deg);
+}
+@media(max-width:720px) {
+  #fx-xlif .collage [src$="cartoon-space-traveler.avif"] {
+    left:86%;width:min(28vw,142px);transform:translate(-50%,-21%) rotate(-24deg);
+  }
+}
+#d2050 {padding-bottom:54px}
+#d2050::after {mask-image:linear-gradient(#000 calc(100% - 130px),transparent)}
+#d2050::before {
+  content:"";position:absolute;inset:auto 0 0;height:200px;
+  background:linear-gradient(transparent,#050711);
+}
+footer {background:#04040a}
+
+
+/* Selected cutouts sit above the torn edge, below the quote windows. */
+.gatefold + .spread .collage :is(
+  [src$="earth-and-rainbow-trails.avif"],
+  [src$="/2125.avif"]
+) {z-index:12!important;translate:0 -1.5vw}
+.gatefold + .spread .collage [src$="orbital-winged-figure.avif"] {translate:0 1.4vw}
+@media(min-width:721px) {
+  .gatefold + .spread .collage [src$="/480.avif"] {z-index:12!important;translate:0 -1.5vw}
+}
+@media(max-width:955px) {
+  #d2010 .gatefold .foreground {transform:translateX(-10vw) scale(.8);transform-origin:42% 73%}
+  #d2050 .gatefold .foreground {transform:translateX(-7vw) scale(.85);transform-origin:37% 80%}
+}
+@media(max-width:720px) {
+  #d2000 .gatefold .foreground {transform:translate(6vw,-3vw) scale(.76);transform-origin:70% 76%}
+  #d2010 .gatefold .foreground {transform:translate(-24vw,3vw) scale(.72)}
+  #d2050 .gatefold .foreground {transform:translateX(-19vw) scale(.79)}
+  .gatefold + .spread .collage [src$="/480.avif"] {max-height:30%;top:23%;left:47%}
+  .gatefold + .spread .collage [src$="orbital-winged-figure.avif"] {translate:0 2vw;max-height:34%}
+}
+
+
+/* Keep the foreground cutouts under both the headline and the live letters. */
+.crossings {position:absolute;inset:0;pointer-events:none;z-index:1}
+.overhang {
+  position:absolute;display:block;left:var(--x);top:var(--y);width:var(--w);height:auto;
+  transform:translate(-50%,-50%) rotate(var(--tilt));filter:sepia(.14) saturate(.94) drop-shadow(4px 5px 1px #0e0a1e99);
+}
+.overhang.ribbon {clip-path:polygon(25% 0,95% 0,100% 100%,0 100%,0 28%)}
+.overhang.visor {clip-path:polygon(14% 0,100% 0,100% 75%,67% 84%,31% 73%,0 64%,0 24%,14% 22%)}
+.overhang.hardware {clip-path:inset(5% 7% 22% 13%)}
+.overhang.starship {clip-path:polygon(0 34%,50% 14%,100% 12%,100% 100%,0 100%)}
+.overhang.pop {clip-path:polygon(0 0,100% 0,100% 89%,76% 93%,40% 98%,8% 87%)}
+@media(max-width:720px){
+  .overhang {left:var(--phone-x);top:var(--phone-y);width:var(--phone-w)}
+}
+@media(min-width:721px){
+  /* The bottom edge of the preceding story is the top of the next spread. */
+  .era > .spread:last-child .collage :is([src$="floating-cyan-portrait.avif"],[src$="miniature-cyber-suit.avif"],[src$="spiked-mechanical-fish.avif"],[src$="vector-figure.avif"]){
+    z-index:13!important;bottom:-6vw;top:auto;width:19vw;max-width:none;max-height:21vw;
+    transform:translateX(-50%) rotate(var(--a));
+  }
+  .collage [src$="floating-cyan-portrait.avif"] {left:12%}
+  .collage [src$="miniature-cyber-suit.avif"] {left:46%}
+  .collage [src$="spiked-mechanical-fish.avif"] {left:89%}
+  .collage [src$="vector-figure.avif"] {left:49%}
+}

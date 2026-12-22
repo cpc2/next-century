@@ -1,0 +1,385 @@
+@font-face{font-family:Archivo;src:url(print/archivo-black.woff2)}
+@font-face{font-family:Display;src:url(print/dm-serif-display.woff2)}
+@font-face{font-family:Plex;src:url(print/ibm-plex-mono.woff2)}
+@font-face{font-family:Chicago;src:url(print/chicago-kare.woff2)}
+@font-face{font-family:W95FA;src:url(print/w95fa.woff2)}
+:root {
+  --ink:#1d1b19;
+  --cream:#f6ebd0;
+  --cyan:#62ebed;
+  --mono:Plex,"Courier New",monospace;
+  --headline:Archivo,"Arial Black",sans-serif;
+  --body:Display,Georgia,serif;
+}
+* {box-sizing:border-box}
+body {margin:0;background:#191716;color:var(--ink);font:17px/1.48 Arial,sans-serif}
+button {font:inherit;color:inherit;border:0;border-radius:0}
+button {background:transparent;cursor:pointer;padding:0}
+button:focus-visible, a:focus-visible {outline:3px solid #178ceb;outline-offset:4px}
+h2,h3,p {margin:0}
+footer {padding:2em;text-align:center;background:url(bgs/bg_deep_space.webp)}
+footer a {color:var(--cream);font:16px var(--mono);text-transform:uppercase}
+footer a:hover {color:var(--cyan)}
+.bar,dl {font:var(--small)/1.4 var(--mono)}
+dl {margin:0;display:grid;grid-template-columns:auto 1fr;gap:.22em 1em;padding:3.1cqw}
+dd {margin:0}
+/* Windows 95: a solid navy caption (gradients only arrived with Windows 98) on a grey 3D frame. */
+.mail .sheet {
+  background:#c0c0c0;padding:4px;
+  box-shadow:inset -1px -1px #000,inset 1px 1px #dfdfdf,inset -2px -2px #808080,inset 2px 2px #fff;
+}
+.mail .bar {
+  display:flex;align-items:center;gap:.45em;padding:.25em .35em;background:#000080;
+  color:white;font:700 clamp(14px,3cqw,19px) W95FA,"Microsoft Sans Serif",Tahoma,Arial,sans-serif;
+}
+.mail .bar span {flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.envelope {position:relative;display:block;width:1.3em;height:.87em;border:1px solid #111;background:#fffdcd;box-shadow:1px 1px #111}
+.envelope::before {content:"";position:absolute;inset:0;background:#555386;clip-path:polygon(0 0,50% 49%,100% 0,100% 10%,50% 65%,0 10%)}
+.mail dl {font-family:W95FA,"Microsoft Sans Serif",Tahoma,Arial,sans-serif;font-size:clamp(14px,2.8cqw,16px)}
+.mail dt {font-weight:bold}
+.mail blockquote {padding:3cqw;background:#fffff6;border:2px inset #eee;font:clamp(16px,3.1cqw,25px)/1.38 'Courier New',monospace}
+/* A Unix newsreader with a Motif frame and a recessed reading pane. */
+.news .sheet {
+  background:#afbfc1;border:1px solid #121d23;padding:5px;
+  box-shadow:inset 2px 2px #e2eeeb,inset -2px -2px #566068,4px 5px #09091499;
+}
+/* Motif window manager frame: a raised title tile with the title centred. */
+.news .bar {
+  display:flex;align-items:stretch;color:#fffeeb;background:#315b65;
+  font:700 clamp(13px,3.55cqw,17px)/1.2 Arial,sans-serif;
+}
+.news .bar span {
+  flex:1;min-width:0;text-align:center;padding:4px 8px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;
+  box-shadow:inset 1px 1px #8bb9bd,inset -1px -1px #132f34;
+}
+.news dl {
+  padding:9px 12px;gap:2px 10px;color:#141824;
+  font:clamp(13px,3.1cqw,15px)/1.22 Arial,sans-serif;
+}
+.news dt {text-align:right;font-weight:bold;color:#1b3d45}
+.news dd:first-of-type {color:#162e63}
+.news dd:last-of-type {font-weight:bold}
+.news blockquote {
+  background:#fdfbf1;color:#121820;padding:12px;border:2px inset #d7dddb;
+  font:clamp(15px,3.48cqw,18px)/1.32 'Courier New',monospace;
+}
+.news .more {
+  margin:5px 0 0 2px;padding:3px 9px;font:13px Arial;color:#15262e;
+  border:2px outset #c9d6d5;text-decoration:none;
+}
+.news .more:active {border-style:inset}
+.news .more:hover {background:#d7e2e2}
+.thread .sheet {background:#fefdf0;padding:1.5cqw 1.5cqw 5cqw}
+.thread .bar {background:#066;color:#fff;font:bold italic 5cqw Georgia;padding:1cqw 2cqw;white-space:pre}
+.thread h2 {background:#c5dcd8;font:bold clamp(18px,3.5cqw,26px) Arial;padding:.35em .65em}
+.thread .sender {font:var(--small)/1.25 var(--mono);padding:.6em 2cqw;border-bottom:1px solid #066}
+.thread blockquote {margin:4cqw 3cqw 0}
+.market .sheet {padding:1cqw;background:#f8f6e8;border:3px outset #ddd}
+.market .bar {background:#00002c;color:white;display:flex;align-items:center;gap:2.5cqw;padding:1.2cqw 2.5cqw}
+.market .bar b {color:#ffff80;font-size:1.18em}
+.market .bar span {margin-left:auto;text-align:right}
+.market .bar img {width:18cqw;height:auto}
+.market h2 {padding:3cqw 3.5cqw;font:bold clamp(20px,5.1cqw,38px)/1.07 "Times New Roman",serif;color:#000039}
+.ticker {display:flex;justify-content:space-between;font:var(--small) var(--mono);background:#d6d7e5;padding:1.3cqw 3.5cqw}
+.market svg {display:block;width:100%;margin:2cqw 0 1cqw;font:15px var(--mono)}
+.market line {stroke:#adabba;stroke-dasharray:3 2}
+.market polyline {fill:none;stroke:#1b3398;stroke-width:1.85;stroke-linejoin:round}
+.market circle {fill:#b7166c}
+
+/* Window dimensions are independent of their layers of surrounding artwork. */
+:root {--column:clamp(370px,33vw,472px)}
+#feed {overflow:clip;isolation:isolate}
+.era {
+  display:flow-root;position:relative;
+  padding:0 0 42px;background-color:var(--base);
+}
+.era::after {
+  content:"";position:absolute;inset:0;pointer-events:none;z-index:16;
+  background:url(print/grain.avif);opacity:.22;mix-blend-mode:soft-light;
+}
+#d1990 {
+  --base:#18213a;--spot:#79eff4;--ink2:#225bc2;--paper:#f5eacb;
+  background-image:linear-gradient(#8cebfa22 1px,transparent 1px),linear-gradient(90deg,#8cebfa22 1px,transparent 1px);
+  background-size:25px 25px;
+}
+#d2000 {
+  --base:#073c41;--spot:#daff54;--ink2:#00a396;--paper:#cbeedc;
+  background-image:radial-gradient(#93ffe344 1px, transparent 1.5px);background-size:6px 6px;
+}
+#d2010 {
+  --base:#361b38;--spot:#ff93c4;--ink2:#bc1e69;--paper:#ffe0e4;
+  background-image:repeating-linear-gradient(45deg,transparent 0 16px,#ee86d926 16px 18px);
+}
+#d2020 {
+  --base:#242153;--spot:#dbb8ff;--ink2:#8653ed;--paper:#dfedff;
+  background-image:repeating-radial-gradient(ellipse at center,#a96ddd44 1px,transparent 2px 19px);background-size:335px 255px;
+}
+#d2030 {
+  --base:#071b19;--spot:#94ff7e;--ink2:#036054;--paper:#daf5b2;
+  background-image:repeating-linear-gradient(#a6ffc916 0 1px,transparent 1px 5px);
+}
+#d2040 {--base:#462128;--spot:#f4d988;--ink2:#a43954;--paper:#ffebbe}
+#d2050 {--base:#171036;--spot:#66ffed;--ink2:#4637bb;--paper:#ebe7fa}
+:is(#d2040,#d2050,#d2100) {background-image:url(bgs/bg_deep_space.webp);background-blend-mode:screen}
+.masthead,.chapter,article {position:relative;z-index:13;margin:auto}
+.spread {position:relative;padding:24px 0}
+article {width:var(--column);container-type:inline-size}
+.sheet {
+  position:relative;box-shadow:4px 6px 0 #0707179e;overflow-wrap:anywhere;
+  --small:clamp(12px,2.52cqw,15px);scroll-margin-top:18px;
+}
+blockquote {margin:0;position:relative;font:normal clamp(17px,3.8cqw,22px)/1.34 Georgia,serif}
+.more {display:block;margin:11px 0 0;font:13px/1.3 var(--mono);text-decoration:underline;color:#192880}
+.more:hover {color:#991861}
+.mail .more,.mac .more {margin:8px 12px}
+.mail .more {
+  display:inline-block;padding:4px 14px;background:#c0c0c0;color:#000;text-decoration:none;
+  font:13px/1.2 W95FA,"Microsoft Sans Serif",Tahoma,Arial,sans-serif;
+  box-shadow:inset -1px -1px #000,inset 1px 1px #fff,inset -2px -2px #808080,inset 2px 2px #dfdfdf;
+}
+.mail .more:active {box-shadow:inset 1px 1px #000,inset -1px -1px #fff,inset 2px 2px #808080,inset -2px -2px #dfdfdf}
+.mail .more:hover {color:#000080}
+.thread .more {margin-left:3cqw}
+/* System 7: a black outline with a one-pixel hard shadow, no soft drop shadow. */
+.mac .sheet {background:#fffef6;border:1px solid #131111;box-shadow:0 0 0 3px #ccc,0 0 0 4px #111,1px 1px 0 4px #111}
+.mac .bar {
+  position:relative;display:flex;align-items:center;justify-content:center;
+  height:25px;border:3px solid #ddd;background:repeating-linear-gradient(#fff 0 1px,#777 1px 2px,#ccc 2px 3px);
+  outline:1px solid #333;color:#171719;font:normal 15px/1 Chicago,Charcoal,Geneva,Arial,sans-serif;
+}
+.mac .bar::before,.mac .bar::after {
+  content:"";width:13px;height:13px;position:absolute;left:4px;
+  background:linear-gradient(135deg,#999,#fff);border:1px solid;box-shadow:0 0 0 2px #ddd;
+}
+.mac .bar::after {left:auto;right:4px;box-shadow:0 0 0 2px #ddd,inset 2px 2px #888}
+.mac .bar span {background:#ddd;padding:3px 11px}
+.mac dl {font:14px/1.24 Arial,sans-serif;gap:3px 10px;background:#ededed;border-bottom:1px solid #555;padding:11px 14px}
+.mac dt {text-align:right;font-weight:bold;color:#505056}
+.mac dd:first-of-type {color:#102d83}
+.mac blockquote {padding:14px 18px;font:clamp(18px,3.85cqw,21px)/1.24 'Times New Roman',serif}
+.mac:not(:has(.more)) blockquote {padding-bottom:18px}
+.mac .more {margin:0 18px 12px}
+.mac .sheet::after {
+  content:"";display:block;height:12px;background:linear-gradient(90deg,#ddd 0 94%,#aaa 94% 95%,#ddd 95% 97%,transparent 97%),
+    repeating-linear-gradient(135deg,#777 0 1px,#ddd 1px 3px);border-top:1px solid #777;
+}
+.mail dl {padding:10px 12px;line-height:1.24}
+.mail blockquote {font-size:clamp(16px,3.3cqw,18px)}
+.collage {position:absolute;inset:0;pointer-events:none}
+.collage > * {
+  position:absolute;display:block;left:var(--x);top:var(--y);width:var(--w);height:var(--h);
+  transform:translate(-50%,-50%) rotate(var(--a));
+}
+.collage img {object-fit:contain;filter:saturate(.95) sepia(.17) contrast(1.05) brightness(.93)}
+.collage .whole {width:auto;height:auto;max-width:var(--w);max-height:var(--h)}
+.collage .fragment:not(.whole) {object-fit:cover}
+.collage .cutout {width:auto;height:auto;max-width:var(--w);max-height:var(--h);filter:sepia(.14) drop-shadow(4px 5px 2px #100f10a0)}
+.collage .subject {width:var(--w);height:var(--h);object-fit:contain}
+.collage .subject.trimmed {height:auto;width:auto}
+.feature-photo .subject {filter:sepia(.14) saturate(.95) drop-shadow(3px 4px 1px #0f021876)}
+.collage .circle {border-radius:50%;height:auto;aspect-ratio:1;max-width:300px}
+@media(min-width:956px) {
+  /* Reserve the ends of the row for adjacent windows, including their shadows. */
+  .collage .portrait-art {max-height:min(var(--h), calc(100% - 122px))}
+}
+@media(min-width:721px) {
+  /* Align the heads to the type, independently of the first letter's length. */
+  .collage .cover-top {
+    top:-9.6vw;transform:translateX(-50%) rotate(var(--a));
+    max-height:26vw;
+  }
+  .collage .cover-1 {left:90%;max-width:22vw}
+  .collage .cover-5 {top:-9.2vw;left:15%;max-width:18vw}
+  .collage .cover-3 {left:78%;max-width:24vw;top:-11.6vw}
+  .collage .cover-6 {left:17%;top:-10.8vw;max-width:35vw}
+}
+.m0 {background:var(--ink2);border-radius:50%;box-shadow:0 0 0 9px var(--base),0 0 0 16px var(--spot)}
+.m1 {background:repeating-linear-gradient(var(--spot) 0 5px,transparent 5px 12px);clip-path:polygon(0 0,100% 25%,86% 74%,5% 98%)}
+.m2 {background:var(--paper);clip-path:polygon(2% 14%,95% 0,100% 100%,69% 97%,49% 89%,18% 99%,0 90%)}
+.m3 {background:repeating-radial-gradient(var(--spot) 0 1px,transparent 2px 9px);border-radius:50%}
+.m4 {
+  background:linear-gradient(#fff7 1px,transparent 1px),linear-gradient(90deg,#fff7 1px,transparent 1px),var(--ink2);
+  background-size:16px 16px;
+}
+#d2000 .motif {border-radius:45% 0 30%}
+#d2010 .m0,#d2010 .m4 {clip-path:polygon(50% 0,100% 100%,0 100%)}
+#d2020 .motif {border-radius:50%}
+#d2030 .motif {border-radius:0;height:40%}
+#d2040 .m4,#d2050 .m4 {border-radius:50%;box-shadow:0 0 0 12px var(--spot)}
+@media(max-width:1000px) {
+  :root {--column:clamp(390px,52vw,460px)}
+}
+@media(max-width:720px) {
+  :root {--column:min(87vw,445px)}
+  .sheet {--small:clamp(11px,3.2cqw,14px)}
+  .market .bar {gap:2cqw}
+  .market .bar b {font-size:1.06em}
+  .market svg {font-size:17px}
+  .spread {padding:min(34vw,165px) 0 17px}
+  .collage > * {
+    --x:var(--mx)!important;--y:var(--my)!important;--w:var(--mw)!important;--h:var(--mh)!important;--a:var(--ma)!important;
+  }
+  .collage .circle {max-width:46vw}
+  .collage .checkers {top:min(17vw,82px);max-height:min(34vw,165px);z-index:6!important}
+  article {left:var(--phone-shift)}
+  .mac dl,.mail dl {font-size:13px}
+}
+#d2000 .m4 {
+  background:repeating-linear-gradient(45deg,transparent 0 10px,#ebffab88 10px 12px),
+    radial-gradient(ellipse at 30% 20%,#f2ffff,#2dd6ae 16%,#02685b 47%,#122438 65%);
+}
+#d2000 .m3 {background:repeating-linear-gradient(90deg,var(--spot) 0 3px,transparent 3px 7px,var(--spot) 7px 8px,transparent 8px 11px)}
+#d2010 .m1 {background:radial-gradient(var(--spot) 40%,transparent 42%);background-size:13px 13px}
+#d2010 .m3 {background:repeating-radial-gradient(ellipse at 40% 55%,#a83066 0 3px,transparent 4px 13px)}
+#d2020 .m1,#d2020 .m4 {background:repeating-radial-gradient(ellipse at 70% 40%,var(--ink2) 0 9px,var(--spot) 10px 12px,var(--base) 13px 19px)}
+#d2030 .m0,#d2030 .m2 {background:repeating-linear-gradient(90deg,transparent 0 6px,var(--ink2) 6px 12px),repeating-linear-gradient(0deg,#49ff8b 0 2px,#000 2px 6px)}
+#d2040 .m1,#d2050 .m1 {border-radius:50%;background:repeating-radial-gradient(ellipse,transparent 0 13px,var(--spot) 13px 14px);clip-path:none}
+#d2050 .m2 {background:repeating-conic-gradient(from 5deg,var(--spot) 0 1deg,transparent 1deg 8deg);border-radius:50%}
+#d2100 {--base:#0a0a16;--spot:#f4ecd8;--ink2:#4f3f99;--paper:#a592de;padding-bottom:105px}
+#d2100 .collage img {filter:grayscale(.52) contrast(1.16)}
+#d2100 article {margin-inline:auto;left:0}
+:is(.byte,.omni,.bbc,.wired,.paper) .sheet {
+  background:#f6edd6 url(print/paper.avif) center/134% 147%;
+  padding:15px 22px 18px;box-shadow:4px 6px 0 #07071782;
+}
+.folio {display:flex;align-items:center;justify-content:space-between;border-bottom:3px double;gap:6px;padding-bottom:5px}
+.folio img {display:block;width:clamp(62px,21cqw,82px);height:auto}
+.folio span,.credit {font:12px/1.3 var(--mono);text-transform:uppercase}
+:is(.byte,.omni,.bbc,.wired,.paper) blockquote {font:clamp(20px,5.1cqw,26px)/1.12 var(--body);margin:14px 0;letter-spacing:-.016em}
+cite {font:italic 15px/1.2 Georgia,serif}
+.omni .sheet {color:#f9eed9;background:#152039 url(bgs/bg_deep_space.webp);background-blend-mode:screen}
+.omni .folio img {width:clamp(77px,27cqw,110px)}
+.omni blockquote {font-family:Georgia,serif;line-height:1.2}
+/* BBC Newsnight 1999 broadcast transcript card */
+.bbc .sheet {
+  color:#f5eee0;background:repeating-linear-gradient(#ffffff05 0 2px,transparent 2px 4px),linear-gradient(155deg,#181f33,#101423);
+  border-top:4px solid #c41926;box-shadow:5px 7px 0 #070717aa;
+}
+.bbc .folio {border-bottom:1px solid #f5eee044}
+.bbc .folio img {width:clamp(108px,34cqw,146px)}
+.bbc blockquote {font:clamp(19px,4.5cqw,23px)/1.25 Georgia,serif;letter-spacing:-.01em}
+.bbc .credit {color:#e8c86a}
+.bbc .byline-photo {color:#e8c86a88;filter:contrast(1.1) sepia(.12)}
+/* 1995 WIRED editorial clipping */
+.wired .sheet {
+  color:#151412;background:#f7f1d9 url(print/paper.avif) center/134% 147%;
+  border-top:5px solid #141414;box-shadow:5px 6px 0 #d5f238,9px 10px 0 #07071790;
+}
+.wired .folio {border-bottom:2px solid #141414}
+.wired .folio img {width:clamp(96px,31cqw,132px)}
+.wired blockquote {font:clamp(19px,4.7cqw,24px)/1.18 Arial,Helvetica,sans-serif;letter-spacing:-.02em}
+.wired .byline-photo {filter:contrast(1.12) saturate(.9) sepia(.12)}
+/* 1990s technical journal reprint / proceedings clipping */
+.paper .sheet {
+  color:#19191b;background:#fcf9ee url(print/paper.avif) center/140% 150%;
+  border-top:3px solid #1a2c4e;box-shadow:4px 6px 0 #0707178a;
+}
+.paper .folio {border-bottom:2px solid #1a2c4e;padding-bottom:6px}
+.paper .folio img {width:clamp(112px,38cqw,158px)}
+.paper blockquote {font:clamp(17px,4.1cqw,20px)/1.3 'Times New Roman',Georgia,serif;letter-spacing:-.005em}
+.paper .byline-photo {filter:grayscale(.75) contrast(1.12) sepia(.12)}
+/* 1997 Unix xterm / finger .plan window */
+.plan .sheet {
+  background:#23282c;color:#c9f2cb;border:1px solid #0e1113;padding:5px;
+  box-shadow:inset 1px 1px #525d66,inset -1px -1px #101316,5px 6px 0 #0707179e;
+}
+.plan .bar {
+  display:flex;align-items:center;padding:4px 8px;background:#3a444d;color:#f1f4f0;
+  font:700 clamp(12px,2.9cqw,14px)/1.2 var(--mono);
+  box-shadow:inset 1px 1px #6a7885,inset -1px -1px #1d2328;
+}
+.plan dl {
+  padding:8px 11px;gap:2px 10px;background:#161b18;border-bottom:1px dashed #3b5742;
+  color:#8fd19a;font:clamp(12px,2.8cqw,14px)/1.28 var(--mono);
+}
+.plan dt {color:#6fa379}
+.plan dd {color:#d8f5da}
+.plan blockquote {
+  padding:12px 13px;background:#111613;color:#c9f2cb;border:2px inset #28342c;
+  font:clamp(15px,3.3cqw,17px)/1.36 var(--mono);
+}
+.plan blockquote strong {color:#fff298}
+.plan dl .byline-photo {border-color:#6fa379;box-shadow:none;filter:grayscale(1) contrast(1.15)}
+@media(min-width:956px){
+  .spread {min-height:255px}
+  .spread + .spread {margin-top:var(--overlap)}
+  .spread + .portrait,.portrait + .spread {margin-top:max(-71px,var(--overlap))}
+  .spread + .feature-photo,.feature-photo + .spread {margin-top:-62px}
+  .feature-photo {min-height:260px}
+  .feature-photo .collage .subject {max-height:min(350px,calc(100% - 88px))}
+  .spread + .bust {margin-top:-36px}
+  .bust .collage .subject {max-height:min(363px,calc(100% - 54px))}
+  .bust {min-height:290px}
+  .feature-photo:first-of-type .subject {max-height:min(355px,95%)}
+  .west article {margin-left:var(--inset)}
+  .east article {margin-right:var(--inset)}
+  .era {padding-bottom:60px}
+  article {max-width:calc(47% - var(--inset))}
+  #d2100 article {max-width:var(--column)}
+  #d2100 .spread {margin:50px 0}
+}
+@media(min-width:721px) and (max-width:955px) {
+  .collage .cover-5 {top:-10.5vw;max-width:16.5vw}
+  .feature-photo .collage .subject {left:82%;max-width:36%;max-height:min(92%,333px)}
+  .east.feature-photo .collage .subject {left:18%}
+  .bust .collage .subject {top:59%}
+  .west article {margin-left:9%}
+  .east article {margin-right:9%}
+  .spread {padding-block:16px}
+}
+@media(max-width:720px) {
+  #d1990 .spread:first-of-type .collage .fragment {max-height:55%}
+  #d2100 {padding-bottom:60px}
+  .collage .cutout {max-height:min(var(--h),53vw)}
+  .feature-photo .collage .subject {top:min(17vw,82px);max-height:min(35vw,169px)}
+  .bust .collage .subject {top:min(20vw,97px);max-height:min(39vw,191px)}
+  .collage .portrait-art {
+    max-height:min(30vw,146px);
+    top:min(17vw,82px);
+  }
+  .collage img[src$="/290.avif"] {width:44%;height:min(30%,35vw);top:17%}
+  .folio span,.credit {font-size:11px}
+  :is(.byte,.omni,.bbc,.wired,.paper) .sheet {padding:13px 15px}
+}
+
+
+/* Keep these two clippings registered when a quotation is expanded. */
+.collage .mind {
+  width:auto;height:min(calc(100% - 60px),26vw,357px);aspect-ratio:1;
+  filter:drop-shadow(3px 4px 2px #100f10a0);
+}
+.mind img {display:block;position:absolute;object-fit:cover}
+.mind img:first-child {height:106%;width:97%;left:-5%;bottom:0;clip-path:polygon(18% 40%,95% 40%,95% 100%,18% 100%)}
+.mind img:last-child {width:83%;left:8.5%;height:46%;top:0;border-radius:50%;object-position:50% 20%;transform:rotate(-4deg)}
+@media(max-width:720px) {
+  .collage .mind {height:min(36vw,172px);top:min(19vw,93px)}
+}
+
+
+/* Small photo credits on print stock and a recessed mail portrait. */
+blockquote strong,.market h2 strong {font-weight:700}
+.market h2 {font-weight:400}
+.byte blockquote {font:clamp(20px,5.25cqw,26px)/1.14 'Times New Roman',serif}
+:is(.byte,.omni,.bbc,.wired,.paper) blockquote {display:flow-root}
+.byline-photo {width:clamp(49px,16.5cqw,69px);aspect-ratio:1;object-fit:cover}
+blockquote .byline-photo {
+  float:right;width:clamp(60px,22cqw,94px);margin:3px 0 5px 12px;
+  border:1px solid currentColor;padding:2px;box-shadow:3px 3px #17183045;
+}
+.omni .byline-photo {color:#b4d7da;filter:contrast(1.13) sepia(.13)}
+dl:has(.byline-photo) {
+  position:relative;min-height:calc(clamp(49px,16.5cqw,69px) + 22px);
+  padding-right:calc(clamp(49px,16.5cqw,69px) + 20px);
+}
+dl .byline-photo {
+  position:absolute;right:9px;top:10px;border:1px solid #222;box-shadow:1px 1px #fff,-1px -1px #999;
+}
+dl .byline-photo[src$=".svg"] {image-rendering:pixelated}
+.byline-photo[src$="eliezer-cutout.avif"] {
+  background:#fff;
+  filter:grayscale(1) brightness(1.14) contrast(1.3) sepia(.1);
+}
+@container (max-width:320px) {
+  .mac dl:has(.byline-photo),.mail dl:has(.byline-photo) {padding-left:7px;column-gap:5px}
+  .folio span {font-size:10px}
+}

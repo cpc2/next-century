@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 210 56">
+  <title>WIRED</title>
+  <g font-family="Arial Black,Impact,sans-serif" font-weight="900" font-size="33" text-anchor="middle">
+    <rect x="0" y="6" width="40" height="42" fill="#141414"/>
+    <text x="20" y="39" fill="#f7f4e4">W</text>
+    <rect x="42" y="1" width="36" height="42" fill="#f7f4e4" stroke="#141414" stroke-width="2.5"/>
+    <text x="60" y="34" fill="#141414">I</text>
+    <rect x="80" y="8" width="40" height="42" fill="#141414"/>
+    <text x="100" y="41" fill="#f7f4e4">R</text>
+    <rect x="122" y="2" width="40" height="42" fill="#f7f4e4" stroke="#141414" stroke-width="2.5"/>
+    <text x="142" y="35" fill="#141414">E</text>
+    <rect x="164" y="7" width="42" height="42" fill="#141414"/>
+    <text x="185" y="40" fill="#f7f4e4">D</text>
+  </g>
+</svg>

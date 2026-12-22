@@ -1,0 +1,1181 @@
+{
+  "kids": {
+    "file": "kids.jpg",
+    "source": "https://archive.org/download/MSXMagazine-Japan/MsxMagazine199011.pdf",
+    "page": 75,
+    "bounds": [
+      54,
+      7,
+      92,
+      32
+    ]
+  },
+  "palm": {
+    "file": "palm.webp",
+    "source": "https://archive.org/download/MSXMagazine-Japan/MsxMagazine199011.pdf",
+    "page": 3,
+    "bounds": [
+      8,
+      1,
+      90,
+      31
+    ],
+    "cutout": "BiRefNet V2"
+  },
+  "mesh": {
+    "file": "mesh.jpg",
+    "source": "https://archive.org/download/MSXMagazine-Japan/MsxMagazine199011.pdf",
+    "page": 44,
+    "bounds": [
+      31,
+      16,
+      99,
+      100
+    ]
+  },
+  "orbit80": {
+    "file": "orbit80.jpg",
+    "id": "s85e5030",
+    "date": "1997-08-10",
+    "credit": "NASA / JSC",
+    "description": "S85-E-5030 (10 August 1997) --- The Manipulator Flight Demonstration (MFD) in the Space Shuttle Discovery's cargo bay will evaluate the use of the Small Fine Arm (SFA) that is planned to be part of the future Japanese Experiment Module's Remote Manipulator System (RMS) on the International Space Station (ISS).  The MFD is sponsored by the National Space Development Agency (NASDA).",
+    "source": "https://images.nasa.gov/details/s85e5030",
+    "url": "https://images-assets.nasa.gov/image/s85e5030/s85e5030~medium.jpg"
+  },
+  "pals": {
+    "file": "pals.jpg",
+    "source": "magazine-archives/OMNI/OMNI_1987_01.pdf",
+    "page": 29,
+    "bounds": [
+      1,
+      1,
+      63,
+      98
+    ]
+  },
+  "ear": {
+    "file": "ear.jpg",
+    "source": "magazine-archives/OMNI/OMNI_1987_01.pdf",
+    "page": 23,
+    "bounds": [
+      0,
+      2,
+      76,
+      98
+    ]
+  },
+  "keys": {
+    "file": "keys.webp",
+    "source": "https://tcm.computerhistory.org/marketing/catalog1991-1992.pdf",
+    "page": 7,
+    "bounds": [
+      11,
+      11,
+      94,
+      87
+    ],
+    "cutout": "BiRefNet V2"
+  },
+  "orbit92": {
+    "file": "orbit92.jpg",
+    "id": "ARC-1993-AC93-0484-3",
+    "date": "1993-09-24",
+    "credit": "NASA / ARC / Tom Trower",
+    "description": "NASA Ames VMS (Vertical Motion simulator) S-Cab: Cockpit, Control Panel and heads-up displays",
+    "source": "https://images.nasa.gov/details/ARC-1993-AC93-0484-3",
+    "url": "https://images-assets.nasa.gov/image/ARC-1993-AC93-0484-3/ARC-1993-AC93-0484-3~medium.jpg"
+  },
+  "shades": {
+    "file": "shades.webp",
+    "source": "magazine-archives/OMNI/OMNI_1989_06.pdf",
+    "page": 1,
+    "bounds": [
+      13,
+      20,
+      99,
+      99
+    ],
+    "cutout": "BiRefNet V2"
+  },
+  "station": {
+    "file": "station.webp",
+    "source": "magazine-archives/OMNI/OMNI_1989_03.pdf",
+    "page": 1,
+    "bounds": [
+      0,
+      25,
+      96,
+      78
+    ],
+    "cutout": "BiRefNet V2"
+  },
+  "orbit83": {
+    "file": "orbit83.jpg",
+    "id": "s103e5204",
+    "date": "1999-12-22",
+    "credit": "NASA / JSC",
+    "description": "S103-E-5204 --- Astronauts Steven L. Smith (right), payload commander, and  John M. Grunsfeld use the Canadian-built remote manipulator system (RMS) robot arm to perform servicing tasks on the temporarily-captured Hubble Space Telescope (HST).  The photo was taken with an electronic still camera.",
+    "source": "https://images.nasa.gov/details/s103e5204",
+    "url": "https://images-assets.nasa.gov/image/s103e5204/s103e5204~thumb.jpg"
+  },
+  "orbit85": {
+    "file": "orbit85.jpg",
+    "id": "s88e5010",
+    "date": "1998-12-05",
+    "credit": "NASA / JSC",
+    "description": "S88-E-5010 (12-05-98) ---  Operating at a control panel on Endeavour's aft flight deck, astronaut Nancy J. Currie works with the robot arm prior to mating the 12.8-ton Unity connecting module to Endeavour's docking system. The mating took place on late afternoon of Dec. 5. A nearby monitor provides a view of the remote manipulator system's (RMS) movements in the cargo bay. The feat marked an important step in assembling the new International Space Station. Manipulating the shuttle's 50-foot-long robot arm, Currie placed Unity just inches above the extended outer ring on Endeavour's docking mechanism, enabling  Robert D. Cabana, mission commander to fire downward maneuvering jets, locking the shuttle's  docking system to one of two Pressurized Mating Adapters (PMA) attached to Unity.  The mating occurred at 5:45 p.m. Central time, as Endeavour sailed over eastern China.",
+    "source": "https://images.nasa.gov/details/s88e5010",
+    "url": "https://images-assets.nasa.gov/image/s88e5010/s88e5010~medium.jpg"
+  },
+  "villa": {
+    "file": "villa.jpg",
+    "source": "magazine-archives/OMNI/OMNI_1989_10.pdf",
+    "page": 40,
+    "bounds": [
+      4,
+      5,
+      68,
+      94
+    ]
+  },
+  "grid": {
+    "file": "grid.jpg",
+    "source": "magazine-archives/OMNI/OMNI_1981_03.pdf",
+    "page": 1,
+    "bounds": [
+      1,
+      28,
+      98,
+      80
+    ]
+  },
+  "flying": {
+    "file": "flying.jpg",
+    "source": "magazine-archives/OMNI/OMNI_1984_10.pdf",
+    "page": 53,
+    "bounds": [
+      13,
+      3,
+      86,
+      79
+    ]
+  },
+  "orbit73": {
+    "file": "orbit73.jpg",
+    "id": "s48-78-034",
+    "date": "1991-09-18",
+    "credit": "NASA / JSC",
+    "description": "This color photo view of Houston (29.5N, 95.0W) was taken with a dual camera mount for comparitive film type testing. Compare this scene with STS048-106- 034 for an analysis of the unique properties of each type. Comparitive tests such as this aids in determining the kinds of information unique to each film system and evaluates and compares photography taken through hazy atmospheres. Color film is best at presenting the image as it appears to the human eye.",
+    "source": "https://images.nasa.gov/details/s48-78-034",
+    "url": "https://images-assets.nasa.gov/image/s48-78-034/s48-78-034~medium.jpg"
+  },
+  "concert": {
+    "file": "concert.jpg",
+    "source": "magazine-archives/OMNI/OMNI_1987_01.pdf",
+    "page": 29,
+    "bounds": [
+      69,
+      36,
+      95,
+      65
+    ]
+  },
+  "spark": {
+    "file": "spark.jpg",
+    "source": "magazine-archives/OMNI/OMNI_1984_10.pdf",
+    "page": 41,
+    "bounds": [
+      1,
+      2,
+      61,
+      98
+    ]
+  },
+  "radio": {
+    "file": "radio.jpg",
+    "source": "magazine-archives/OMNI/OMNI_1987_01.pdf",
+    "page": 20,
+    "bounds": [
+      1,
+      1,
+      98,
+      62
+    ]
+  },
+  "orbit90": {
+    "file": "orbit90.jpg",
+    "id": "ARC-1969-AC87-0624-2",
+    "date": "1987-08-20",
+    "credit": "NASA / ARC",
+    "description": "Research Automation - ATC (Air Traffic Control) Sever weather flight (Artwork)",
+    "source": "https://images.nasa.gov/details/ARC-1969-AC87-0624-2",
+    "url": "https://images-assets.nasa.gov/image/ARC-1969-AC87-0624-2/ARC-1969-AC87-0624-2~medium.jpg"
+  },
+  "robots": {
+    "file": "robots.webp",
+    "source": "https://tcm.computerhistory.org/marketing/catalog1991-1992.pdf",
+    "page": 3,
+    "bounds": [
+      51,
+      18,
+      98,
+      57
+    ],
+    "cutout": "BiRefNet V2"
+  },
+  "coach": {
+    "file": "coach.jpg",
+    "source": "magazine-archives/OMNI/OMNI_1989_10.pdf",
+    "page": 45,
+    "bounds": [
+      1,
+      11,
+      67,
+      90
+    ]
+  },
+  "factory": {
+    "file": "factory.jpg",
+    "source": "magazine-archives/OMNI/OMNI_1989_10.pdf",
+    "page": 47,
+    "bounds": [
+      1,
+      10,
+      60,
+      66
+    ]
+  },
+  "transit": {
+    "file": "transit.jpg",
+    "source": "magazine-archives/OMNI/OMNI_1989_10.pdf",
+    "page": 49,
+    "bounds": [
+      5,
+      12,
+      74,
+      66
+    ]
+  },
+  "orbit114": {
+    "file": "orbit114.jpg",
+    "id": "sts061-56-027",
+    "date": "1993-12-09",
+    "credit": "NASA / JSC",
+    "description": "STS061-56-027 (2-13 Dec 1993) --- This scene, captured with a 35mm camera from inside the Space Shuttle Endeavour, shows Jupiter rising above the airglow over Earth's horizon.  The crescent Moon is at top frame.",
+    "source": "https://images.nasa.gov/details/sts061-56-027",
+    "url": "https://images-assets.nasa.gov/image/sts061-56-027/sts061-56-027~medium.jpg"
+  },
+  "orb": {
+    "file": "orb.jpg",
+    "source": "magazine-archives/OMNI/OMNI_1980_09.pdf",
+    "page": 1,
+    "bounds": [
+      11,
+      22,
+      89,
+      75
+    ]
+  },
+  "mac": {
+    "file": "mac.jpg",
+    "source": "https://tcm.computerhistory.org/marketing/catalog1991-1992.pdf",
+    "page": 9,
+    "bounds": [
+      10,
+      5,
+      69,
+      67
+    ]
+  },
+  "turboface": {
+    "file": "turboface.jpg",
+    "source": "https://archive.org/download/MSXMagazine-Japan/MsxMagazine199011.pdf",
+    "page": 1,
+    "bounds": [
+      22,
+      29,
+      82,
+      88
+    ]
+  },
+  "link": {
+    "file": "link.jpg",
+    "source": "https://archive.org/download/MSXMagazine-Japan/MsxMagazine199011.pdf",
+    "page": 41,
+    "bounds": [
+      1,
+      12,
+      51,
+      80
+    ]
+  },
+  "orbit67": {
+    "file": "orbit67.jpg",
+    "id": "KSC-99pp1223",
+    "date": "1999-10-06",
+    "credit": "NASA / KSC",
+    "description": "Children at Coquina Elementary School, Titusville, Fla., \"practice\" using a computer keyboard, part of equipment donated by Kennedy Space Center. Coquina is one of 13 Brevard County schools receiving 81 excess contractor computers thanks to an innovative educational outreach project spearheaded by the Nasa k-12 Education Services Office at ksc. The Astronaut Memorial Foundation, a strategic partner in the effort, and several schools in rural Florida and Georgia also received refurbished computers as part of the year-long project. KSC employees put in about 3,300 volunteer hours to transform old, excess computers into upgraded, usable units. A total of $90,000 in upgraded computer equipment is being donated",
+    "source": "https://images.nasa.gov/details/KSC-99pp1223",
+    "url": "https://images-assets.nasa.gov/image/KSC-99pp1223/KSC-99pp1223~medium.jpg"
+  },
+  "pig": {
+    "file": "pig.jpg",
+    "source": "https://archive.org/download/MSXMagazine-Japan/MsxMagazine199011.pdf",
+    "page": 28,
+    "bounds": [
+      10,
+      22,
+      63,
+      58
+    ]
+  },
+  "orbit40": {
+    "file": "orbit40.jpg",
+    "id": "41c-52-2646",
+    "date": "1984-04-11",
+    "credit": "NASA / JSC",
+    "description": "41C-52-2646 (11 April 1984) --- Astronaut James D. van Hoften and a repaired satellite are in a wide panorama recorded on film with a Linhof camera, making its initial flight aboard the Space Shuttle Challenger.  Dr. van Hoften is getting in his first \"field\" test of the Manned Maneuvering Unit (MMU) after months of training in an underwater facility and in a simulator on Earth.  The Solar Maximum Mission Satellite (SMMS), revived and almost ready for release into space once more, is docked at the Flight Support System (FSS).  The Remote Manipulator System (RMS) is backdropped against the blue and white Earth at frame's edge.  Outside of pictures made of the Earth from astronauts on the way to the Moon, this frame showing the planet from 285 nautical miles represents the highest orbital photography in the manned space program.",
+    "source": "https://images.nasa.gov/details/41c-52-2646",
+    "url": "https://images-assets.nasa.gov/image/41c-52-2646/41c-52-2646~medium.jpg"
+  },
+  "lips": {
+    "file": "lips.jpg",
+    "source": "magazine-archives/OMNI/OMNI_1987_04.pdf",
+    "page": 1,
+    "bounds": [
+      0,
+      53,
+      99,
+      93
+    ]
+  },
+  "japan": {
+    "file": "japan.jpg",
+    "source": "magazine-archives/OMNI/OMNI_1985_06.pdf",
+    "page": 1,
+    "bounds": [
+      0,
+      35,
+      99,
+      99
+    ]
+  },
+  "orbit13": {
+    "file": "orbit13.jpg",
+    "id": "sts082-320-029",
+    "date": "1997-02-17",
+    "credit": "NASA / JSC",
+    "description": "STS082-320-029 (16 Feb. 1997) --- Astronaut Joseph R. Tanner, STS-82 mission specialist, is backdropped against Earth's limb and a sunburst effect in this 35mm frame exposed by astronaut Gregory J. Harbaugh, mission specialist, his extravehicular activity (EVA) crew mate. Harbaugh's torso is reflected in Tanner's helmet visor. The two were making their second EVA and the fourth one of five for the crew, in order to service the Hubble Space Telescope (HST). A checklist of tasks is attached to Tanner's left arm for quick reference.",
+    "source": "https://images.nasa.gov/details/sts082-320-029",
+    "url": "https://images-assets.nasa.gov/image/sts082-320-029/sts082-320-029~medium.jpg"
+  },
+  "robot": {
+    "file": "robot.webp",
+    "source": "https://tcm.computerhistory.org/marketing/catalog1991-1992.pdf",
+    "page": 1,
+    "bounds": [
+      17,
+      20,
+      85,
+      80
+    ],
+    "cutout": "BiRefNet V2"
+  },
+  "orbit60": {
+    "file": "orbit60.jpg",
+    "id": "PIA00006",
+    "date": "1996-06-03",
+    "credit": "NASA / JPL",
+    "description": "An oblique, color image of central Valles Marineris, Mars showing relief of Ophir and Candor Chasmata; view toward east. The photograph is a composite of Viking high-resolution images in black and white and low-resolution images in color. Ophir Chasma on the north (left side) is approximately 300 km across and as deep as 10 km. The connected chasma or valleys of Valles Marineris may have formed from a combination of erosional collapse and structural activity. Tongues of interior layered deposits on the floor of the chasmata can be observed as well as young landslide material along the base of Ophir Chasma's north wall.   http://photojournal.jpl.nasa.gov/catalog/PIA00006",
+    "source": "https://images.nasa.gov/details/PIA00006",
+    "url": "https://images-assets.nasa.gov/image/PIA00006/PIA00006~medium.jpg"
+  },
+  "walk": {
+    "file": "walk.jpg",
+    "source": "https://tcm.computerhistory.org/marketing/guidewalk-throughcomputerguide.pdf",
+    "page": 1,
+    "bounds": [
+      8,
+      4,
+      89,
+      47
+    ]
+  },
+  "rail": {
+    "file": "rail.jpg",
+    "source": "magazine-archives/OMNI/OMNI_1989_10.pdf",
+    "page": 28,
+    "bounds": [
+      27,
+      28,
+      100,
+      95
+    ]
+  },
+  "westminster": {
+    "file": "westminster.jpg",
+    "source": "magazine-archives/OMNI/OMNI_1989_10.pdf",
+    "page": 29,
+    "bounds": [
+      76,
+      29,
+      99,
+      48
+    ]
+  },
+  "orbit55": {
+    "file": "orbit55.jpg",
+    "id": "S75-28510",
+    "date": "1975-07-17",
+    "credit": "NASA / JSC / N/A",
+    "description": "S75-28510 (July 1975) --- An artist?s concept depicting the Soviet ASTP Soyuz spacecraft in Earth orbit. The three major components of the Soyuz are the spherical-shaped Orbital Module on which the letters CCCP (USSR) are printed, the bell-shaped Descent Vehicle in the center, and the cylindrical-shaped Instrument Assembly Module from which two solar panels protrude.  The docking system on the Orbital Module was specially designed to interface with the docking system on the Apollo?s Docking Module. The painting is by artist Paul Fjeld.",
+    "source": "https://images.nasa.gov/details/S75-28510",
+    "url": "https://images-assets.nasa.gov/image/S75-28510/S75-28510~medium.jpg"
+  },
+  "pod": {
+    "file": "pod.jpg",
+    "source": "magazine-archives/OMNI/OMNI_1989_10.pdf",
+    "page": 46,
+    "bounds": [
+      40,
+      11,
+      98,
+      90
+    ]
+  },
+  "moscow": {
+    "file": "moscow.jpg",
+    "source": "magazine-archives/OMNI/OMNI_1989_10.pdf",
+    "page": 28,
+    "bounds": [
+      12,
+      51,
+      20,
+      62
+    ]
+  },
+  "fly": {
+    "file": "fly.jpg",
+    "source": "magazine-archives/OMNI/OMNI_1989_10.pdf",
+    "page": 48,
+    "bounds": [
+      1,
+      11,
+      60,
+      90
+    ]
+  },
+  "orbit86": {
+    "file": "orbit86.webp",
+    "id": "s08-07-149",
+    "date": "1983-09-01",
+    "credit": "NASA / JSC",
+    "description": "STS008-07-149 (2 Sept 1983) --- Many hours were spent, by its crew members, running tests with the Payload Flight Test Article (PFTA) and the Remote Manipulator System (RMS).  The bar-bell shaped test device and the arm stand out brilliantly against the darkness of space.  The two TV cameras on the \"wrist\" and \"elbow\" of the Canadian-built robot arm provided some close-up scenes of the variegated testing with the PFTA.  This frame was exposed with a 35mm camera aimed through the windows on the flight deck of the Earth-orbiting Space Shuttle Challenger.",
+    "source": "https://images.nasa.gov/details/s08-07-149",
+    "url": "https://images-assets.nasa.gov/image/s08-07-149/s08-07-149~medium.jpg",
+    "cutout": "BiRefNet V2"
+  },
+  "habitat": {
+    "file": "habitat.jpg",
+    "source": "magazine-archives/OMNI/OMNI_1987_01.pdf",
+    "page": 27,
+    "bounds": [
+      1,
+      8,
+      71,
+      87
+    ]
+  },
+  "bridge": {
+    "file": "bridge.jpg",
+    "source": "magazine-archives/OMNI/OMNI_1989_10.pdf",
+    "page": 28,
+    "bounds": [
+      1,
+      28,
+      25,
+      48
+    ]
+  },
+  "orbit62": {
+    "file": "orbit62.jpg",
+    "id": "PIA00408",
+    "date": "1998-06-08",
+    "credit": "NASA / JPL",
+    "description": "A color image of the Tharsis region of Mars; north toward top. The scene shows the Tharsis bulge, a huge ridge covered by the 3 large aligned Tharsis Montes shield volcanoes (from lower left to right): Arsia, Pavonis, and Ascraeus Mons. To the left of the Tharsis Montes lies the huge Olympus Mons shield volcano, followed clockwise by Alba Patera (north center), several smaller volcanoes, and the linear depressions of Mareotis and Tempe Fossae (upper right).  This image is a composite of Viking medium-resolution images in black and white and low-resolution images in color. The image extends from latitude 50 degrees N. to 20 degrees S. and from longitude 85 degrees to 150 degrees. Mercator projection is used between latitudes 20 degrees S. and 30 degrees N.; Lambert projection is used above latitude 30 degrees N.  The Tharsis bulge encompasses the most intensely and most recently active volcanic region of the planet. Each Tharsis Montes volcano is 350-400 km in diameter and about 17 km above the surrounding plain. The volcanoes are about 700 km apart and appear to be above a major northeast-trending fracture zone along the bulge, now buried by volcanic deposits. Olympus Mons (left center) is the largest known volcano in the Solar System. It is 27 km high, over 600 km at the base, and is surrounded by a well-defined scarp that is up to 6 km high. The summit calderas (central depressions) of all four volcanoes probably formed from recurrent collapse following drainage of magma resulting from flank eruptions. 1,600-km-diameter Alba Patera (north center) far exceeds any other known volcano in areal extent; it covers eight times the area of Olympus Mons but reaches only about 6 km in height. Fossae (linear depressions) of the Tharsis area are fault-bound graben formed by upwarping of the Tharsis bulge.  http://photojournal.jpl.nasa.gov/catalog/PIA00408",
+    "source": "https://images.nasa.gov/details/PIA00408",
+    "url": "https://images-assets.nasa.gov/image/PIA00408/PIA00408~medium.jpg"
+  },
+  "mirage": {
+    "file": "mirage.jpg",
+    "source": "magazine-archives/OMNI/OMNI_1987_01.pdf",
+    "page": 30,
+    "bounds": [
+      1,
+      11,
+      76,
+      89
+    ]
+  },
+  "portal": {
+    "file": "portal.webp",
+    "source": "magazine-archives/OMNI/OMNI_1989_10.pdf",
+    "page": 1,
+    "bounds": [
+      6,
+      33,
+      97,
+      99
+    ],
+    "cutout": "BiRefNet V2"
+  },
+  "toy": {
+    "file": "toy.jpg",
+    "source": "magazine-archives/OMNI/OMNI_1989_10.pdf",
+    "page": 35,
+    "bounds": [
+      1,
+      1,
+      49,
+      99
+    ]
+  },
+  "orbit105": {
+    "file": "orbit105.jpg",
+    "id": "ARC-1989-AC89-0146-1",
+    "date": "1989-03-22",
+    "credit": "NASA / ARC",
+    "description": "Artist: unknown Jupiter Mission: Pioneer Galileo Entry Probe Artwork",
+    "source": "https://images.nasa.gov/details/ARC-1989-AC89-0146-1",
+    "url": "https://images-assets.nasa.gov/image/ARC-1989-AC89-0146-1/ARC-1989-AC89-0146-1~medium.jpg"
+  },
+  "night": {
+    "file": "night.jpg",
+    "source": "magazine-archives/OMNI/OMNI_1981_09.pdf",
+    "page": 1,
+    "bounds": [
+      1,
+      19,
+      98,
+      83
+    ]
+  },
+  "red": {
+    "file": "red.jpg",
+    "source": "magazine-archives/OMNI/OMNI_1982_08.pdf",
+    "page": 1,
+    "bounds": [
+      2,
+      20,
+      98,
+      97
+    ]
+  },
+  "boats": {
+    "file": "boats.jpg",
+    "source": "magazine-archives/OMNI/OMNI_1987_01.pdf",
+    "page": 28,
+    "bounds": [
+      5,
+      8,
+      31,
+      35
+    ]
+  },
+  "fern": {
+    "file": "fern.jpg",
+    "source": "magazine-archives/OMNI/OMNI_1981_05.pdf",
+    "page": 1,
+    "bounds": [
+      0,
+      25,
+      68,
+      96
+    ]
+  },
+  "sentinel": {
+    "file": "sentinel.jpg",
+    "source": "magazine-archives/OMNI/OMNI_1980_07.pdf",
+    "page": 1,
+    "bounds": [
+      23,
+      25,
+      89,
+      84
+    ]
+  },
+  "saturn": {
+    "file": "saturn.jpg",
+    "source": "magazine-archives/OMNI/OMNI_1989_10.pdf",
+    "page": 36,
+    "bounds": [
+      39,
+      5,
+      99,
+      95
+    ]
+  },
+  "marbles": {
+    "file": "marbles.jpg",
+    "source": "magazine-archives/OMNI/OMNI_1984_01.pdf",
+    "page": 1,
+    "bounds": [
+      0,
+      22,
+      97,
+      76
+    ]
+  },
+  "fractal": {
+    "file": "fractal.jpg",
+    "source": "https://tcm.computerhistory.org/marketing/catalog1991-1992.pdf",
+    "page": 6,
+    "bounds": [
+      1,
+      13,
+      96,
+      60
+    ]
+  },
+  "tunnel": {
+    "file": "tunnel.jpg",
+    "source": "magazine-archives/OMNI/OMNI_1987_01.pdf",
+    "page": 1,
+    "bounds": [
+      0,
+      52,
+      99,
+      100
+    ]
+  },
+  "town": {
+    "file": "town.jpg",
+    "source": "magazine-archives/OMNI/OMNI_1989_10.pdf",
+    "page": 29,
+    "bounds": [
+      1,
+      26,
+      74,
+      99
+    ]
+  },
+  "net": {
+    "file": "net.jpg",
+    "source": "https://tcm.computerhistory.org/marketing/1995PressKit.pdf",
+    "page": 16,
+    "bounds": [
+      6,
+      15,
+      94,
+      49
+    ]
+  },
+  "orbit95": {
+    "file": "orbit95.jpg",
+    "id": "KSC-99pp0439",
+    "date": "1999-04-26",
+    "credit": "NASA / KSC",
+    "description": "The cockpit of the orbiter Atlantis is revealed with its new full-color, flat panel Multifunction Electronic Display Subsystem (MEDS), also called the \"glass cockpit.\" The recently installed MEDS upgrade improves crew/orbiter interaction with easy-to-read, graphic portrayals of key flight indicators like attitude display and mach speed. The installation makes Atlantis the most modern orbiter in the fleet and equals the systems on current commercial jet airliners and military aircraft. Atlantis is scheduled to fly on mission STS-101 in early December",
+    "source": "https://images.nasa.gov/details/KSC-99pp0439",
+    "url": "https://images-assets.nasa.gov/image/KSC-99pp0439/KSC-99pp0439~medium.jpg"
+  },
+  "keyboard": {
+    "file": "keyboard.webp",
+    "source": "https://archive.org/download/MSXMagazine-Japan/MsxMagazine199101-MsxSoftwareCatalog91.pdf",
+    "page": 8,
+    "bounds": [
+      4,
+      6,
+      98,
+      93
+    ],
+    "cutout": "BiRefNet V2"
+  },
+  "wire": {
+    "file": "wire.webp",
+    "source": "https://tcm.computerhistory.org/marketing/catalog1991-1992.pdf",
+    "page": 8,
+    "bounds": [
+      1,
+      7,
+      66,
+      86
+    ],
+    "cutout": "BiRefNet V2"
+  },
+  "silicon": {
+    "file": "silicon.webp",
+    "source": "magazine-archives/OMNI/OMNI_1982_09.pdf",
+    "page": 1,
+    "bounds": [
+      8,
+      10,
+      88,
+      71
+    ],
+    "cutout": "BiRefNet V2"
+  },
+  "chip": {
+    "file": "chip.webp",
+    "source": "https://archive.org/download/MSXMagazine-Japan/MsxMagazine199011.pdf",
+    "page": 109,
+    "bounds": [
+      1,
+      3,
+      49,
+      33
+    ],
+    "cutout": "BiRefNet V2"
+  },
+  "iris": {
+    "file": "iris.jpg",
+    "source": "magazine-archives/OMNI/OMNI_1988_08.pdf",
+    "page": 1,
+    "bounds": [
+      1,
+      22,
+      99,
+      72
+    ]
+  },
+  "skyline": {
+    "file": "skyline.jpg",
+    "source": "magazine-archives/OMNI/OMNI_1981_12.pdf",
+    "page": 1,
+    "bounds": [
+      13,
+      22,
+      64,
+      79
+    ]
+  },
+  "orbit38": {
+    "file": "orbit38.webp",
+    "id": "41c-34-1380",
+    "date": "1984-04-08",
+    "credit": "NASA / JSC",
+    "description": "41C-34-1380 (10-11 April 1984) --- Astronaut George D. Nelson, using the manned maneuvering unit (MMU), arrives at the ailing Solar Maximum Mission Satellite (SMMS).  After the STS-41C crewmembers captured the errant satellite and temporarily cradled it in Challenger?s payload bay, astronauts Nelson and James D. van Hoften repaired it and later re-released it.",
+    "source": "https://images.nasa.gov/details/41c-34-1380",
+    "url": "https://images-assets.nasa.gov/image/41c-34-1380/41c-34-1380~medium.jpg",
+    "cutout": "BiRefNet V2"
+  },
+  "orbit91": {
+    "file": "orbit91.jpg",
+    "id": "ARC-1969-AC95-0408-13",
+    "date": "1995-11-03",
+    "credit": "NASA / ARC / Dominic Hart",
+    "description": "Air Traffic Control Center, Longmont, Colorado showing evaluation demonistrations of Ames CTAS System",
+    "source": "https://images.nasa.gov/details/ARC-1969-AC95-0408-13",
+    "url": "https://images-assets.nasa.gov/image/ARC-1969-AC95-0408-13/ARC-1969-AC95-0408-13~medium.jpg"
+  },
+  "lights": {
+    "file": "lights.jpg",
+    "source": "magazine-archives/OMNI/OMNI_1988_06.pdf",
+    "page": 1,
+    "bounds": [
+      14,
+      19,
+      98,
+      99
+    ]
+  },
+  "orbit49": {
+    "file": "orbit49.jpg",
+    "id": "S89-44173",
+    "date": "1989-09-11",
+    "credit": "NASA / JSC",
+    "description": "Line drawing charts the Galileo spacecraft's launch from low Earth orbit and its three planetary and two asteroid encounters in the course of its gravity-assisted flight to Jupiter. These encounters include Venus (February 1990), two Earth passes (December 1990 and December 1992), and the asteroids Gaspra and Ida in the asteroid belt. Galileo will release a probe and will arrive at Jupiter, 12-07-95.",
+    "source": "https://images.nasa.gov/details/S89-44173",
+    "url": "https://images-assets.nasa.gov/image/S89-44173/S89-44173~medium.jpg"
+  },
+  "orbit52": {
+    "file": "orbit52.webp",
+    "id": "PIA18159",
+    "date": "1994-01-25",
+    "credit": "NASA / JPL",
+    "description": "Artist conception of the Clementine spacecraft, a joint mission of the U.S. Strategic Defense Initiative Organization and NASA.  http://photojournal.jpl.nasa.gov/catalog/PIA18159",
+    "source": "https://images.nasa.gov/details/PIA18159",
+    "url": "https://images-assets.nasa.gov/image/PIA18159/PIA18159~small.jpg",
+    "cutout": "BiRefNet V2"
+  },
+  "bio": {
+    "file": "bio.webp",
+    "source": "magazine-archives/OMNI/OMNI_1987_02.pdf",
+    "page": 1,
+    "bounds": [
+      0,
+      22,
+      98,
+      96
+    ],
+    "cutout": "BiRefNet V2"
+  },
+  "touch": {
+    "file": "touch.webp",
+    "source": "magazine-archives/OMNI/OMNI_1983_04.pdf",
+    "page": 1,
+    "bounds": [
+      0,
+      0,
+      99,
+      80
+    ],
+    "cutout": "BiRefNet V2"
+  },
+  "orbit84": {
+    "file": "orbit84.jpg",
+    "id": "s61e0018",
+    "date": "1993-12-06",
+    "credit": "NASA / JSC",
+    "description": "S61-E-018 (6 Dec 1993) --- Astronaut Jeffrey A. Hoffman, anchored to a foot restraint on the end of the Remote Manipulator System (RMS) arm, inserts the new Wide Field/Planetary Camera (WFPC-II) into its place on the Hubble Space Telescope (HST).  Astronaut F. Story Musgrave, who shared the duties of replacing the camera, is partially visible at right edge of frame.  Electronic still photography is a relatively new technology which provides the means for a handheld camera to electronically capture and digitize an image with resolution approaching film quality.  The electronic still camera has flown as an experiment on several other shuttle missions.",
+    "source": "https://images.nasa.gov/details/s61e0018",
+    "url": "https://images-assets.nasa.gov/image/s61e0018/s61e0018~medium.jpg"
+  },
+  "plasma": {
+    "file": "plasma.jpg",
+    "source": "magazine-archives/OMNI/OMNI_1984_10.pdf",
+    "page": 42,
+    "bounds": [
+      8,
+      25,
+      73,
+      97
+    ]
+  },
+  "hex": {
+    "file": "hex.jpg",
+    "source": "magazine-archives/OMNI/OMNI_1984_10.pdf",
+    "page": 45,
+    "bounds": [
+      1,
+      2,
+      49,
+      97
+    ]
+  },
+  "beam": {
+    "file": "beam.jpg",
+    "source": "magazine-archives/OMNI/OMNI_1986_01.pdf",
+    "page": 1,
+    "bounds": [
+      2,
+      27,
+      99,
+      91
+    ]
+  },
+  "micro": {
+    "file": "micro.jpg",
+    "source": "https://archive.org/download/MSXMagazine-Japan/MsxMagazine199011.pdf",
+    "page": 43,
+    "bounds": [
+      2,
+      0,
+      93,
+      63
+    ]
+  },
+  "chrome": {
+    "file": "chrome.webp",
+    "source": "magazine-archives/OMNI/OMNI_1982_10.pdf",
+    "page": 1,
+    "bounds": [
+      21,
+      24,
+      83,
+      99
+    ],
+    "cutout": "BiRefNet V2"
+  },
+  "mask": {
+    "file": "mask.webp",
+    "source": "magazine-archives/OMNI/OMNI_1988_12.pdf",
+    "page": 1,
+    "bounds": [
+      12,
+      31,
+      89,
+      98
+    ],
+    "cutout": "BiRefNet V2"
+  },
+  "skull": {
+    "file": "skull.jpg",
+    "source": "magazine-archives/OMNI/OMNI_1984_09.pdf",
+    "page": 1,
+    "bounds": [
+      1,
+      20,
+      98,
+      86
+    ]
+  },
+  "friend": {
+    "file": "friend.jpg",
+    "source": "magazine-archives/OMNI/OMNI_1987_01.pdf",
+    "page": 28,
+    "bounds": [
+      37,
+      0,
+      99,
+      100
+    ]
+  },
+  "orbit79": {
+    "file": "orbit79.jpg",
+    "id": "ARC-1989-AC89-0075-1R",
+    "date": "1989-02-13",
+    "credit": "NASA / ARC",
+    "description": "Photo by Dunn camera system Turbulence Physics in Numerical Simulated Boundary Layer - ER-2 simulated flight graphics",
+    "source": "https://images.nasa.gov/details/ARC-1989-AC89-0075-1R",
+    "url": "https://images-assets.nasa.gov/image/ARC-1989-AC89-0075-1R/ARC-1989-AC89-0075-1R~medium.jpg"
+  },
+  "cube": {
+    "file": "cube.jpg",
+    "source": "magazine-archives/OMNI/OMNI_1985_04.pdf",
+    "page": 1,
+    "bounds": [
+      17,
+      18,
+      82,
+      61
+    ]
+  },
+  "orbit87": {
+    "file": "orbit87.jpg",
+    "id": "ARC-1990-AC90-0325-2",
+    "date": "1990-05-22",
+    "credit": "NASA / ARC / JT Heineck",
+    "description": "N-257 Air Traffic Control simulator",
+    "source": "https://images.nasa.gov/details/ARC-1990-AC90-0325-2",
+    "url": "https://images-assets.nasa.gov/image/ARC-1990-AC90-0325-2/ARC-1990-AC90-0325-2~medium.jpg"
+  },
+  "orbit10": {
+    "file": "orbit10.webp",
+    "id": "s82e5435",
+    "date": "1997-02-15",
+    "credit": "NASA / JSC",
+    "description": "S82-E-5435 (15 Feb. 1997) --- Close-up view shows face of astronaut Joseph R. Tanner through his helmet visor on second Extravehicular Activity (EVA). This view was taken with an Electronic Still Camera (ESC).",
+    "source": "https://images.nasa.gov/details/s82e5435",
+    "url": "https://images-assets.nasa.gov/image/s82e5435/s82e5435~medium.jpg",
+    "cutout": "BiRefNet V2"
+  },
+  "orbit42": {
+    "file": "orbit42.webp",
+    "id": "PIA00076",
+    "date": "1996-01-29",
+    "credit": "NASA / JPL",
+    "description": "This color image of the Earth was obtained by NASA Galileo spacecraft in Dec. 1990, when the spacecraft was about 1.5 million miles from the Earth. Africa stretches from the center to the top of the picture with the Arabian Peninsula off to its right.  http://photojournal.jpl.nasa.gov/catalog/PIA00076",
+    "source": "https://images.nasa.gov/details/PIA00076",
+    "url": "https://images-assets.nasa.gov/image/PIA00076/PIA00076~small.jpg",
+    "cutout": "BiRefNet V2"
+  },
+  "orbit15": {
+    "file": "orbit15.webp",
+    "id": "S84-27232",
+    "date": "1984-02-14",
+    "credit": "NASA / JSC",
+    "description": "S84-27232 (& Feb 1984) ---  Astronaut Bruce McCandless II, 41-B mission specialist, uses his hands to control his movement above the Earth - and just few meters away from the Challenger - during the first-ever extravehicular activity (EVA) which didn?t use restrictive tethers and umbilical?s.  Fellow crewmembers aboard the Challenger used a 70mm camera to expose this frame through windows on the flight deck.  McCandless was joined by Robert L. Stewart, one of two other mission specialists for this flight, on two sessions of EVA.",
+    "source": "https://images.nasa.gov/details/S84-27232",
+    "url": "https://images-assets.nasa.gov/image/S84-27232/S84-27232~medium.jpg",
+    "cutout": "BiRefNet V2"
+  },
+  "orbit36": {
+    "file": "orbit36.jpg",
+    "id": "8442850",
+    "date": "1984-04-06",
+    "credit": "NASA / MSFC",
+    "description": "Space Shuttle mission STS-41C onboard view of the revived Solar Maximum Mission Satellite (SMMS). As part of the mission the crew demonstrated the capability of the shuttle to rendezvous, service, check-out and deploy an on-orbit satellite. Also as part of the redeployment, the SMMS was fitted with a Long Duration Exposure Facility (LDEF), which provides accommodations for experiments requiring long-term exposure to the space environment. the STS-41C mission was launched aboard the Space Shuttle Orbitor Challenger on April 6, 1984.",
+    "source": "https://images.nasa.gov/details/8442850",
+    "url": "https://images-assets.nasa.gov/image/8442850/8442850~small.jpg"
+  },
+  "orbit56": {
+    "file": "orbit56.jpg",
+    "id": "S74-24913",
+    "date": "1974-07-01",
+    "credit": "NASA / JSC / N/A",
+    "description": "S74-24913 (August 1973) --- An artist's concept illustrating an Apollo-type spacecraft (left) about to dock with a Soviet Soyuz-type spacecraft. A recent agreement between the United States (USA) and the Union of Soviet Socialist Republic (USSR) provides for the docking in space of the Soyuz and Apollo-type spacecraft in Earth orbit in 1975. The joint space venture is called the Apollo-Soyuz Test Project (ASTP).",
+    "source": "https://images.nasa.gov/details/S74-24913",
+    "url": "https://images-assets.nasa.gov/image/S74-24913/S74-24913~medium.jpg"
+  },
+  "orbit100": {
+    "file": "orbit100.jpg",
+    "id": "ARC-1972-AC72-1350",
+    "date": "1972-02-01",
+    "credit": "NASA / ARC",
+    "description": "Artwork Pioneer 10 mission artwork depicts Jupiter and it's moons  (Used in NASA SP-349)",
+    "source": "https://images.nasa.gov/details/ARC-1972-AC72-1350",
+    "url": "https://images-assets.nasa.gov/image/ARC-1972-AC72-1350/ARC-1972-AC72-1350~medium.jpg"
+  },
+  "orbit103": {
+    "file": "orbit103.webp",
+    "id": "ARC-1995-ACD95-0229",
+    "date": "1995-06-09",
+    "credit": "NASA / ARC",
+    "description": "Pioneer Galileo separation (NASA artwork by Don Davis)",
+    "source": "https://images.nasa.gov/details/ARC-1995-ACD95-0229",
+    "url": "https://images-assets.nasa.gov/image/ARC-1995-ACD95-0229/ARC-1995-ACD95-0229~medium.jpg",
+    "cutout": "BiRefNet V2"
+  },
+  "orbit118": {
+    "file": "orbit118.jpg",
+    "id": "as16-121-19449",
+    "date": "1972-04-18",
+    "credit": "NASA / JSC",
+    "description": "AS16-121-19449 (16-27 April 1972) --- This 70mm handheld camera's view of the moon, photographed during the Apollo 16 mission's trans-Earth coast, features Mare Fecunditatis (Sea of Fertility) in the foreground with the twin craters Messier at the lower right. Nearer the horizon is Mare Nectaris (Sea of Nectar) with craters Goclenius and Gutenberg in between. Goclenius is located at approximately 10 degrees south latitude and 45 degrees east longitude.",
+    "source": "https://images.nasa.gov/details/as16-121-19449",
+    "url": "https://images-assets.nasa.gov/image/as16-121-19449/as16-121-19449~medium.jpg"
+  },
+  "trees": {
+    "file": "trees.jpg",
+    "source": "magazine-archives/OMNI/OMNI_1988_02.pdf",
+    "page": 1,
+    "bounds": [
+      17,
+      20,
+      98,
+      95
+    ]
+  },
+  "door": {
+    "file": "door.jpg",
+    "source": "magazine-archives/OMNI/OMNI_1983_12.pdf",
+    "page": 1,
+    "bounds": [
+      1,
+      18,
+      99,
+      78
+    ]
+  },
+  "goldfish": {
+    "file": "goldfish.webp",
+    "source": "magazine-archives/OMNI/OMNI_1984_02.pdf",
+    "page": 1,
+    "bounds": [
+      5,
+      2,
+      94,
+      78
+    ],
+    "cutout": "BiRefNet V2"
+  },
+  "sunset": {
+    "file": "sunset.jpg",
+    "source": "magazine-archives/OMNI/OMNI_1983_05.pdf",
+    "page": 1,
+    "bounds": [
+      0,
+      22,
+      98,
+      87
+    ]
+  },
+  "sea": {
+    "file": "sea.jpg",
+    "source": "magazine-archives/OMNI/OMNI_1980_05.pdf",
+    "page": 1,
+    "bounds": [
+      1,
+      18,
+      99,
+      99
+    ]
+  },
+  "city": {
+    "file": "city.jpg",
+    "source": "magazine-archives/OMNI/OMNI_1987_08.pdf",
+    "page": 1,
+    "bounds": [
+      2,
+      18,
+      99,
+      58
+    ]
+  },
+  "orbit107": {
+    "file": "orbit107.jpg",
+    "id": "ARC-1978-AC78-0330-1",
+    "date": "1978-04-18",
+    "credit": "NASA / ARC",
+    "description": "ARTIST: RICK GUIDICE SPACE COLONIZATION, MANUFACTURING, HABITAT AND LUNAR BASE (ARTWORK)",
+    "source": "https://images.nasa.gov/details/ARC-1978-AC78-0330-1",
+    "url": "https://images-assets.nasa.gov/image/ARC-1978-AC78-0330-1/ARC-1978-AC78-0330-1~medium.jpg"
+  },
+  "orbit115": {
+    "file": "orbit115.jpg",
+    "id": "ARC-1971-AS14-66-9228",
+    "date": "1971-01-31",
+    "credit": "NASA / ARC",
+    "description": "Photo by Apollo Crew The Apollo 14 crew catch a cresent view of the Earth as it raises above the lunar horizon during one moon orbit",
+    "source": "https://images.nasa.gov/details/ARC-1971-AS14-66-9228",
+    "url": "https://images-assets.nasa.gov/image/ARC-1971-AS14-66-9228/ARC-1971-AS14-66-9228~medium.jpg"
+  },
+  "orbit11": {
+    "file": "orbit11.webp",
+    "id": "8451229",
+    "date": "1984-11-08",
+    "credit": "NASA / MSFC",
+    "description": "Astronauts are clowning around in space in this STS-51A onboard photo. Astronaut Gardner, holds a “For Sale” sign after the retrieval of two malfunctioning satellites; the Western Union Telegraph Communication Satellite (WESTAR VI); and the PALAPA-B2 Satellite. Astronaut  Allen, who is standing on the RMS (Remote Manipulator System) is reflected in Gardner’s helmet visor. The 51A mission launched aboard the Space Shuttle Discovery on November 8, 1984.",
+    "source": "https://images.nasa.gov/details/8451229",
+    "url": "https://images-assets.nasa.gov/image/8451229/8451229~medium.jpg",
+    "cutout": "BiRefNet V2"
+  },
+  "visage": {
+    "file": "visage.jpg",
+    "source": "magazine-archives/OMNI/OMNI_1981_07.pdf",
+    "page": 1,
+    "bounds": [
+      5,
+      36,
+      95,
+      97
+    ]
+  },
+  "orbit8": {
+    "file": "orbit8.webp",
+    "id": "sl3-122-2611",
+    "date": "1973-08-06",
+    "credit": "NASA / JSC",
+    "description": "SL3-122-2611 (22 Sept. 1973) --- Astronaut Alan L. Bean, Skylab 3 commander, participates in the final extravehicular activity (EVA) for that mission, during which a variety of tasks were performed. Here, Bean is near the Apollo Telescope Mount (ATM) during final film change out for the giant telescope facility. Astronaut Owen K. Garriott, who took the picture, is reflected in Bean's helmet visor. The reflected Earth disk in Bean's visor is so clear that the Red Sea and Nile River area can delineated. Photo credit: NASA",
+    "source": "https://images.nasa.gov/details/sl3-122-2611",
+    "url": "https://images-assets.nasa.gov/image/sl3-122-2611/sl3-122-2611~medium.jpg",
+    "cutout": "BiRefNet V2"
+  },
+  "orbit116": {
+    "file": "orbit116.jpg",
+    "id": "sts080-759-038",
+    "date": "1996-11-24",
+    "credit": "NASA / JSC",
+    "description": "STS080-759-038 (19 Nov.-7 Dec. 1996) --- As photographed by the crewmembers aboard the space shuttle Columbia, a full moon is about to set beyond the limb of Earth.  A full moon should be round but when it is near the limb, or edge of Earth, the atmosphere tends to distort the shape.  The atmosphere, stratosphere, ionosphere is in reality acting as a lens, thus the distorted shape of the Moon.  As the Moon reaches the Earth's horizon it will become \"eggshaped\".",
+    "source": "https://images.nasa.gov/details/sts080-759-038",
+    "url": "https://images-assets.nasa.gov/image/sts080-759-038/sts080-759-038~medium.jpg"
+  },
+  "orbit101": {
+    "file": "orbit101.jpg",
+    "id": "ARC-1974-AC74-9009",
+    "date": "1974-01-16",
+    "credit": "NASA / ARC",
+    "description": "Artwork for the U. S. Postage Stamp released in commemoration of the Pioneer 10 to Jupiter Mission released February 28, 1975 in a ceremony at Ames Research Center",
+    "source": "https://images.nasa.gov/details/ARC-1974-AC74-9009",
+    "url": "https://images-assets.nasa.gov/image/ARC-1974-AC74-9009/ARC-1974-AC74-9009~medium.jpg"
+  },
+  "orbit104": {
+    "file": "orbit104.jpg",
+    "id": "ARC-1978-AC78-9245",
+    "date": "1978-03-02",
+    "credit": "NASA / ARC",
+    "description": "Art by  Paul Hudson Pioneer Venus:  Multiprobe Artwork",
+    "source": "https://images.nasa.gov/details/ARC-1978-AC78-9245",
+    "url": "https://images-assets.nasa.gov/image/ARC-1978-AC78-9245/ARC-1978-AC78-9245~medium.jpg"
+  },
+  "orbit76": {
+    "file": "orbit76.jpg",
+    "id": "KSC-97PC855",
+    "date": "1997-05-24",
+    "credit": "NASA / KSC",
+    "description": "This unusual view of the underside of the Space Shuttle orbiter Atlantis shortly before landing was taken by a fish-eye camera lens from KSC’s Shuttle Landing Facility. The Vehicle Assembly Building is in the background at left. The Shuttle Training Aircraft can be seen in the distance, at center. Atlantis is wrapping up its nine-day STS-84 mission, which was the sixth docking of the Space Shuttle with the Russian Space Station Mir. Atlantis was docked with the Mir for five days. STS-84 Mission Specialist C. Michael Foale replaced astronaut and Mir 23 crew member Jerry M. Linenger, who has been on the Russian space station since Jan. 15. Linenger is returning to Earth on Atlantis with the rest of the STS-84 crew, Mission Commander Charles J. Precourt, Pilot Eileen Marie Collins, and Mission Specialists Carlos I. Noriega, Edward Tsang Lu, Elena V. Kondakova of the Russian Space Agency and Jean-Francois Clervoy of the European Space Agency. Foale is scheduled to remain on the Mir for approximately four months, until he is replaced by STS-86 crew member Wendy B. Lawrence in September. Besides the docking and crew exchange, STS-84 included the transfer of more than 7,300 pounds of water, logistics and science experiments and hardware to and from the Mir. Scientific experiments conducted during the STS-84 mission, and scheduled for Foale’s stay on the Mir, are in the fields of advanced technology, Earth sciences, fundamental biology, human life sciences, International Space Station risk mitigation, microgravity sciences and space sciences",
+    "source": "https://images.nasa.gov/details/KSC-97PC855",
+    "url": "https://images-assets.nasa.gov/image/KSC-97PC855/KSC-97PC855~medium.jpg"
+  }
+}

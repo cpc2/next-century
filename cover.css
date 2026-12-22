@@ -1,0 +1,65 @@
+/* The date and masthead scroll with the cover. */
+.masthead {
+  isolation:isolate;width:100%;padding:1.2vw 4vw 0;
+  color:#fff9dc;background:none;
+}
+.masthead::before {
+  content:"";position:absolute;inset:0 0 -12vw;z-index:-1;pointer-events:none;
+  background:radial-gradient(ellipse at 70% 5%,#8d194b88,transparent 58%),
+    linear-gradient(#07113b80,#110024aa 58%,#12062f66),url(bgs/bg_deep_space.webp) center 40%/cover;
+  mask-image:linear-gradient(black 49%,#000e 64%,#0000 90%);
+}
+.masthead::after {
+  content:"";position:absolute;inset:0;pointer-events:none;
+  background:url(print/grain.avif);opacity:.2;mix-blend-mode:overlay;
+}
+.edition {display:flex;align-items:center;gap:1em;font-size:clamp(12px,1.3vw,24px)}
+.edition time {font:bold .9em/1.1 Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase;order:2}
+.edition::after {content:"";flex:1;background:currentColor;height:2px}
+h1 {margin:.22vw 0 0;line-height:0}
+h1 svg {display:block;width:100%;overflow:visible}
+.masthead[data-cover="future"] h1 {
+  font:normal 1em/1 var(--body);letter-spacing:-.064em;
+  filter:drop-shadow(.18vw .32vw #140c25);
+}
+.upright {fill:#fff6d8}
+.slant {font-family:"Times New Roman",serif;font-weight:bold;font-style:italic;fill:#ffe55e;letter-spacing:-.055em}
+[data-cover="parallax"]::before {background:linear-gradient(#05021433,#101c3766),url(bgs/bg_deep_space.webp) center/cover}
+[data-cover="parallax"] h1 {font-family:Arial,sans-serif;font-weight:normal;letter-spacing:.065em;filter:drop-shadow(0 3px #211243)}
+[data-cover="mindwire"]::before {background:radial-gradient(at 70% 0%,#44103b,#080411 72%)}
+[data-cover="mindwire"] h1 {font:normal 1em/1 var(--headline);filter:drop-shadow(2px 3px #160912)}
+[data-cover="mindwire"] image {filter:saturate(1.38) brightness(1.16)}
+[data-cover="mindwire"] .edition {color:#efe97a}
+[data-cover="next"]::before {background:#fff5da url(print/paper.avif) center/155%;background-blend-mode:multiply;mask-image:none;bottom:0}
+[data-cover="next"] {color:#171727}
+[data-cover="next"] h1 {font:normal 1em/1 var(--headline);letter-spacing:-.08em;margin:.6vw 0}
+[data-cover="next"] .small {font-family:var(--body);letter-spacing:-.045em;fill:#11101e}
+[data-cover="next"] .big {font-family:var(--body);letter-spacing:-.055em;fill:#172f72}
+#d1990 .chapter {
+  width:fit-content;margin:.8vw auto .4vw;line-height:.89;text-align:center;
+  filter:drop-shadow(.1vw .2vw 2px #0d0920);
+}
+#d1990 .chapter span {display:block;color:#fffbdf;font:normal 4.1vw/.91 var(--body);letter-spacing:-.046em}
+#d1990 .chapter span+span {font:bold italic 4.65vw/.9 "Times New Roman",serif;color:#fbe45d;letter-spacing:-.053em}
+#d1990 .chapter::before {
+  content:"";pointer-events:none;position:absolute;inset:-1.6vw -5vw;z-index:-1;
+  background:radial-gradient(ellipse closest-side,#0c1027d6 45%,transparent);
+}
+#d1990 [data-cover="next"]+.chapter span {font-family:var(--headline);font-size:3.7vw}
+#d1990 [data-cover="mindwire"]+.chapter span {font:normal 3.3vw/.9 var(--headline);letter-spacing:-.04em;text-transform:uppercase;--ink:#fffbdf;transform:scaleX(.86)}
+#d1990 [data-cover="mindwire"]+.chapter span+span {font-size:5.3vw;line-height:.86;--ink:#fbe45d}
+#d1990 [data-cover="mindwire"]+.chapter small {display:block;margin-top:.55vw;font:normal 1.25vw/1 var(--headline);text-transform:uppercase;letter-spacing:.01em;--ink:#fffbdf;transform:scaleX(.86)}
+@media(max-width:720px){
+  .masthead {padding:3vw 3vw 0}
+  .edition {gap:.6em;margin-bottom:1vw}
+  .edition time {font-size:clamp(9px,2.4vw,16px);letter-spacing:.06em}
+  .edition::after {height:1px}
+  [data-cover="mindwire"] h1 g {stroke-width:3.5px}
+  .masthead::before {bottom:-20vw}
+  #d1990 .chapter span,#d1990 [data-cover="next"]+.chapter span {font-size:7.8vw}
+  #d1990 .chapter span+span {font-size:8.7vw}
+  #d1990 [data-cover="mindwire"]+.chapter span {font-size:6.4vw}
+  #d1990 [data-cover="mindwire"]+.chapter span+span {font-size:9.6vw}
+  #d1990 [data-cover="mindwire"]+.chapter small {font-size:2.9vw;margin-top:1.2vw}
+  #d1990 .chapter::before {inset:-6vw -14vw}
+}

@@ -1,0 +1,199 @@
+/* Photographic spreads. Inks, masks and short pieces of type are local to the composition. */
+.feature {--light:var(--spot);--dark:var(--base);--stock:url(print/details/halftone.avif)}
+.feature .illustration::before {background:var(--stock) center/cover;mix-blend-mode:screen;opacity:.38}
+.feature .illustration::after {
+  background:var(--dark);width:45%;box-shadow:0 0 0 2px var(--light),0 0 0 .7vw var(--dark),0 0 0 .85vw var(--light)
+}
+.feature .illustration .bleed {filter:saturate(.88) contrast(1.12) sepia(.17) brightness(.77)}
+.feature .illustration .split {object-fit:contain;clip-path:polygon(47% 0,100% 0,100% 100%,50% 100%,50% 62%,55% 61%,47% 34%)}
+.feature .lower {object-fit:contain;clip-path:polygon(0 28%,83% 28%,100% 50%,100% 100%,0 100%)}
+.ground {clip-path:polygon(0 14%,21% 5%,53% 11%,74% 0,100% 6%,100% 100%,0 100%)}
+.feature .pull,.obit {
+  position:absolute;display:block;left:50%;bottom:8%;width:max-content;max-width:31%;padding:.08em .32em .14em;
+  font:italic clamp(18px,2.18vw,46px)/.99 var(--body);letter-spacing:-.03em;
+  text-align:center;text-wrap:balance;color:#170e24;background:#fff2ce;box-shadow:.11em .13em #120823;
+  transform:translateX(-50%) rotate(-5deg);
+}
+.feature .pull {clip-path:polygon(1% 0,99% 3%,100% 94%,74% 100%,43% 96%,0 99%)}
+.ghost .illustration::before,.pocket .illustration::before {background-image:url(print/details/interface.avif)}
+.ghost .illustration [data-piece="9"] {mix-blend-mode:screen;filter:sepia(.4) hue-rotate(95deg) contrast(1.25)}
+.ghost .pull,.blackout .pull {background:#121927;color:#a6f0bb;font:700 1.65vw/1.12 var(--mono);letter-spacing:-.05em}
+.pocket .illustration::after {border-radius:0;transform:translate(-50%,-50%) rotate(-11deg);background:#c9e6f4}
+.ballot .illustration::after {background:#800849;box-shadow:0 0 0 1.3vw #ecd881}
+.requiem {--dark:#161522;--light:#eac67f;--stock:url(print/details/print.avif)}
+.requiem .illustration::before {opacity:.67}
+.requiem .illustration::after {border-radius:50% 50% 0 0;top:66%;width:40%;height:105%}
+.requiem .illustration :is(.rip,.disc,.bleed){filter:grayscale(.98) sepia(.26) contrast(1.3)}
+.requiem .obit {background:#17131e;color:#ffe7b0;font-size:3.1vw;border-block:3px double;bottom:9%}
+.macintosh {
+  position:absolute;display:block;left:49%;top:51%;height:84%;aspect-ratio:780/700;transform:translate(-50%,-50%) rotate(-6deg)
+}
+.illustration .macintosh img {width:100%!important;height:100%!important;transform:none;inset:0!important}
+.macintosh svg {
+  position:absolute;left:29%;top:12%;width:39.5%;height:29.4%;background:repeating-linear-gradient(#18212a 0 2px,#24313a 2px 3px);
+  border-radius:4%;box-shadow:inset 0 0 9px #0e101d;
+}
+.requiem .obit {z-index:2;bottom:7%}
+.requiem [data-piece="9"] {left:61%!important;top:69%!important}
+.ghost [data-piece="5"] {object-position:50% 12%}
+.pocket [data-piece="6"] {clip-path:inset(0 0 25% 0);object-position:center bottom}
+.pocket [data-piece="2"] {clip-path:polygon(0 0,58% 0,65% 48%,99% 64%,72% 81%,32% 96%,0 75%)}
+.ballot [data-piece="1"] {clip-path:inset(1% 4% 33% 0);object-position:center bottom;top:84%!important}
+.ballot [data-piece="7"] {clip-path:ellipse(40% 27% at 50% 63%)}
+.ballot [data-piece="8"] {clip-path:ellipse(31% 29% at 52% 54%);height:121%!important;top:34%!important}
+.mirror [data-piece="0"] {
+  width:auto!important;height:min(95%,56vw)!important;
+  clip-path:polygon(24% 0,100% 0,100% 100%,6% 100%,20% 91%,25% 80%,22% 61%,16% 57%,12% 37%,17% 35%,18% 18%)
+}
+.mirror [data-piece="1"] {top:87%!important;left:62%!important}
+.mirror [data-piece="7"],.mirror [data-piece="8"] {clip-path:inset(0 2% 5% 46%)}
+.midnight [data-piece="9"] {clip-path:inset(12% 0 1%)}
+.clinic [data-piece="2"] {clip-path:polygon(39% 0,62% 0,62% 19%,90% 23%,90% 100%,19% 100%,19% 31%,39% 21%)}
+.clinic [data-piece="6"] {clip-path:inset(0 0 49% 0)}
+.clinic [data-piece="4"] {clip-path:inset(0 0 0 39%)}
+.ladder [data-piece="0"] {clip-path:ellipse(38% 44% at 55% 40%)}
+.ladder [data-piece="9"] {left:65%!important;top:29%!important;width:14%!important}
+.calendar [data-piece="1"] {clip-path:polygon(34% 0,64% 0,62% 41%,88% 57%,89% 78%,6% 78%,4% 58%,38% 42%)}
+.calendar [data-piece="2"] {clip-path:inset(0 0 0 30%)}
+.calendar [data-piece="7"] {top:79%!important;left:64%!important}
+.thinkers [data-piece="0"] {clip-path:inset(20% 0 0)}
+.eternity [data-piece="1"] {left:35%!important;top:22%!important}
+.eternity [data-piece="0"] {clip-path:polygon(2% 45%,96% 39%,89% 74%,5% 74%);left:40%!important;top:74%!important;transform:translate(-50%,-50%) rotate(-12deg) scale(1.5)}
+.eternity [data-piece="4"] {left:71%!important}
+.law [data-piece="3"] {clip-path:inset(0 0 57% 0)}
+.law [data-piece="2"] {clip-path:inset(0 0 40% 0)}
+.gatefold + .feature .spread:first-child {margin-top:clamp(60px,8vw,156px)}
+@media(max-width:720px){.gatefold + .feature .spread:first-child {margin-top:18vw}}
+.midnight .illustration::after {background:radial-gradient(#0000 40%,#8c0f41),#38182b;box-shadow:0 0 0 .65vw #adcecd}
+.midnight .pull {color:white;background:#7a0034;transform:translateX(-50%) rotate(5deg)}
+.silicon .illustration::after {background:url(print/details/fractals.avif) center/cover}
+.mirror .illustration::after {background:linear-gradient(145deg,#191731,#87ebe6,#e2f598,#322353)}
+.mirror .illustration [data-piece="0"] {filter:contrast(1.19) drop-shadow(0 8px 0 #111b22)}
+.standin .illustration::after {background:#ffd139;box-shadow:none}
+.ladder .illustration::after {background:#de6097}
+.ladder .pull {background:#efe2ff;bottom:11%;font-size:2.55vw}
+.clinic {--dark:#f6e5c4;--light:#6e2745;--stock:url(print/details/biomech.avif)}
+.clinic .illustration::after {border-radius:49% 49% 15% 15%;transform:translate(-50%,-50%) rotate(7deg)}
+.paperheart {object-fit:contain!important;mix-blend-mode:multiply}
+.roam .illustration::after {background:radial-gradient(circle,#fff6c1 51%,#571543 52%);box-shadow:none}
+.blackout .illustration::after {background:#08091c}
+.blackout .pull {color:#ffd9e5}
+.outpost .illustration::after {background:#ecdda7;box-shadow:0 0 0 .35vw #544894}
+.outpost .pull {background:#161236;color:#fff4d8}
+.oracle .illustration::after,.impostor .illustration::after {background:url(print/details/biomech.avif) center/cover}
+.oracle .illustration [data-piece="2"] {clip-path:ellipse(47% 44%);box-shadow:0 0 0 2px black}
+.calendar .illustration::after {background:linear-gradient(90deg,#fadde1 50%,#411038 50%)}
+.impostor .pull {background:#ffe0f4;color:#351838}
+.conscience .illustration::after {background:#141c22;border:1vw double #acfe83}
+.conscience [data-piece="5"] {mix-blend-mode:screen}
+.trunk .illustration::after {background:url(bgs/bg_deep_space.webp) center/cover;width:56%}
+.trunk .cord {position:absolute;width:55%;height:91%;left:22%;top:4%}
+.trunk [data-piece="8"] {object-fit:contain;clip-path:circle(closest-side);filter:saturate(1.8) contrast(1.1)}
+.thinkers [data-piece="1"] {z-index:1;top:40%!important;clip-path:polygon(0 11%,100% 11%,100% 90%,5% 90%)}
+.thinkers [data-piece="4"] {top:70%!important;height:57%!important}
+.thinkers .illustration::after {background:#884a26}
+.eternity .illustration::after {background:#251835;border:1.3vw double #f5ce70}
+.eternity .illustration [data-piece="9"] {object-position:50% 2%}
+.law .illustration::after {background:#250f26}
+.law .pull {font-size:2.45vw;color:#fffdd3;background:#32154d}
+@media(min-width:956px){
+ .feature {min-height:clamp(464px,41vw,760px)}
+ .feature article {margin-left:5%;max-width:65%}
+ .feature .spread:last-child article {margin-right:5%}
+ :is(.ghost,.ballot,.roam,.mirror,.ladder,.impostor,.conscience,.eternity,.midnight) .spread:first-child {align-self:end}
+ :is(.ghost,.ballot,.roam,.mirror,.ladder,.impostor,.conscience,.eternity,.midnight) .spread:last-child {align-self:start}
+}
+@media(max-width:955px) {
+ .macintosh {height:min(84%,80vw)}
+ .feature .pull,.feature .obit {font-size:3.3vw;max-width:47%;bottom:12%}
+ .feature .obit {font-size:5.5vw}
+ .feature .illustration .bleed {opacity:.88}
+}
+@media(max-width:720px) {
+ .feature .illustration {width:151%;left:-25.5%;height:77vw;min-height:235px;margin:-1vw auto}
+ .feature:is(.calendar,.ghost,.roam,.blackout,.midnight,.conscience) .illustration {height:62vw}
+ .feature:is(.ladder,.oracle,.eternity,.trunk) .illustration {height:93vw}
+ .feature .pull {font-size:4.7vw;bottom:6%;max-width:52%}
+ .feature .obit {font-size:6.5vw}
+ .feature .spread:first-child article {left:-2vw}
+ .feature .spread:last-child article {left:2vw}
+ :is(.ghost,.ballot,.roam,.mirror,.ladder,.impostor,.conscience,.eternity,.midnight) .spread:first-child article {left:2vw}
+ :is(.ghost,.ballot,.roam,.mirror,.ladder,.impostor,.conscience,.eternity,.midnight) .spread:last-child article {left:-2vw}
+}
+/* Real scraps of type, engraving and circuitry behind the smaller pictures. */
+#d1990 .m4,#d2000 .m3,#d2010 .m4,#d2020 .m4,#d2030 .m2,#d2040 .m1,#d2050 .m2 {
+  background:var(--scrap) center/cover var(--base);background-blend-mode:luminosity;opacity:.88
+}
+#d1990 {--scrap:url(print/details/interface.avif)}
+#d2000 {--scrap:url(print/details/screens.avif)}
+#d2010 {--scrap:url(print/details/comic.avif)}
+#d2020 {--scrap:url(print/details/biomech.avif)}
+#d2030 {--scrap:url(print/details/halftone.avif)}
+#d2040 {--scrap:url(print/details/arcade.avif)}
+#d2050 {--scrap:url(print/details/fractals.avif)}
+.more {position:relative}
+.more::after {content:"";position:absolute;inset:-9px -6px}
+@media (max-width:720px){
+  .sheet .more {font-size:14px;min-height:30px}
+  .sheet .more::after {inset:-6px}
+  .spread:not(.duet .spread).bust {padding-top:min(49vw,238px)}
+  .bust .collage .subject {top:min(26vw,127px);max-height:min(53vw,254px)}
+}
+.market svg {cursor:crosshair;touch-action:pan-y pinch-zoom}
+.market svg:focus-visible {outline:2px solid #142682;outline-offset:1px}
+.market .sight path {stroke:#5a315c;stroke-width:1.6;stroke-dasharray:4 2;fill:none}
+.market .sight circle {stroke:white;stroke-width:1.5}
+.market .scale-note {font:clamp(12px,3cqw,15px)/1.35 var(--mono);color:#161647;padding:5px 3%;border-top:1px dotted #58586c;background:#eeeddb}
+.market .ticker {background:linear-gradient(90deg,#d9d8e6,#ecebf0);color:#121234}
+.market:has(.sight[visibility=visible]) .ticker {background:#15165e;color:#fffdaa}
+/* Newsstand cover. Issue furniture is confined to the first screen. */
+[data-cover="mindwire"] .edition {
+  justify-content:space-between;
+  font:bold clamp(10px,1.08vw,21px)/1 Arial,sans-serif;letter-spacing:.11em;text-transform:uppercase;
+  filter:url(#print-ink-fine);
+}
+[data-cover="mindwire"] .edition time {font:inherit;order:0}
+[data-cover="mindwire"] .edition .price {order:1}
+[data-cover="mindwire"] .edition::after {display:none}
+[data-cover="mindwire"] h1 {filter:drop-shadow(.18vw .18vw #251333) drop-shadow(.09vw .09vw #b369a3)}
+[data-cover="mindwire"] h1 image {filter:saturate(1.45) brightness(1.23) contrast(1.08)}
+[data-cover="mindwire"]::before {background:linear-gradient(112deg,#0d091de8,#390b2dc4),url(print/details/halftone.avif) center/cover;bottom:-17vw}
+/* Cover lines follow 1990s OMNI and BYTE: heavy condensed capitals throughout, keywords in colour, never italic serif. */
+.coverlines {position:absolute;inset:calc(100% + 1.2vw) 4% auto;display:flex;justify-content:space-between;align-items:flex-start;color:#fff4d1;pointer-events:none;--ink:#fff4d1}
+.coverlines div {width:35%;font:2.25vw/.92 var(--headline);letter-spacing:-.035em;text-transform:uppercase;transform:scaleX(.84);transform-origin:left top;filter:drop-shadow(2px 2px 0 #120d20) drop-shadow(0 0 5px #100f22cc)}
+.coverlines div:last-child {text-align:right;transform-origin:right top}
+.coverlines span,.coverlines em,.coverlines small {display:block;white-space:nowrap;width:max-content}
+.coverlines div:last-child > * {margin-left:auto}
+/* Offset-print ink grain multiplied into the letterforms (including light cream/yellow inks). */
+.coverlines span,.coverlines em,.coverlines small,#d1990 [data-cover="mindwire"]+.chapter :is(span,small) {color:var(--ink)}
+.coverlines span,.coverlines em,#d1990 [data-cover="mindwire"]+.chapter span {filter:url(#print-ink)}
+.coverlines small,#d1990 [data-cover="mindwire"]+.chapter small {filter:url(#print-ink-fine)}
+.coverlines em {font-style:normal;font-size:2.05em;line-height:.86;letter-spacing:-.045em;--ink:#7ff3f0}
+.coverlines div:last-child em {--ink:#ff9fd8}
+.coverlines small {margin-top:.35em;font-size:.56em;line-height:1;letter-spacing:.01em}
+.barcode {position:absolute;left:2.5%;top:calc(100% + 24vw);width:9.8%;transform:rotate(-7deg);filter:drop-shadow(2px 3px 1px #15132488)}
+.barcode svg {display:block}
+#d1990 [data-cover="mindwire"]+.chapter {margin:1vw auto 1.5vw}
+/* The 1990s title is not printed on the cover. It keeps its space and its spoken name. */
+#d1990 [data-cover="mindwire"]+.chapter > * {visibility:hidden}
+#d1990 [data-cover="mindwire"]+.chapter::before {display:none}
+@media(min-width:721px) {
+  #d1990 .spread:first-of-type .collage .cover-top {translate:0 3vw}
+  /* The organizer and wristwatch scale with the cover, so their cut edges stay tucked at every width:
+     the stylus hand runs behind the Micron tower (its monitor is trimmed away along the empty gap),
+     and the wristwatch hand slides under the organizer's thumb. */
+  #d1990 .spread:first-of-type .collage .cover-0 {left:71.5%;top:4vw;max-width:none;max-height:25.2vw}
+  #d1990 .spread:first-of-type .collage .cover-3 {
+    top:-8vw;--a:-4deg!important;z-index:9!important;clip-path:polygon(63% -5%,105% -5%,105% 105%,-5% 105%,-5% 73%,63% 73%)
+  }
+  #d1990 .spread:first-of-type .collage .cover-4 {left:60.5%;top:8.5vw;max-width:none;max-height:10.9vw;z-index:7!important}
+}
+@media(max-width:720px) {
+  .masthead[data-cover="mindwire"] {padding-top:2.5vw}
+  [data-cover="mindwire"] .edition {font-size:clamp(10px,2.5vw,14px);letter-spacing:.08em}
+  [data-cover="mindwire"]::before {bottom:-30vw}
+  .coverlines {inset-inline:3%;top:calc(100% + 21vw)}
+  .coverlines div {font-size:2.98vw;width:30%;line-height:1}
+  .coverlines small {display:none}
+  .barcode {width:17%;top:calc(100% + min(40vw,183px));left:76%}
+}

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 316 68">
+  <title>OMNI</title>
+  <g fill="none" stroke="#90f7f3" stroke-width="12">
+    <rect x="6" y="6" width="72" height="56" rx="8"/>
+    <path d="M98 68V16Q98 6 108 6H124Q134 6 134 16V52Q134 62 144 62H150Q157 62 157 52V16Q157 6 167 6H183Q193 6 193 16V68M212 68V16Q212 6 222 6H239Q249 6 249 16V52Q249 62 259 62H278Q289 62 289 52V0M309 0V68"/>
+  </g>
+</svg>

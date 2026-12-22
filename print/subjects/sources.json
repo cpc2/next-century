@@ -1,0 +1,548 @@
+{
+  "2034.webp": {
+    "source": "Verbum/Verbum 5.2 (1991).pdf",
+    "page": 34,
+    "box": [
+      6,
+      40,
+      49,
+      65
+    ],
+    "original": "plates/2034.jpg",
+    "cutout": "BiRefNet V2"
+  },
+  "226.webp": {
+    "source": "BYTE/199807 Byte Magazine Vol 23-07 Year 2000 Survival Guide.pdf",
+    "page": 16,
+    "box": [
+      5,
+      11,
+      52,
+      59
+    ],
+    "original": "decades/226.jpg",
+    "cutout": "BiRefNet V2"
+  },
+  "2441.webp": {
+    "source": "Verbum/Verbum 4.2 (1990).pdf",
+    "page": 41,
+    "box": [
+      5,
+      6,
+      95,
+      61
+    ],
+    "original": "plates/2441.jpg",
+    "cutout": "BiRefNet V2"
+  },
+  "N36.webp": {
+    "id": "0101823",
+    "date": "1998-01-01",
+    "credit": "NASA / MSFC",
+    "description": "Bioreactor Demonstration System (BDS) comprises an electronics module, a gas supply module, and the incubator module housing the rotating wall vessel and its support systems. Nutrient media are pumped through an oxygenator and the culture vessel. The shell rotates at 0.5 rpm while the irner filter typically rotates at 11.5 rpm to produce a gentle flow that ensures removal of waste products as fresh media are infused. Periodically, some spent media are pumped into a waste bag and replaced by fresh media. When the waste bag is filled, an astronaut drains the waste bag and refills the supply bag through ports on the face of the incubator. Pinch valves and a perfusion pump ensure that no media are exposed to moving parts. An Experiment Control Computer controls the Bioreactor, records conditions, and alerts the crew when problems occur. The crew operates the system through a laptop computer displaying graphics designed for easy crew training and operation. The work is sponsored by NASA's Office of Biological and Physical Research. The bioreactor is managed by the Biotechnology Cell Science Program at NASA's Johnson Space Center (JSC). NASA-sponsored bioreactor research has been instrumental in helping scientists to better understand normal and cancerous tissue development. In cooperation with the medical community, the bioreactor design is being used to prepare better models of human colon, prostate, breast and ovarian tumors. Cartilage, bone marrow, heart muscle, skeletal muscle, pancreatic islet cells, liver and kidney are just a few of the normal tissues being cultured in rotating bioreactors by investigators. See No. 0101824 for a version with labels, and No. 0103180 for an operational schematic.",
+    "source": "https://images.nasa.gov/details/0101823",
+    "url": "https://images-assets.nasa.gov/image/0101823/0101823~small.jpg",
+    "original": "nasa/N36.jpg",
+    "cutout": "BiRefNet V2"
+  },
+  "572.webp": {
+    "source": "Mondo 2000/Mondo 2000 14.pdf",
+    "page": 32,
+    "box": [
+      1,
+      38,
+      96,
+      99
+    ],
+    "original": "decades/572.jpg",
+    "cutout": "BiRefNet V2"
+  },
+  "478.webp": {
+    "source": "OMNI/OMNI_1990_08.pdf",
+    "page": 60,
+    "box": [
+      48,
+      56,
+      99,
+      99
+    ],
+    "original": "decades/478.jpg",
+    "cutout": "BiRefNet V2"
+  },
+  "2201.webp": {
+    "source": "OMNI/OMNI_1991_03.pdf",
+    "page": 1,
+    "box": [
+      7,
+      38,
+      93,
+      98
+    ],
+    "original": "plates/2201.jpg",
+    "cutout": "BiRefNet V2"
+  },
+  "1301.webp": {
+    "source": "BYTE/199511 Byte Magazine Vol 20-11 Super Chips.pdf",
+    "page": 348,
+    "box": [
+      52,
+      17,
+      93,
+      39
+    ],
+    "original": "inserts/1301.jpg",
+    "cutout": "BiRefNet V2"
+  },
+  "2309.webp": {
+    "source": "Mondo 2000/Mondo 2000 07.pdf",
+    "page": 9,
+    "box": [
+      6,
+      3,
+      96,
+      81
+    ],
+    "original": "plates/2309.jpg",
+    "cutout": "BiRefNet V2"
+  },
+  "N153.webp": {
+    "id": "61b-38-036w",
+    "date": "1985-11-28",
+    "credit": "NASA / JSC",
+    "description": "61B-38-36W (28 Nov 1985) --- The 4,144-pound RCA Satcom K-2 communications satellite is   photographed as it spins from the cargo bay of the Earth-orbiting Atlantis.  A TV camera at right records the deployment for a later playback to Earth.  This frame was photographed with a handheld Hasselblad camera inside the spacecraft.",
+    "source": "https://images.nasa.gov/details/61b-38-036w",
+    "url": "https://images-assets.nasa.gov/image/61b-38-036w/61b-38-036w~medium.jpg",
+    "original": "nasa/N153.jpg",
+    "cutout": "BiRefNet V2"
+  },
+  "1302.webp": {
+    "source": "BYTE/199801 Byte Magazine Vol 23-01 Next Years Top Tech.pdf",
+    "page": 30,
+    "box": [
+      6,
+      7,
+      33,
+      29
+    ],
+    "original": "inserts/1302.jpg",
+    "cutout": "BiRefNet V2"
+  },
+  "2169.webp": {
+    "source": "BYTE/199610 Byte Magazine Vol 21-10 3D For Everyone.pdf",
+    "page": 69,
+    "box": [
+      8,
+      6,
+      91,
+      45
+    ],
+    "original": "plates/2169.jpg",
+    "cutout": "BiRefNet V2"
+  },
+  "2380.webp": {
+    "source": "Mondo 2000/Mondo 2000 07.pdf",
+    "page": 80,
+    "box": [
+      4,
+      6,
+      96,
+      96
+    ],
+    "original": "plates/2380.jpg",
+    "cutout": "BiRefNet V2"
+  },
+  "272.webp": {
+    "source": "BYTE/199401 Byte Magazine Vol 19-01 Advanced Operating Systems.pdf",
+    "page": 22,
+    "box": [
+      3,
+      1,
+      98,
+      84
+    ],
+    "original": "decades/272.jpg",
+    "cutout": "BiRefNet V2"
+  },
+  "N3.webp": {
+    "id": "9313621",
+    "date": "1993-09-15",
+    "credit": "NASA / MSFC",
+    "description": "Virtual Reality (VR) can provide cost effective methods to design and evaluate components and systems for maintenance and refurbishment operations. Marshall SPace Flight Center (MSFC) is begirning to utilize VR for design analysis in the X-34 experimental reusable space vehicle. Analysts at MSFC's Computer Applications and Virtual Environments (CAVE) used Head Mounted Displays (HMD) (pictured), spatial trackers and gesture inputs as a means to animate or inhabit a properly sized virtual human model. These models are used in a VR scenario as a way to determine functionality of space and maintenance requirements for the virtual X-34. The primary functions of the virtual X-34 mockup is to support operations development and design analysis for engine removal, the engine compartment and the aft fuselage. This capability provides general visualization support to engineers and designers at MSFC and to the System Design Freeze Review at Orbital Sciences Corporation (OSC).",
+    "source": "https://images.nasa.gov/details/9313621",
+    "url": "https://images-assets.nasa.gov/image/9313621/9313621~small.jpg",
+    "original": "nasa/N3.jpg",
+    "cutout": "BiRefNet V2"
+  },
+  "23.webp": {
+    "source": "BYTE/199111 Byte Magazine Vol 16-11 Momenta.pdf",
+    "page": 1,
+    "box": [
+      28,
+      40,
+      100,
+      97
+    ],
+    "original": "decades/23.jpg",
+    "cutout": "BiRefNet V2"
+  },
+  "174.webp": {
+    "source": "BYTE/199511 Byte Magazine Vol 20-11 Super Chips.pdf",
+    "page": 4,
+    "box": [
+      1,
+      19,
+      98,
+      95
+    ],
+    "original": "decades/174.jpg",
+    "cutout": "BiRefNet V2"
+  },
+  "820.webp": {
+    "source": "BYTE/199801 Byte Magazine Vol 23-01 Next Years Top Tech.pdf",
+    "page": 20,
+    "box": [
+      23,
+      8,
+      61,
+      54
+    ],
+    "original": "inserts/820.jpg",
+    "cutout": "BiRefNet V2"
+  },
+  "1137.webp": {
+    "source": "Verbum/Verbum 5.1 (1991).pdf",
+    "page": 37,
+    "box": [
+      3,
+      6,
+      84,
+      54
+    ],
+    "original": "inserts/1137.jpg",
+    "cutout": "BiRefNet V2"
+  },
+  "110.webp": {
+    "source": "OMNI/OMNI_1990_03.pdf",
+    "page": 1,
+    "box": [
+      15,
+      37,
+      84,
+      96
+    ],
+    "original": "decades/110.jpg",
+    "cutout": "BiRefNet V2"
+  },
+  "444.webp": {
+    "source": "OMNI/OMNI_1990_08.pdf",
+    "page": 26,
+    "box": [
+      21,
+      2,
+      86,
+      43
+    ],
+    "original": "decades/444.jpg",
+    "cutout": "BiRefNet V2"
+  },
+  "111.webp": {
+    "source": "OMNI/OMNI_1990_04.pdf",
+    "page": 1,
+    "box": [
+      15,
+      27,
+      98,
+      99
+    ],
+    "original": "decades/111.jpg",
+    "cutout": "BiRefNet V2"
+  },
+  "258.webp": {
+    "source": "BYTE/199401 Byte Magazine Vol 19-01 Advanced Operating Systems.pdf",
+    "page": 8,
+    "box": [
+      2,
+      7,
+      100,
+      71
+    ],
+    "original": "decades/258.jpg",
+    "cutout": "BiRefNet V2"
+  },
+  "2032.webp": {
+    "source": "Verbum/Verbum 5.2 (1991).pdf",
+    "page": 32,
+    "box": [
+      7,
+      12,
+      69,
+      96
+    ],
+    "original": "plates/2032.jpg",
+    "cutout": "BiRefNet V2"
+  },
+  "539.webp": {
+    "source": "Mondo 2000/Mondo 2000 09.pdf",
+    "page": 57,
+    "box": [
+      1,
+      3,
+      95,
+      90
+    ],
+    "original": "decades/539.jpg",
+    "cutout": "BiRefNet V2"
+  },
+  "460.webp": {
+    "source": "OMNI/OMNI_1990_08.pdf",
+    "page": 42,
+    "box": [
+      24,
+      21,
+      93,
+      61
+    ],
+    "original": "decades/460.jpg",
+    "cutout": "BiRefNet V2"
+  },
+  "N96.webp": {
+    "id": "ARC-1996-AC96-0177-3",
+    "date": "1996-05-20",
+    "credit": "NASA / ARC / Tom Trower",
+    "description": "Robot Brain Operation and Test Bed. N-269 with Robert Mah and Dr. Russell Andrews. Palo Alto VA Stanford.",
+    "source": "https://images.nasa.gov/details/ARC-1996-AC96-0177-3",
+    "url": "https://images-assets.nasa.gov/image/ARC-1996-AC96-0177-3/ARC-1996-AC96-0177-3~medium.jpg",
+    "original": "nasa/N96.jpg",
+    "cutout": "BiRefNet V2"
+  },
+  "2329.webp": {
+    "source": "Mondo 2000/Mondo 2000 07.pdf",
+    "page": 29,
+    "box": [
+      5,
+      24,
+      48,
+      69
+    ],
+    "original": "plates/2329.jpg",
+    "cutout": "BiRefNet V2"
+  },
+  "N4.webp": {
+    "id": "s91-50404",
+    "date": "1991-10-28",
+    "credit": "NASA / JSC",
+    "description": "S91-50404 (1 Nov 1991) --- Bebe Ly of the Information Systems Directorate's (ISD) Software Technology Branch at the Johnson Space Center (JSC) gives virtual reality a try.  The stereo video goggles and head[phones allow her to see and hear in a computer-generated world and the gloves allow her to move around and grasp objects.  Ly is a member of the team that developed the C Language Integrated production System (CLIPS) which has been instrumental in developing several of the systems to be demonstrated in an upcoming Software Technology Exposition at JSC.",
+    "source": "https://images.nasa.gov/details/s91-50404",
+    "url": "https://images-assets.nasa.gov/image/s91-50404/s91-50404~medium.jpg",
+    "original": "nasa/N4.jpg",
+    "cutout": "BiRefNet V2"
+  },
+  "135.webp": {
+    "source": "OMNI/OMNI_1992_04.pdf",
+    "page": 1,
+    "box": [
+      1,
+      24,
+      99,
+      99
+    ],
+    "original": "decades/135.jpg",
+    "cutout": "BiRefNet V2"
+  },
+  "2354.webp": {
+    "source": "Mondo 2000/Mondo 2000 07.pdf",
+    "page": 54,
+    "box": [
+      40,
+      21,
+      91,
+      94
+    ],
+    "original": "plates/2354.jpg",
+    "cutout": "BiRefNet V2"
+  },
+  "123.webp": {
+    "source": "OMNI/OMNI_1991_04.pdf",
+    "page": 1,
+    "box": [
+      9,
+      41,
+      93,
+      99
+    ],
+    "original": "decades/123.jpg",
+    "cutout": "BiRefNet V2"
+  },
+  "155.webp": {
+    "source": "OMNI/OMNI_1994_01.pdf",
+    "page": 1,
+    "box": [
+      21,
+      23,
+      99,
+      99
+    ],
+    "original": "decades/155.jpg",
+    "cutout": "BiRefNet V2"
+  },
+  "140.webp": {
+    "source": "OMNI/OMNI_1992_09.pdf",
+    "page": 1,
+    "box": [
+      2,
+      38,
+      99,
+      99
+    ],
+    "original": "decades/140.jpg",
+    "cutout": "BiRefNet V2"
+  },
+  "1242.webp": {
+    "source": "Mondo 2000/Mondo 2000 11.pdf",
+    "page": 42,
+    "box": [
+      2,
+      0,
+      98,
+      90
+    ],
+    "original": "inserts/1242.jpg",
+    "cutout": "BiRefNet V2"
+  },
+  "585.webp": {
+    "source": "Mondo 2000/Mondo 2000 14.pdf",
+    "page": 45,
+    "box": [
+      11,
+      34,
+      99,
+      97
+    ],
+    "original": "decades/585.jpg",
+    "cutout": "BiRefNet V2"
+  },
+  "2359.webp": {
+    "source": "Mondo 2000/Mondo 2000 07.pdf",
+    "page": 59,
+    "box": [
+      6,
+      4,
+      96,
+      98
+    ],
+    "original": "plates/2359.jpg",
+    "cutout": "BiRefNet V2"
+  },
+  "373.webp": {
+    "source": "OMNI/OMNI_1992_05.pdf",
+    "page": 19,
+    "box": [
+      0,
+      14,
+      48,
+      94
+    ],
+    "original": "decades/373.jpg",
+    "cutout": "BiRefNet V2"
+  },
+  "142.webp": {
+    "source": "OMNI/OMNI_1992_11.pdf",
+    "page": 1,
+    "box": [
+      18,
+      29,
+      96,
+      92
+    ],
+    "original": "decades/142.jpg",
+    "cutout": "BiRefNet V2"
+  },
+  "N104.webp": {
+    "id": "ARC-1975-AC75-1918",
+    "date": "1975-08-26",
+    "credit": "NASA / ARC",
+    "description": "Exterior View of Colony.  Space Colonization - Artwork.",
+    "source": "https://images.nasa.gov/details/ARC-1975-AC75-1918",
+    "url": "https://images-assets.nasa.gov/image/ARC-1975-AC75-1918/ARC-1975-AC75-1918~medium.jpg",
+    "original": "nasa/N104.jpg",
+    "cutout": "BiRefNet V2"
+  },
+  "121.webp": {
+    "source": "OMNI/OMNI_1991_02.pdf",
+    "page": 1,
+    "box": [
+      1,
+      29,
+      100,
+      98
+    ],
+    "original": "decades/121.jpg",
+    "cutout": "BiRefNet V2"
+  },
+  "N130.webp": {
+    "id": "S71-52192",
+    "date": "1971-10-01",
+    "credit": "NASA / JSC",
+    "description": "S71-52192 (1971) --- An artist's concept of the Skylab space station cluster in Earth's orbit. The cutaway view shows astronaut activity in the Orbital Workshop (OWS). The Skylab cluster is composed of the OWS, Airlock Module (AM), Multiple Docking Adapter (MDA), Apollo Telescope Mount (ATM), and the Command and Service Module (CSM). Photo credit: NASA",
+    "source": "https://images.nasa.gov/details/S71-52192",
+    "url": "https://images-assets.nasa.gov/image/S71-52192/S71-52192~medium.jpg",
+    "original": "nasa/N130.jpg",
+    "cutout": "BiRefNet V2"
+  },
+  "N8.webp": {
+    "id": "ARC-1992-AC89-0437-6",
+    "date": "1992-01-22",
+    "credit": "NASA / ARC / Wade Sisler",
+    "description": "Virtual Environment Reality workstation technology (helmet & gloves)",
+    "source": "https://images.nasa.gov/details/ARC-1992-AC89-0437-6",
+    "url": "https://images-assets.nasa.gov/image/ARC-1992-AC89-0437-6/ARC-1992-AC89-0437-6~medium.jpg",
+    "original": "nasa/N8.jpg",
+    "cutout": "BiRefNet V2"
+  },
+  "541.webp": {
+    "source": "Mondo 2000/Mondo 2000 09.pdf",
+    "page": 59,
+    "box": [
+      2,
+      3,
+      99,
+      96
+    ],
+    "original": "decades/541.jpg",
+    "cutout": "BiRefNet V2"
+  },
+  "163.webp": {
+    "source": "OMNI/OMNI_1994_10.pdf",
+    "page": 1,
+    "box": [
+      12,
+      43,
+      96,
+      99
+    ],
+    "original": "decades/163.jpg",
+    "cutout": "BiRefNet V2"
+  },
+  "109.webp": {
+    "source": "OMNI/OMNI_1990_02.pdf",
+    "page": 1,
+    "box": [
+      2,
+      34,
+      98,
+      98
+    ],
+    "original": "decades/109.jpg",
+    "cutout": "BiRefNet V2"
+  },
+  "N109.webp": {
+    "id": "ARC-1976-AC76-0965",
+    "date": "1976-06-11",
+    "credit": "NASA / ARC",
+    "description": "Artist: Rick Guidice Space Colonization - Bernal Sphere - The residential area  is in the central sphere. Farming regions are in the 'tires.' Mirrors reflect sunlight into the habitat and farms. The large flat panels radiate away extra heat into space, and panels of solar cells provide electricity. Factories and docks for spaceships are at either end of the long central tube. (NOTE: art printed in Book 'Space Colony - Frontier of the 21st Century by Franklyn M. Branley)",
+    "source": "https://images.nasa.gov/details/ARC-1976-AC76-0965",
+    "url": "https://images-assets.nasa.gov/image/ARC-1976-AC76-0965/ARC-1976-AC76-0965~medium.jpg",
+    "original": "nasa/N109.jpg",
+    "cutout": "BiRefNet V2"
+  }
+}
